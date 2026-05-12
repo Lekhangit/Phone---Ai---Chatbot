@@ -1,0 +1,61 @@
+@startuml UC07_Sequence
+!theme plain
+skinparam sequenceMessageAlign center
+
+title UC-07: Xử lý dữ liệu sản phẩm\nSequence Diagram
+
+participant "TrainUseCase" as UseCase
+participant "StorageService" as Storage
+participant "File System" as FS
+participant "split_nodes()" as SplitFunc
+participant "SentenceSplitter" as Splitter
+
+UseCase -> Storage: 1. create_embedding(file_name)
+activate Storage
+
+Storage -> FS: 2. Read file:\napp/data/products.md
+activate FS
+FS --> Storage: 3. Markdown content
+deactivate FS
+
+Storage -> SplitFunc: 4. split_nodes(content)
+activate SplitFunc
+SplitFunc -> SplitFunc: 5. Split by "---"
+SplitFunc -> SplitFunc: 6. Remove empty blocks
+SplitFunc --> Storage: 7. List of document blocks
+deactivate SplitFunc
+
+Storage -> Storage: 8. Create Document objects\n[Document(text=d) for d in blocks]
+activate Storage
+
+Storage -> Splitter: 9. Initialize SentenceSplitter(\nchunk_size=1024,\nchunk_overlap=200)
+activate Splitter
+Splitter --> Storage: 10. Parser ready
+deactivate Splitter
+
+Storage -> Splitter: 11. get_nodes_from_documents(documents)
+activate Splitter
+
+Splitter -> Splitter: 12. Parse each document
+Splitter -> Splitter: 13. Chunk text into nodes
+Splitter -> Splitter: 14. Apply overlap (200 chars)
+Splitter --> Storage: 15. List of nodes
+deactivate Splitter
+
+Storage --> UseCase: 16. Return nodes list
+deactivate Storage
+
+note right of SplitFunc
+  Function: split_nodes()
+  Input: Markdown text
+  Output: List of text blocks
+end note
+
+note right of Splitter
+  SentenceSplitter:
+  - chunk_size: 1024
+  - chunk_overlap: 200
+  - Output: Nodes ≤ 1024 chars
+end note
+
+@enduml

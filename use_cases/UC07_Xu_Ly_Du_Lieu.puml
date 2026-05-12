@@ -1,0 +1,48 @@
+@startuml UC07_Xu_Ly_Du_Lieu
+!theme plain
+skinparam actorStyle awesome
+skinparam useCaseStyle uml2
+
+title UC-07: Xử lý dữ liệu sản phẩm\n(Process Product Data)
+
+left to right direction
+
+actor "StorageService" as Service
+rectangle "Xử lý Dữ liệu" {
+  
+  usecase "Đọc File Markdown\n(Read Markdown File)" as READ
+  usecase "Split Documents\n(Split Documents)" as SPLIT
+  usecase "Chuyển thành Document Objects\n(Create Document Objects)" as DOC
+  usecase "Parse thành Nodes\n(Parse Nodes)" as PARSE
+}
+
+Service --> READ
+READ --> SPLIT : <<include>>
+SPLIT --> DOC : <<include>>
+DOC --> PARSE : <<include>>
+
+note right of READ
+  Đọc file từ:
+  app/data/products.md
+  Encoding: UTF-8
+end note
+
+note right of SPLIT
+  Split content bằng "---"
+  để tách các block sản phẩm
+  Loại bỏ block trống
+end note
+
+note right of DOC
+  Chuyển mỗi block thành
+  Document object
+end note
+
+note right of PARSE
+  Sử dụng SentenceSplitter:
+  - chunk_size = 1024 ký tự
+  - chunk_overlap = 200 ký tự
+  - Mỗi node ≤ 1024 ký tự
+end note
+
+@enduml

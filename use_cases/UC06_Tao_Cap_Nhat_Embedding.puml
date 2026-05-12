@@ -1,0 +1,100 @@
+@startuml UC06_Tao_Cap_Nhat_Embedding
+!theme plain
+skinparam sequenceMessageAlign center
+
+title UC-06: Tạo/ Cập nhật Embedding\nSequence Diagram
+
+actor "Quản trị viên" as Admin
+participant "API Client" as Client
+participant "FastAPI Backend" as Backend
+participant "Train Routes" as Routes
+participant "TrainUseCase" as UseCase
+participant "StorageService" as Storage
+participant "File System" as FS
+participant "HuggingFace\nEmbedding Model" as HF
+
+Admin -> Client: 1. POST /api/train
+activate Client
+
+Client -> Backend: 2. POST /api/train
+activate Backend
+
+Backend -> Routes: 3. _upload()
+activate Routes
+
+Routes -> UseCase: 4. process_embedding()
+activate UseCase
+
+UseCase -> Storage: 5. create_embedding(\ndata_file_name)
+activate Storage
+
+Storage -> FS: 6. Read file:\napp/data/products.md
+activate FS
+FS --> Storage: 7. Markdown content
+deactivate FS
+
+Storage -> Storage: 8. split_nodes(content)\nSplit by "---"
+activate Storage
+Storage --> Storage: 9. List of document blocks
+deactivate Storage
+
+Storage -> Storage: 10. Create Document objects
+Storage -> Storage: 11. SentenceSplitter(\nchunk_size=1024,\nchunk_overlap=200)
+Storage -> Storage: 12. Parse documents to nodes
+Storage --> Storage: 13. List of text nodes
+
+Storage -> HF: 14. Initialize HuggingFaceEmbedding(\nmodel_name="BAAI/bge-m3")
+activate HF
+HF --> Storage: 15. Embedding model ready
+deactivate HF
+
+Storage -> Storage: 16. Generate embeddings\nfor all nodes
+activate Storage
+
+loop For each node
+    Storage -> HF: 17. Encode node text
+    activate HF
+    HF --> Storage: 18. Vector [768 dimensions]
+    deactivate HF
+end
+
+Storage -> Storage: 19. Create VectorStoreIndex(\nnodes, embed_model)
+Storage -> Storage: 20. Set index_id = 'products'
+deactivate Storage
+
+Storage -> FS: 21. Persist index to:\napp/data/embedding/
+activate FS
+
+FS -> FS: 22. Create JSON files:\n- vector_store.json\n- docstore.json\n- index_store.json
+FS --> Storage: 23. Persist complete
+deactivate FS
+
+Storage --> UseCase: 24. Success response
+deactivate Storage
+
+UseCase -> UseCase: 25. Create APIResponse(\nsuccess=True, msg="OK")
+UseCase --> Routes: 26. JSONResponse
+deactivate UseCase
+
+Routes --> Backend: 27. HTTP 200 Response
+deactivate Routes
+
+Backend --> Client: 28. Success response
+deactivate Backend
+
+Client --> Admin: 29. Embedding created/updated
+deactivate Client
+
+note right of Storage
+  - Chunking strategy:\n  1024 chars with 200 overlap
+  - Model: BAAI/bge-m3
+  - Index ID: 'products'
+end note
+
+note right of FS
+  - Persistent storage
+  - JSON format
+  - Reusable for queries
+end note
+
+@enduml

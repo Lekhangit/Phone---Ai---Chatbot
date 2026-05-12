@@ -1,0 +1,76 @@
+@startuml TRAIN_OVERVIEW
+!theme plain
+skinparam actorStyle awesome
+skinparam useCaseStyle uml2
+
+title Use Case Diagram - Train Overview\n(Tổng quan Use Case Train - Tạo/Cập nhật Embedding)
+
+left to right direction
+
+actor "Quản trị viên\n(Administrator)" as Admin
+
+rectangle "Hệ thống Train Embedding" {
+  
+  package "Chức năng Train Chính" {
+    usecase "UC-06: Tạo/Cập nhật Embedding\n(Create/Update Embedding)" as UC06
+  }
+  
+  package "Chức năng Quản lý Dữ liệu" {
+    usecase "UC-07: Xử lý dữ liệu sản phẩm\n(Process Product Data)" as UC07
+  }
+  
+  package "Chức năng Lưu trữ" {
+    usecase "UC-08: Lưu trữ Vector\n(Store Vector Index)" as UC08
+  }
+  
+  package "Chức năng Hệ thống" {
+    usecase "UC-12: Xác thực API Key\n(Authenticate API Key)" as UC12
+  }
+}
+
+' Các mối quan hệ của Quản trị viên
+Admin --> UC06
+
+' Các mối quan hệ include của UC-06
+UC06 --> UC07 : <<include>>
+UC06 --> UC08 : <<include>>
+UC06 --> UC12 : <<include>>
+
+' Mối quan hệ tuần tự
+UC07 --> UC08
+
+note right of UC06
+  Quản trị viên gọi API
+  POST /api/train để train
+  embedding dữ liệu sản phẩm
+end note
+
+note right of UC07
+  - Đọc file markdown từ:
+    app/data/products.md
+  - Split content bằng "---"
+    để tách các block sản phẩm
+  - Sử dụng SentenceSplitter:
+    chunk_size = 1024
+    chunk_overlap = 200
+  - Parse thành các Nodes
+end note
+
+note right of UC08
+  - Tạo VectorStoreIndex
+    với nodes đã embedding
+  - Đặt index_id = 'products'
+  - Persist index vào:
+    app/data/embedding/
+  - Lưu các file JSON:
+    vector_store.json,
+    docstore.json,
+    index_store.json
+end note
+
+note right of UC12
+  Xác thực API Key cho
+  các dịch vụ bên ngoài
+end note
+
+@enduml

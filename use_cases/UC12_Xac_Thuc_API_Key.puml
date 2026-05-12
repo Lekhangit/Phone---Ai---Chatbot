@@ -1,0 +1,53 @@
+@startuml UC12_Xac_Thuc_API_Key
+!theme plain
+skinparam actorStyle awesome
+skinparam useCaseStyle uml2
+
+title UC-12: Xác thực API Key\n(Authenticate API Key)
+
+left to right direction
+
+actor "LLMService\nChatUseCase\nTrainUseCase" as Service
+rectangle "Xác thực API Key" {
+  
+  usecase "Đọc API Key từ Config\n(Read API Key from Config)" as READ
+  usecase "Validate API Key\n(Validate API Key)" as VALIDATE
+  usecase "Khởi tạo OpenAI Client\n(Initialize OpenAI Client)" as INIT
+  usecase "Xác thực với OpenAI\n(Authenticate with OpenAI)" as AUTH
+}
+
+Service --> READ
+READ --> VALIDATE : <<include>>
+VALIDATE --> INIT : <<include>>
+INIT --> AUTH : <<include>>
+
+note right of READ
+  Đọc từ Settings:
+  - Environment variables (.env)
+  - Hoặc config file
+  - Variable: OPENAI_API_KEY
+end note
+
+note right of VALIDATE
+  Kiểm tra API Key:
+  - Không rỗng
+  - Format hợp lệ
+  - Bắt đầu với "sk-"
+end note
+
+note right of INIT
+  Khởi tạo OpenAI client:
+  - api_key: từ Settings
+  - model: gpt-4o
+  - temperature: 0.0
+  - max_tokens: 2048
+end note
+
+note right of AUTH
+  Xác thực với OpenAI API:
+  - Test connection
+  - Validate permissions
+  - Client ready for use
+end note
+
+@enduml

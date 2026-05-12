@@ -1,0 +1,78 @@
+@startuml UC05_Tim_Kiem_Ngu_Nghia
+!theme plain
+skinparam sequenceMessageAlign center
+
+title UC-05: Tìm kiếm ngữ nghĩa (Semantic Search)\nSequence Diagram
+
+participant "ChatUseCase" as UseCase
+participant "LLMService" as LLM
+participant "StorageService" as Storage
+participant "HuggingFace\nEmbedding Model" as HF
+participant "Vector Store\n(File System)" as VectorDB
+
+UseCase -> LLM: 1. process_llm(query_str)
+activate LLM
+
+LLM -> Storage: 2. search_embedding_with_llm(\nquery_str, llm)
+activate Storage
+
+Storage -> Storage: 3. Initialize\nHuggingFaceEmbedding(\nmodel_name="BAAI/bge-m3")
+activate Storage
+
+Storage -> HF: 4. Load embedding model
+activate HF
+HF --> Storage: 5. Model loaded
+deactivate HF
+
+Storage -> Storage: 6. Embed query string
+activate Storage
+Storage -> HF: 7. Encode query to vector
+activate HF
+HF --> Storage: 8. Query vector [768 dim]
+deactivate HF
+deactivate Storage
+
+Storage -> VectorDB: 9. Load index from storage
+activate VectorDB
+VectorDB --> Storage: 10. VectorStoreIndex loaded
+deactivate VectorDB
+
+Storage -> Storage: 11. Create retriever\nwith hybrid mode
+activate Storage
+
+Storage -> Storage: 12. Configure:\n- similarity_top_k = 10\n- mode = "hybrid"\n- alpha = 0.3
+note right
+  Hybrid Search:
+  - Semantic: 30%
+  - Keyword: 70%
+end note
+
+Storage -> VectorDB: 13. Hybrid search:\nSemantic + Keyword
+activate VectorDB
+
+VectorDB -> VectorDB: 14. Compute semantic similarity
+VectorDB -> VectorDB: 15. Compute keyword match
+VectorDB -> VectorDB: 16. Combine scores:\nscore = 0.3*semantic + 0.7*keyword
+VectorDB -> VectorDB: 17. Rank and select top-10
+VectorDB --> Storage: 18. Top-K relevant nodes
+deactivate VectorDB
+
+Storage --> LLM: 19. Return nodes with context
+deactivate Storage
+
+LLM --> UseCase: 20. Context for LLM
+deactivate LLM
+
+note right of Storage
+  - Uses BAAI/bge-m3 embedding
+  - Hybrid search strategy
+  - Top-K retrieval
+end note
+
+note right of VectorDB
+  - Persistent storage
+  - Fast similarity search
+  - Index-based retrieval
+end note
+
+@enduml

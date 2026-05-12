@@ -1,0 +1,65 @@
+@startuml UC09_Truy_Xuat_Ngu_Canh
+!theme plain
+skinparam sequenceMessageAlign center
+
+title UC-09: Truy xuất ngữ cảnh (Retrieve Context)\nSequence Diagram
+
+participant "StorageService" as Storage
+participant "Embedding Model" as Embed
+participant "Vector Store" as VStore
+participant "Retriever" as Retriever
+
+Storage -> Embed: 1. Initialize HuggingFaceEmbedding
+activate Embed
+Embed --> Storage: 2. Model ready
+deactivate Embed
+
+Storage -> VStore: 3. Load index from storage:\napp/data/embedding/
+activate VStore
+VStore --> Storage: 4. VectorStoreIndex loaded
+deactivate VStore
+
+Storage -> Embed: 5. Embed query string
+activate Embed
+Embed --> Storage: 6. Query vector [768 dim]
+deactivate Embed
+
+Storage -> Retriever: 7. Create retriever:\nas_retriever()
+activate Retriever
+
+Retriever -> Retriever: 8. Configure:\n- similarity_top_k = 10\n- mode = "hybrid"\n- alpha = 0.3
+
+Retriever -> VStore: 9. Hybrid search query
+activate VStore
+
+VStore -> VStore: 10. Semantic search:\nCosine similarity
+VStore -> VStore: 11. Keyword search:\nBM25 scoring
+VStore -> VStore: 12. Combine scores:\n0.3 * semantic + 0.7 * keyword
+VStore -> VStore: 13. Rank results
+VStore -> VStore: 14. Select top-10 nodes
+
+VStore --> Retriever: 15. Top-K relevant nodes
+deactivate VStore
+
+Retriever --> Storage: 16. Context nodes
+deactivate Retriever
+
+Storage -> Storage: 17. Return context for LLM
+Storage --> Storage: 18. Context ready
+
+note right of Retriever
+  Hybrid Mode:
+  - Semantic: 30% weight
+  - Keyword: 70% weight
+  - Top-K: 10 results
+end note
+
+note right of VStore
+  Search Process:
+  1. Vector similarity (semantic)
+  2. Keyword matching (BM25)
+  3. Score combination
+  4. Ranking & selection
+end note
+
+@enduml

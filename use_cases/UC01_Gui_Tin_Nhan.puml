@@ -1,0 +1,70 @@
+@startuml UC01_Gui_Tin_Nhan
+!theme plain
+skinparam sequenceMessageAlign center
+skinparam actorStyle awesome
+
+title UC-01: Gửi tin nhắn (Send Message)\nSequence Diagram
+
+actor "Người dùng" as User
+participant "React Frontend" as Frontend
+participant "ChatInterface\nComponent" as ChatUI
+participant "API Service" as API
+participant "FastAPI Backend" as Backend
+participant "Chat Routes" as Routes
+
+User -> Frontend: 1. Nhập câu hỏi vào ô input
+activate Frontend
+
+Frontend -> ChatUI: 2. handleSend()
+activate ChatUI
+
+ChatUI -> ChatUI: 3. Validate input (trim, check empty)
+
+alt Input hợp lệ
+    ChatUI -> ChatUI: 4. Thêm user message vào state
+    ChatUI -> ChatUI: 5. Tạo assistant message placeholder
+    ChatUI -> ChatUI: 6. Set loading = true
+    ChatUI -> API: 7. sendChatMessage(content)
+    activate API
+    
+    API -> Backend: 8. POST /api/chat\n{content: "..."}
+    activate Backend
+    
+    Backend -> Routes: 9. _chat(request)
+    activate Routes
+    
+    Routes -> Routes: 10. Parse JSON body
+    Routes -> Routes: 11. Extract content
+    Routes --> Backend: 12. StreamingResponse
+    deactivate Routes
+    
+    Backend --> API: 13. Stream response
+    deactivate Backend
+    
+    API --> ChatUI: 14. SSE stream chunks
+    deactivate API
+    
+    ChatUI -> ChatUI: 15. Update assistant message\nvới từng chunk
+    ChatUI -> Frontend: 16. Re-render với\nphản hồi mới
+    
+else Input không hợp lệ
+    ChatUI -> ChatUI: 17. Không thực hiện gì
+end
+
+Frontend -> User: 18. Hiển thị tin nhắn\nvà loading indicator
+deactivate ChatUI
+deactivate Frontend
+
+note right of ChatUI
+  - State management với useState
+  - Real-time update với stream
+  - Auto-scroll to bottom
+end note
+
+note right of API
+  - Sử dụng Fetch API
+  - Xử lý Server-Sent Events (SSE)
+  - Parse data: JSON format
+end note
+
+@enduml

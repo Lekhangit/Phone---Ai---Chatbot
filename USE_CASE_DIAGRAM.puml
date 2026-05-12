@@ -1,0 +1,83 @@
+@startuml AI_CHATBOX_USE_CASE
+!theme plain
+skinparam actorStyle awesome
+skinparam useCaseStyle uml2
+
+title Use Case Diagram - Hệ thống AI Chatbox với RAG\n(Biểu đồ Use Case - Đồ án tốt nghiệp)
+
+left to right direction
+
+actor "Người dùng\n(User)" as User
+actor "Quản trị viên\n(Administrator)" as Admin
+
+rectangle "Hệ thống AI Chatbox" {
+  
+  package "Chức năng Chat" {
+    usecase "UC-01: Gửi tin nhắn\n(Send Message)" as UC01
+    usecase "UC-02: Nhận phản hồi từ AI\n(Receive AI Response)" as UC02
+    usecase "UC-05: Tìm kiếm ngữ nghĩa\n(Semantic Search)" as UC05
+  }
+  
+  package "Chức năng Quản lý Dữ liệu" {
+    usecase "UC-06: Tạo/ Cập nhật Embedding\n(Create/Update Embedding)" as UC06
+    usecase "UC-07: Xử lý dữ liệu sản phẩm\n(Process Product Data)" as UC07
+    usecase "UC-08: Lưu trữ Vector\n(Store Vector Index)" as UC08
+  }
+  
+  package "Chức năng RAG" {
+    usecase "UC-09: Truy xuất ngữ cảnh\n(Retrieve Context)" as UC09
+    usecase "UC-10: Tạo phản hồi với LLM\n(Generate Response with LLM)" as UC10
+    usecase "UC-11: Stream phản hồi\n(Stream Response)" as UC11
+  }
+  
+  package "Chức năng Hệ thống" {
+    usecase "UC-12: Xác thực API Key\n(Authenticate API Key)" as UC12
+    usecase "UC-13: Quản lý cấu hình\n(Manage Configuration)" as UC13
+  }
+}
+
+' Các mối quan hệ của Người dùng
+User --> UC01 : <<include>>
+User --> UC02 : <<extend>>
+UC01 --> UC05 : <<include>>
+UC01 --> UC09 : <<include>>
+UC09 --> UC10 : <<include>>
+UC10 --> UC11 : <<include>>
+UC10 --> UC12 : <<include>>
+
+' Các mối quan hệ của Quản trị viên
+Admin --> UC06
+Admin --> UC07
+Admin --> UC13
+UC06 --> UC07 : <<include>>
+UC06 --> UC08 : <<include>>
+UC06 --> UC12 : <<include>>
+
+' Mối quan hệ giữa các use case
+UC05 ..> UC09 : <<uses>>
+UC02 ..> UC11 : <<extends>>
+
+note right of UC01
+  Người dùng nhập câu hỏi
+  vào giao diện chat
+end note
+
+note right of UC06
+  Quản trị viên train/update
+  embedding dữ liệu sản phẩm
+  từ file markdown
+end note
+
+note right of UC09
+  RAG pipeline: Tìm kiếm
+  ngữ nghĩa trong vector store
+  để lấy context liên quan
+end note
+
+note right of UC10
+  Sử dụng OpenAI GPT-4o
+  để tạo phản hồi dựa trên
+  context đã truy xuất
+end note
+
+@enduml

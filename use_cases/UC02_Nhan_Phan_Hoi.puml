@@ -1,0 +1,78 @@
+@startuml UC02_Nhan_Phan_Hoi
+!theme plain
+skinparam sequenceMessageAlign center
+
+title UC-02: Nhận phản hồi từ AI (Receive AI Response)\nSequence Diagram
+
+participant "ChatInterface" as UI
+participant "API Service" as API
+participant "FastAPI Backend" as Backend
+participant "ChatUseCase" as UseCase
+participant "LLMService" as LLM
+participant "OpenAI API" as OpenAI
+
+UI -> API: 1. sendChatMessage(content)
+activate API
+
+API -> Backend: 2. POST /api/chat\nStreamingResponse
+activate Backend
+
+Backend -> UseCase: 3. process_chat(content)
+activate UseCase
+
+UseCase -> LLM: 4. process_llm(content)
+activate LLM
+
+LLM -> LLM: 5. search_embedding_with_llm()
+LLM --> UseCase: 6. Response generator
+deactivate LLM
+
+UseCase -> UseCase: 7. Async generator loop
+activate UseCase
+
+loop For each chunk
+    UseCase -> UseCase: 8. Read chunk from stream
+    UseCase -> UseCase: 9. Create ConversationResponse
+    UseCase -> UseCase: 10. Format: "data: {json}\n\n"
+    UseCase --> Backend: 11. Yield chunk
+end
+
+Backend --> API: 12. SSE Stream chunks
+deactivate UseCase
+deactivate Backend
+
+API -> API: 13. Read stream chunks
+activate API
+
+loop For each SSE event
+    API -> API: 14. Parse "data: ..."
+    API -> API: 15. Extract JSON
+    API -> API: 16. Extract content chunk
+    API -> UI: 17. Callback(chunk)
+    activate UI
+    
+    UI -> UI: 18. Update message content\ncontent += chunk
+    UI -> UI: 19. Trigger re-render
+    UI --> API: 20. Continue reading
+    deactivate UI
+end
+
+API --> UI: 21. Stream complete
+deactivate API
+
+UI -> UI: 22. Set loading = false
+UI -> UI: 23. Final message displayed
+
+note right of UseCase
+  - UUID cho mỗi response
+  - Error handling với try-catch
+  - Empty response handling
+end note
+
+note right of API
+  - ReadableStream processing
+  - TextDecoder for bytes
+  - Error handling
+end note
+
+@enduml

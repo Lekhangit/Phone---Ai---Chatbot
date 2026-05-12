@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+.venv/
+.idea/
+.vscode/
+*.swp
+*.bak
+ai/app/data/embedding/
+node_modules/
+dist/
+build/
+.DS_Store

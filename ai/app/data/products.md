@@ -1,0 +1,5479 @@
+# Product 47366
+- Code: 47366
+- Name: iPhone 17 Pro Max 1TB Chính Hãng
+- Slug: apple-iphone-17-pro-max-1tb
+- Price: 52990000
+- Url: https://didongviet.vn/dien-thoai/apple-iphone-17-pro-max-1tb.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản: Giá bán
+  - iPhone 17 Pro Max 256GB: 38.990.000 đ
+  - iPhone 17 Pro Max 512GB: 41.790.000 đ
+  - iPhone 17 Pro Max 1TB: 50.790.000 đ
+  - iPhone 17 Pro Max 2TB: 63.990.000 đ
+  - Phiên bản màu sắc: Cảm nhận & đánh giá thực tế
+  - iPhone 17 Pro Max màu Bạc: Tông trung tính, dễ phối cùng ốp lưng, ít bị lộ vân tay
+  - iPhone 17 Pro Max màu Xanh Đậm: Màu trầm, nghiêng về vẻ lịch lãm, hiệu ứng ánh biến đổi nhẹ ở các góc nhìn
+  - iPhone 17 Pro Max màu Cam Vũ Trụ: Nổi bật, trẻ trung, khi ra nắng phản chiếu ánh kim bắt mắt
+  - Thông số: iPhone 17 Pro Max
+  - Khung viền: Nhôm
+  - Màn hình: 6.9 inch, 3,000 nits
+  - Chip: A19 Pro 3nm
+  - RAM: 12GB
+  - Camera sau: 48MP + 48MP (8x) + 48MP
+  - Camera trước: 18MP
+  - Pin: 4,823mAh
+  - Sạc nhanh: 40W / 25W MagSafe
+  - Trọng lượng: 233g
+  - Hệ điều hành: iOS 26
+  
+---
+# Product 47367
+- Code: 47367
+- Name: iPhone 17 Pro Max 512GB Chính Hãng
+- Slug: apple-iphone-17-pro-max-512gb
+- Price: 44490000
+- Url: https://didongviet.vn/dien-thoai/apple-iphone-17-pro-max-512gb.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản: Giá bán
+  - iPhone 17 Pro Max 256GB: 37.790.000 đ
+  - iPhone 17 Pro Max 512GB: 47.990.000 đ
+  - iPhone 17 Pro Max 1TB: 50.790.000 đ
+  - iPhone 17 Pro Max 2TB: 63.990.000 đ
+  - Phiên bản màu sắc: Cảm nhận & đánh giá thực tế
+  - iPhone 17 Pro Max màu Bạc: Tông sáng nhẹ, tinh gọn và sạch sẽ. Lớp Ceramic Shield 2 hạn chế trầy xước tốt, dễ phối với mọi phong cách.
+  - iPhone 17 Pro Max màu Xanh Đậm: Sắc xanh trầm, tạo cảm giác tĩnh và lịch sự. Ánh xanh chuyển nhẹ theo góc nhìn rất cuốn mắt, hợp với dân công sở.
+  - iPhone 17 Pro Max màu Cam Vũ Trụ: Màu nổi nhất năm nay, pha trộn giữa sắc cam ấm và ánh kim nhẹ. Tạo hiệu ứng ánh sáng bắt mắt ngoài trời, hợp với người thích năng động.
+  - Thông số: iPhone 17 Pro Max
+  - Khung viền: Nhôm nguyên khối
+  - Màn hình: 6.9 inch, 3,000 nits
+  - Chip: Apple A19 Pro (3nm)
+  - RAM: 12GB
+  - Camera sau: 48MP (wide) + 48MP (tele 8x) + 48MP (ultrawide)
+  - Camera selfie: 18MP
+  - Pin: 4,832 mAh
+  - Sạc nhanh: 40W dây / 25W MagSafe
+  - Hệ điều hành: iOS 26
+---
+# Product 47368
+- Code: 47368
+- Name: iPhone 17 Pro Max 256GB Chính Hãng
+- Slug: apple-iphone-17-pro-max-256gb
+- Price: 37490000
+- Url: https://didongviet.vn/dien-thoai/apple-iphone-17-pro-max-256gb.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản: Giá bán
+  - iPhone 17 Pro Max 256GB: 37.990.000 đ
+  - iPhone 17 Pro Max 512GB: 44.490.000 đ
+  - iPhone 17 Pro Max 1TB: 53.990.000 đ
+  - iPhone 17 Pro Max 2TB: 63.990.000 đ
+  - Phiên bản màu sắc: Cảm nhận & đánh giá thực tế
+  - iPhone 17 Pro Max màu Bạc: Tông màu trung tính, sáng nhẹ, phù hợp với người thích vẻ tinh gọn và sạch sẽ. Lớp Ceramic Shield 2 giúp hạn chế trầy xước tốt, dễ phối với mọi phong cách.
+  - iPhone 17 Pro Max màu Xanh Đậm: Màu xanh mang sắc trầm, tạo cảm giác tĩnh và lịch sự. Khi nhìn ngoài thực tế, ánh xanh chuyển nhẹ theo góc nhìn rất cuốn mắt, phù hợp với dân công sở hoặc người thích sự nhã nhặn.
+  - iPhone 17 Pro Max màu Cam Vũ Trụ: Màu nổi bật nhất trong năm nay, pha trộn giữa sắc cam ấm và ánh kim nhẹ. Khi cầm ngoài trời, máy tạo hiệu ứng ánh sáng bắt mắt, hợp với người thích sự năng động và cá tính.
+  - Thông số: iPhone 17 Pro Max
+  - Chất liệu khung viền: Nhôm nguyên khối
+  - Màn hình: LTPO Super Retina XDR OLED, 6.9 inch, 3.000 nits
+  - Tần số quét: ProMotion 120Hz
+  - Chip xử lý: Apple A19 Pro (3nm)
+  - RAM / Bộ nhớ khởi điểm: 12GB / 256GB
+  - Camera chính: 48MP (wide) + 48MP (tele 8x) + 48MP (ultrawide)
+  - Camera selfie: 18MP HDR Dolby Vision
+  - Pin: 4.823 mAh
+  - Sạc nhanh: 40W có dây / 25W MagSafe
+  - Trọng lượng: 233g
+  - Hệ điều hành: iOS 26 (Liquid Glass UI)
+---
+# Product 47361
+- Code: 47361
+- Name: iPhone 17 Pro 256GB Chính Hãng
+- Slug: apple-iphone-17-pro-256gb
+- Price: 34390000
+- Url: https://didongviet.vn/dien-thoai/apple-iphone-17-pro-256gb.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản: Giá
+  - iPhone 17 Pro 256GB: 35.990.000 đ
+  - iPhone 17 Pro 512GB: 42.490.000 đ
+  - iPhone 17 Pro 1TB: 49.990.000 đ
+  - Phiên bản màu sắc: Cảm nhận và đánh giá thực tế
+  - iPhone 17 Pro Cam Vũ Trụ (Cosmic Orange): Khi cầm trên tay, một sắc cam rực rỡ, tỏa ra nguồn năng lượng sống động, đậm chất cá tính, tạo nên cảm giác tươi mới, đầy nhiệt huyết và hoàn toàn khác biệt.Gam màu này phù hợp với ai thích phong cách độc đáo cho những ai yêu thích nổi bật, luôn muốn khẳng định vị thế dẫn đầu xu hướng.
+  - iPhone 17 Pro Xanh Đậm (Deep Blue): Khi trải nghiệm, gam màu này toát lên vẻ đẹp tinh tế, trầm lắng nhưng đầy cuốn hút. Đây là lựa chọn lý tưởng dành cho những người yêu thích sự lịch lãm, trang nhã nhưng vẫn muốn giữ nét trẻ trung và đẳng cấp.
+  - iPhone 17 Pro Bạc (Silver): Gam màu này mang đến diện mạo sáng sủa, dễ dàng kết hợp với đa dạng phong cách thời trang và các loại phụ kiện khác nhau. Đây là lựa chọn hoàn hảo dành cho những ai yêu chuộng sự tinh tế, chuyên nghiệp, mang phong thái nhẹ nhàng nhưng vẫn toát lên nét sang trọng đầy cuốn hút.
+  - Thông số: iPhone 17 Pro
+  - Màn hình: Super Retina XDR, 6.3 inch OLED, ProMotion 120Hz
+  - Độ sáng tối đa: 3000 nits
+  - Thiết kế: Nhôm nguyên khối với mặt sau Ceramic Shield
+  - Chip xử lý: A19 Pro
+  - RAM: 12GB
+  - Camera sau: 48 MP (cam chính) + 48MP ( Ultra Wide) + 48 MP (Telephoto), với zoom quang 4x và 8x
+  - Camera trước: 18MP Center Stage
+  - Pin & sạc: Dùng cả ngày, sạc nhanh 50% trong ~20 phút, USB-C Power Delivery
+  - Bộ nhớ trong: 256GB, 512GB, 1TB
+  - Kết nối: 5G, Wi-Fi 7, Bluetooth 6, eSIM (đa SIM linh hoạt)
+  - Apple Intelligence (AI): Đầy đủ
+  - Màu sắc: Bạc (Silver), Cam vũ trụ (Cosmic Orange) và Xanh đậm (Deep Blue)
+---
+# Product 47362
+- Code: 47362
+- Name: iPhone 17 Pro 512GB Chính Hãng
+- Slug: apple-iphone--pro-256gb-cty-985a59
+- Price: 40990000
+- Url: https://didongviet.vn/dien-thoai/apple-iphone--pro-256gb-cty-985a59.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản: Giá
+  - iPhone 17 Pro 256GB: 34.490.000 đ
+  - iPhone 17 Pro 512GB: 40.990.000 đ
+  - iPhone 17 Pro 1TB: 46.990.000 đ
+  - Phiên bản màu sắc: Cảm nhận và đánh giá thực tế
+  - iPhone 17 Pro Cam Vũ Trụ (Cosmic Orange): Khi cầm trên tay, một sắc cam rực rỡ, tỏa ra nguồn năng lượng sống động, đậm chất cá tính, tạo nên cảm giác tươi mới, đầy nhiệt huyết và hoàn toàn khác biệt.Gam màu này phù hợp với ai thích phong cách độc đáo cho những ai yêu thích nổi bật, luôn muốn khẳng định vị thế dẫn đầu xu hướng.
+  - iPhone 17 Pro Xanh Đậm (Deep Blue): Khi trải nghiệm, gam màu này toát lên vẻ đẹp tinh tế, trầm lắng nhưng đầy cuốn hút. Đây là lựa chọn lý tưởng dành cho những người yêu thích sự lịch lãm, trang nhã nhưng vẫn muốn giữ nét trẻ trung và đẳng cấp.
+  - iPhone 17 Pro Bạc (Silver): Gam màu này mang đến diện mạo sáng sủa, dễ dàng kết hợp với đa dạng phong cách thời trang và các loại phụ kiện khác nhau. Đây là lựa chọn hoàn hảo dành cho những ai yêu chuộng sự tinh tế, chuyên nghiệp, mang phong thái nhẹ nhàng nhưng vẫn toát lên nét sang trọng đầy cuốn hút.
+  - Thông số: iPhone 17 Pro
+  - Màn hình: Super Retina XDR, 6.3 inch OLED, ProMotion 120Hz
+  - Độ sáng tối đa: 3000 nits
+  - Thiết kế: Nhôm nguyên khối với mặt sau Ceramic Shield
+  - Chip xử lý: A19 Pro
+  - RAM: 12GB
+  - Camera sau: 48 MP (cam chính) + 48MP ( Ultra Wide) + 48 MP (Telephoto), với zoom quang 4x và 8x
+  - Camera trước: 18MP Center Stage
+  - Pin & sạc: Dùng cả ngày, sạc nhanh 50% trong ~20 phút, USB-C Power Delivery
+  - Bộ nhớ trong: 256GB, 512GB, 1TB
+  - Kết nối: 5G, Wi-Fi 7, Bluetooth 6, eSIM (đa SIM linh hoạt)
+  - Apple Intelligence (AI): Đầy đủ
+  - Màu sắc: Bạc (Silver), Cam vũ trụ (Cosmic Orange) và Xanh đậm (Deep Blue)
+---
+# Product 47363
+- Code: 47363
+- Name: iPhone 17 Pro 1TB Chính Hãng
+- Slug: apple-iphone-17-pro-1tb
+- Price: 46990000
+- Url: https://didongviet.vn/dien-thoai/apple-iphone-17-pro-1tb.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản: Giá
+  - iPhone 17 Pro 256GB: 34.490.000 đ
+  - iPhone 17 Pro 512GB: 40.490.000 đ
+  - iPhone 17 Pro 1TB: 46.990.000 đ
+  - Phiên bản màu sắc: Cảm nhận & đánh giá thực tế
+  - iPhone 17 Pro Cam Vũ Trụ (Cosmic Orange): Khi cầm trên tay, một sắc cam rực rỡ, tỏa ra nguồn năng lượng sống động, đậm chất cá tính, tạo nên cảm giác tươi mới, đầy nhiệt huyết và hoàn toàn khác biệt.Gam màu này phù hợp với ai thích phong cách độc đáo cho những ai yêu thích nổi bật, luôn muốn khẳng định vị thế dẫn đầu xu hướng.
+  - iPhone 17 Pro Xanh Đậm (Deep Blue): Khi trải nghiệm, gam màu này toát lên vẻ đẹp tinh tế, trầm lắng nhưng đầy cuốn hút. Đây là lựa chọn lý tưởng dành cho những người yêu thích sự lịch lãm, trang nhã nhưng vẫn muốn giữ nét trẻ trung và đẳng cấp.
+  - iPhone 17 Pro Bạc (Silver): Gam màu này mang đến diện mạo sáng sủa, dễ dàng kết hợp với đa dạng phong cách thời trang và các loại phụ kiện khác nhau. Đây là lựa chọn hoàn hảo dành cho những ai yêu chuộng sự tinh tế, chuyên nghiệp, mang phong thái nhẹ nhàng nhưng vẫn toát lên nét sang trọng đầy cuốn hút.
+  - Thông số: iPhone 17 Pro
+  - Màn hình: Super Retina XDR, 6.3 inch OLED, ProMotion 120Hz
+  - Độ sáng tối đa: 3000 nits
+  - Thiết kế: Nhôm nguyên khối với mặt sau Ceramic Shield
+  - Chip xử lý: A19 Pro
+  - RAM: 12GB
+  - Camera sau: 48 MP (cam chính) + 48MP ( Ultra Wide) + 48 MP (Telephoto), với zoom quang 4x và 8x
+  - Camera trước: 18MP Center Stage
+  - Pin & sạc: Dùng cả ngày, sạc nhanh 50% trong ~20 phút, USB-C Power Delivery
+  - Bộ nhớ trong: 256GB, 512GB, 1TB
+  - Kết nối: 5G, Wi-Fi 7, Bluetooth 6, eSIM (đa SIM linh hoạt)
+  - Apple Intelligence (AI): Đầy đủ
+  - Màu sắc: Bạc (Silver), Cam vũ trụ (Cosmic Orange) và Xanh đậm (Deep Blue)
+---
+# Product 47358
+- Code: 47358
+- Name: iPhone Air 256GB Chính Hãng
+- Slug: iphone-17-air-256gb
+- Price: 29990000
+- Url: https://didongviet.vn/dien-thoai/iphone-17-air-256gb.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản dung lượng: Giá bán
+  - iPhone Air 256GB: 29.990.000đ
+  - iPhone Air 512GB: 36.990.000đ
+  - iPhone Air 1TB: 42.790.000đ
+  - Phiên bản màu sắc: Cảm nhận & đánh giá thực tế
+  - iPhone Air Xanh Da Trời (Sky Blue): Sắc xanh tươi sáng, nhẹ nhàng, gợi cảm giác trẻ trung và năng động. Khi nghiêng dưới ánh sáng, mặt lưng ánh lên hiệu ứng chuyển màu nhẹ, mang lại vẻ hiện đại và nổi bật. Phù hợp với người dùng yêu thích phong cách tươi mới, sáng tạo.
+  - iPhone Air Vàng Nhạt (Light Gold): Màu vàng ánh nhẹ, không quá rực, tạo cảm giác tinh tế và sang trọng. Dưới ánh sáng tự nhiên, sắc vàng phản chiếu nhẹ nhàng, giúp thiết bị trở nên nổi bật mà vẫn giữ nét thanh lịch. Phù hợp với người dùng yêu vẻ đẹp tối giản nhưng đẳng cấp.
+  - iPhone Air Trắng Mây (Cloud White): Màu trắng pha ánh xám nhẹ, mang lại cảm giác thanh thoát, trong trẻo. Thiết kế khung titan giúp màu này trông cao cấp hơn so với các phiên bản iPhone trước. Dễ phối cùng nhiều loại phụ kiện và phù hợp với mọi đối tượng người dùng.
+  - iPhone Air Đen Không Gian (Space Black): Phiên bản màu đen đậm, bề mặt mờ sang trọng, thể hiện phong cách mạnh mẽ và bí ẩn. Cảm giác cầm nắm chắc tay, ít bám vân tay và trầy xước. Đây là lựa chọn được nhiều người dùng nam ưa chuộng.
+---
+# Product 47355
+- Code: 47355
+- Name: iPhone 17 256GB Chính Hãng
+- Slug: apple-iphone--128gb-cty-463e0c
+- Price: 24990000
+- Url: https://didongviet.vn/dien-thoai/apple-iphone--128gb-cty-463e0c.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản: Giá bán
+  - iPhone 17 256GB: 24.990.000đ
+  - iPhone 17 512GB: 30.990.000đ
+  - Phiên bản màu sắc: Cảm nhận & đánh giá thực tế
+  - iPhone 17 Tím Oải Hương (Lavender Purple): Khi cầm trên tay, ánh tím thay đổi nhẹ dưới nắng, tạo hiệu ứng chuyển sắc sang trọng hơn nhiều so với ảnh quảng cáo. Màu này hợp với người dùng thích sự tinh tế, nhẹ nhàng, đặc biệt là phái nữ.
+  - iPhone 17 Xanh Lá Xô Thơm (Sage Green): Sắc xanh trầm hơn so với bản Xanh Mòng Két năm ngoái, cảm giác thanh thoát, tự nhiên. Chất kính mờ giúp màu này ít bám vân tay, phù hợp với người thích phong cách tối giản.
+  - iPhone 17 Xanh Lam Khói (Smoky Blue): Mang nét cổ điển pha hiện đại, nhìn thực tế đậm và sang hơn trên ảnh. Đây là màu được khách hàng nam ưa chuộng, tạo cảm giác mạnh mẽ, chuyên nghiệp.
+  - iPhone 17 Trắng (White): Màu trắng của iPhone 17 có ánh ngà nhẹ, nhìn thực tế rất cao cấp. Phù hợp với người thích phong cách thanh lịch, tinh tế và dễ phối với mọi loại ốp lưng.
+  - iPhone 17 Đen (Black): Tông đen mờ, không bóng như các đời trước, tạo vẻ bí ẩn và đẳng cấp. Cảm giác cầm thực tế “ăn tay” hơn, hạn chế trầy xước và luôn giữ được vẻ sang trọng.
+  - Thông số: iPhone 17
+  - Màn hình: Super Retina XDR 6,3″ OLED, ProMotion 120Hz, Always-On
+  - Độ sáng tối đa: 2000 nits ngoài trời, 1600 nits HDR
+  - Thiết kế: Viền mỏng, cạnh uốn cong, mặt trước Ceramic Shield 2, mặt sau Ceramic Shield chống nứt gấp 3 lần
+  - Chip xử lý: Apple A19 (GPU 5 lõi, Neural Engine mạnh hơn)
+  - RAM: 8GB
+  - Camera sau: Camera kép 48MP Dual Fusion, Telephoto 2x, quay 4K, Smart HDR 6
+  - Camera trước: 18MP Center Stage, selfie nhóm thông minh, quay 4K HDR
+  - Pin & sạc: Dùng cả ngày, sạc nhanh 50% trong ~20 phút, USB-C Power Delivery
+  - Bộ nhớ trong: 256GB, 512GB, 1TB
+  - Kết nối: 5G, Wi-Fi 7, Bluetooth 6, eSIM (đa SIM linh hoạt)
+  - Apple Intelligence (AI): Đầy đủ
+  - Bảo mật: Face ID thế hệ mới, bảo mật nâng cao dữ liệu AI
+  - Chống nước/bụi: Chuẩn IP68 (tối đa 6m trong 30 phút)
+  - Màu sắc: Tím Oải Hương, Xanh Lá Xô Thơm, Xanh Lam Khói, Trắng, Đen
+---
+# Product 40461
+- Code: 40461
+- Name: Samsung Galaxy S25 Ultra 5G 256GB Chính Hãng
+- Slug: samsung-galaxy-s25-ultra-256gb
+- Price: 25890000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-s25-ultra-256gb.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản: Giá bán hiện tại
+  - Samsung Galaxy S25 Ultra 256GB: 24.990.000đ
+  - Samsung Galaxy S25 Ultra 512GB: 28.490.000đ
+  - Samsung Galaxy S25 Ultra 1TB: 29.990.000đ
+  - Tiêu chí: Samsung Galaxy S25 Ultra
+  - Màn hình: 6.9 inch
+  - Màu sắc: 7 màu titanium
+  - Cổng kết nối: USB-C 3.2, UWB
+  - Dung lượng pin: 5000mAh
+  - Thời gian sử dụng: 31 giờ xem video
+  - Camera chính: 200MP
+  - Bút S Pen: Có (tích hợp)
+  - RAM: 12GB
+  - Camera tele: 50MP (3x) + 10MP (5x)
+  - Kích thước màn hình: 6.9 inch
+  - Chip xử lý: Snapdragon 8 Elite
+  - Camera siêu rộng: 50MP
+  - Bluetooth: 5.4
+  - Tính năng AI: Galaxy AI 2.0
+  - Mật độ điểm ảnh: 460 ppi
+  - Trọng lượng: 218g
+---
+# Product 43889
+- Code: 43889
+- Name: Samsung Galaxy Z Fold7 5G 256GB Chính Hãng
+- Slug: samsung-galaxy-z-fold7-5g-256gb
+- Price: 37890000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-z-fold7-5g-256gb.html
+- Category: Điện thoại
+- Specifications:
+  - Thông số: Chi tiết
+  - Màn hình chính: 8.0" (2184 x 1968)
+  - Màn hình phụ: 6.5" FHD+
+  - Camera sau: 200MP + 12MP + 10MP
+  - Camera trước: 10MP
+  - Cover camera: 10MP
+  - Chipset: Snapdragon 8 Elite for Galaxy
+  - RAM: 12GB
+  - Bộ nhớ trong: 256GB
+  - Pin: 4400mAh (24h video)
+  - Hệ điều hành: Android
+  - Phiên bản: Giá bán chính thức
+  - Samsung Galaxy Z Fold 7 256GB: 38.490.000đ
+  - Samsung Galaxy Z Fold 7 512GB: 41.990.000 đ
+  - Tiêu chí: Samsung Galaxy Z Fold7 5G 256GB
+  - Camera chính: 200MP F1.7
+  - Hệ thống camera: Triple (200MP+12MP+10MP)
+  - CPU: 8 nhân (4.47GHz, 3.5GHz)
+  - Video quay: UHD 8K @30fps
+  - Trọng lượng: 215g
+  - Kích thước gập: 158.4 x 72.8 x 8.9mm
+  - Công nghệ bổ sung: UWB, Samsung DeX
+  - Camera under-display: Không có
+  - Kết nối: Wi-Fi 7, Bluetooth 5.4
+---
+# Product 30609
+- Code: 30609
+- Name: iPhone 15 128GB Chính hãng (VN/A)
+- Slug: apple-iphone-15-128gb-cty-cac328
+- Price: 16890000
+- Url: https://didongviet.vn/dien-thoai/apple-iphone-15-128gb-cty-cac328.html
+- Category: Điện thoại
+- Specifications:
+  - Thông số: iPhone 15 128GB | Chính hãng VN/A
+  - Kích thước màn hình: 6.1 inches
+  - Công nghệ màn hình: OLED, Dynamic Island, 2000 nits
+  - Camera sau: Camera chính: 48MP, f/1.6, 26mm, Focus Pixels 100%, hỗ trợ ảnh có độ phân giải siêu caoCamera góc siêu rộng: 12MP, ƒ/2.4, 13 mm, Focus Pixels 100%, Độ phóng đại quang học 2x, độ thu nhỏ quang học 2x; phạm vi thu phóng quang học 4x
+  - Camera trước: 12MP, ƒ/1.9, Tự động lấy nét theo pha Focus Pixels
+  - Chipset: Apple A16 Bionic
+  - Công nghệ NFC: Có
+  - Bộ nhớ trong: 128 GB
+  - Thẻ SIM: Sim kép (nano-Sim và e-Sim) - Hỗ trợ 2 e-Sim
+  - Hệ điều hành: iOS 17 (có thể cập nhật lên iOS 18)
+  - Độ phân giải màn hình: 2556 x 1179 pixels
+  - Tính năng màn hình: Dynamic IslandMàn hình HDRTrue ToneDải màu rộng (P3)Haptic TouchTỷ lệ tương phản 2.000.000:1Độ sáng tối đa 1000 nit460 ppiLớp phủ kháng dầu chống in dấu vân tayHỗ trợ hiển thị đồng thời nhiều ngôn ngữ và ký tự
+  - Loại CPU: CPU 6 lõi với 2 lõi hiệu năng và 4 lõi tiết kiệm điện
+  - Phiên bản: Giá bán hiện tại tại Di Động Việt
+  - iPhone 15 128GB Chính hãng (VN/A): 16.890.000đ
+  - Tiêu chí: iPhone 15
+  - Màn hình: 6.1 inch, Super Retina XDR, 60Hz
+  - Màu sắc: Đen, Xanh dương, Hồng, Xanh lá, Vàng
+  - Cổng kết nối: USB-C, USB 2.0
+  - Dung lượng pin: Lớn hơn 5% so với iPhone 14
+  - Thời gian sử dụng: 20h video, 16h stream, 80h audio
+  - Camera: 48MP Fusion, 12MP UW, zoom số 2x
+  - Chip: A16 Bionic (4nm)
+  - Nút bấm: Nút gạt rung truyền thống
+  - Vật liệu: Nhôm, Ceramic Shield
+---
+# Product 30616
+- Code: 30616
+- Name: iPhone 15 Pro 256GB Chính hãng (VN/A)
+- Slug: apple-iphone-15-pro-256gb-cty-6d888f
+- Price: 27090000
+- Url: https://didongviet.vn/dien-thoai/apple-iphone-15-pro-256gb-cty-6d888f.html
+- Category: Điện thoại
+- Specifications:
+  - Tiêu Chí: iPhone 15 Pro 256GB
+  - Dung lượng khả dụng: ~239GB (sau iOS)
+  - Ảnh ProRaw: ~2.390 ảnh (100MB/ảnh)
+  - Video 4K ProRes: ~40 phút
+  - Ứng dụng: ~239 ứng dụng (1GB/ứng dụng)
+  - Giá bán tại Di Động Việt: Từ 27.590.000 VNĐ
+---
+# Product 30620
+- Code: 30620
+- Name: iPhone 15 Pro Max 256GB Chính hãng (VN/A)
+- Slug: iphone-15-pro-max
+- Price: 25990000
+- Url: https://didongviet.vn/dien-thoai/iphone-15-pro-max.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản bộ nhớ: Giá bán hiện tại
+  - iPhone 15 Pro Max 256GB: Từ 27.990.000 đ
+  - iPhone 15 Pro Max 512GB: Từ 31.990.000 đ
+  - iPhone 15 Pro Max 1TB: Từ 37.790.000đ
+  - Tiêu chí: iPhone 15 Pro Max
+  - Dung lượng khả dụng: ~240GB (Sau khi cài iOS)
+  - Lưu trữ ảnh ProRaw: ~2,400 ảnh (100MB/ảnh)
+  - Video 4K ProRes: ~40 phút (6GB/phút)
+  - Ứng dụng: ~240 ứng dụng (1GB/ứng dụng)
+  - Chip xử lý: A17 Pro (3nm)
+  - Khung viền: Titanium
+  - Màu sắc: Titan Tự nhiên, Titan Trắng, Titan Đen, Titan Xanh
+  - Cổng kết nối: USB-C (USB 3.0, 10Gb/s)
+  - Dung lượng pin: 4422 mAh
+  - Thời gian sử dụng: Lên đến 29 giờ phát video
+  - Camera tele: Zoom quang học 5x (12MP)
+  - Camera chính: 48MP, f/1.78, cảm biến lớn hơn
+  - Nút bên cạnh: Nút Action tùy chỉnh
+  - Viền màn hình: Siêu mỏng
+  - Độ sáng màn hình: 2000 nits
+  - RAM: 8GB
+  - Trọng lượng: 221 gram
+  - Wi-Fi: Wi-Fi 6E
+---
+# Product 38205
+- Code: 38205
+- Name: iPhone 16 Plus 256GB Chính hãng (VN/A)
+- Slug: apple-iphone-16-plus-256gb-cty-5fd52c
+- Price: 26690000
+- Url: https://didongviet.vn/dien-thoai/apple-iphone-16-plus-256gb-cty-5fd52c.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản: Giá bán hiện tại
+  - iPhone 16 Plus 256GB: 24.990.000đ
+  - Thông số: iPhone 16 Plus 256GB
+  - Kích thước màn hình: 6.7 inch
+  - Công nghệ màn hình: Super Retina XDR OLED
+  - Chip xử lý: Apple A18
+  - Camera chính: 48MP, f/1.6, Focus Pixels 100%
+  - Camera góc rộng: 12MP, f/2.2, Focus Pixels 100%
+  - Thời lượng pin: Xem video: 27 giờ
+  - Công nghệ sạc: MagSafe 25W, sạc nhanh 20W
+  - Nút mới: Camera Control
+  - Wi-Fi: Wi-Fi 7
+  - Bluetooth: 5.3
+  - Trọng lượng: 199g
+---
+# Product 38214
+- Code: 38214
+- Name: iPhone 16 Pro Max 256GB Chính Hãng (VN/A)
+- Slug: iphone-16-pro-max
+- Price: 30290000
+- Url: https://didongviet.vn/dien-thoai/iphone-16-pro-max.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản: Giá bán hiện tại
+  - iPhone 16 Pro Max 256GB: 30.290.000đ
+  - iPhone 16 Pro Max 512GB: Từ 36.990.000đ
+  - iPhone 16 Pro Max 1TB: Từ 42.990.000đ
+  - Tiêu chí: iPhone 16 Pro Max
+  - Giá bán tại Di Động Việt: Từ 30.790.000đ
+  - Dung lượng khả dụng: ~235GB (Sau khi cài iOS)
+  - Lưu trữ ảnh ProRaw: ~2,350 ảnh (100MB/ảnh)
+  - Video 4K ProRes: ~40 phút (6GB/phút)
+  - Ứng dụng: ~235 ứng dụng (1GB/ứng dụng)
+  - Thông số kỹ thuật: iPhone 16 Pro Max
+  - Màn hình: 6.9 inch, Super Retina XDR OLED
+  - Kích thước màn hình: 6.9 inch (17.5 cm)
+  - Độ phân giải màn hình: 2868x1320 pixel
+  - Công nghệ màn hình: ProMotion 120Hz, MLA, 2000 nits
+  - Tần số quét màn hình: 120Hz
+  - Chất liệu khung: Titanium
+  - Kích thước: 163 x 77.6 x 8.3 mm
+  - Trọng lượng sản phẩm: 227 g (0.5 pound)
+  - Phím cứng: Tăng/giảm âm lượng, Nút Tác Vụ, Điều Khiển Camera, Nút sườn
+  - Chip xử lý: Apple A18 Pro
+  - CPU: 6 lõi
+  - GPU: 6 lõi
+  - RAM: 8GB
+  - Dung lượng bộ nhớ trong: 256GB, 512GB, 1TB
+  - Camera trước: 12 MP
+  - Camera sau: 48MP + 48MP UW + 12MP Tele 5x
+  - Thu phóng quang học: 5X
+  - Face ID: Có
+  - Cổng sạc: USB-C
+  - SIM: SIM kép (nano-SIM và eSIM)
+  - Màu sắc: Titan Đen, Titan Trắng, Titan Tự Nhiên và Titan Sa Mạc
+  - Pin (Thời gian xem Video): 33 giờ
+  - Kết nối mạng: 5G, LTE Wi-Fi 7
+  - Kết nối khác: Bluetooth 5.3, NFC
+  - Chống nước: IP68
+  - Cổng kết nối: USB 3, Thunderbolt 40 Gbps
+  - Thời gian sử dụng: 33h video, 29h stream, 105h audio
+  - Chipset: A18 Pro (3nm thế hệ 2)
+  - Viền màn hình: 1.2mm
+  - Nút Camera Control: Có
+---
+# Product 41991
+- Code: 41991
+- Name: Samsung Galaxy A56 5G 128GB Chính Hãng
+- Slug: samsung-galaxy-a56-5g-128gb
+- Price: 8390000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-a56-5g-128gb.html
+- Category: Điện thoại
+- Specifications:
+  - Tiêu chí: Galaxy A56 5G
+  - Chipset: Exynos 1580 (mạnh hơn)
+  - Màn hình: Super AMOLED 6.7 inch
+  - Camera chính: 50MP (cải thiện chụp đêm)
+  - Camera selfie: 12MP (hỗ trợ quay 4K)
+  - Sạc nhanh: 45W (nhanh hơn)
+  - Hệ điều hành: Android 15, One UI 7
+  - Chống nước: IP67
+  - GPU: Xclipse 540 (mạnh hơn)
+---
+# Product 43892
+- Code: 43892
+- Name: Samsung Galaxy Z Flip7 256GB Chính Hãng
+- Slug: samsung-galaxy-z-flip7-5g-256gb
+- Price: 21990000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-z-flip7-5g-256gb.html
+- Category: Điện thoại
+- Specifications:
+  - Thông số: Chi tiết
+  - Màn hình chính: 6.9 inch Dynamic AMOLED 2X (2520x1080)
+  - Màn hình phụ: 4.1 inch (1048x948)
+  - Camera sau: 50MP + 12MP (zoom 2x quang học, 10x số)
+  - Camera trước: 10MP (f/2.2)
+  - Chip xử lý: Exynos 2500 10 nhân (3.3GHz, 2.74GHz, 2.36GHz, 1.8GHz)
+  - RAM: 12GB
+  - Bộ nhớ trong: 256GB
+  - Pin: 4300mAh
+  - Hệ điều hành: Android
+  - Kết nối: 5G, Wi-Fi 6E, Bluetooth 5.4, NFC
+  - Phiên bản: Giá bán chính thức
+  - Samsung Galaxy Z Flip 7 256GB: 22.590.000đ
+  - Samsung Galaxy Z Flip 7 512GB: 25.790.000đ
+  - Tiêu chí: Galaxy Z Flip7 5G 256GB
+  - Màu sắc: 4 màu mới
+  - Cổng kết nối: USB-C 3.2 Gen 1, Wi-Fi 6E, Bluetooth 5.4
+  - Dung lượng pin: 4300mAh
+  - Thời gian sử dụng: Lên tới 31 giờ phát video
+  - Kích thước gập: 85.5 x 75.2 x 13.7mm
+  - Trọng lượng: 188g
+  - CPU: Exynos 2500 10 nhân (3.3GHz, 2.74GHz, 2.36GHz, 1.8GHz)
+  - USB: USB-C 3.2 Gen 1
+  - Wi-Fi: 802.11be (6GHz)
+  - Camera zoom: Quang học 2x, số 10x
+  - Galaxy AI: Now Bar, Now Brief
+  - Gemini AI: Hỗ trợ 45 ngôn ngữ
+---
+# Product 1424
+- Code: 1424
+- Name: iPhone 11 64GB Chính Hãng (VN/A)
+- Slug: iphone-11-64gb-chinh-h-ng-d-active-mau-den
+- Price: 7590000
+- Url: https://didongviet.vn/dien-thoai/iphone-11-64gb-chinh-h-ng-d-active-mau-den.html
+- Category: Điện thoại
+- Specifications:
+  - Thông số: Chi tiết
+  - Kích thước màn hình: 6.1 inches
+  - Công nghệ màn hình: Liquid Retina HD LCD
+  - Camera sau: Camera kép 12MP
+  - Camera trước: TrueDepth 12MP
+  - Chipset: Apple A13 Bionic
+  - Công nghệ NFC: Có
+  - Bộ nhớ trong: 64GB
+  - Thẻ SIM: Dual SIM (nano-SIM + eSIM)
+  - Hệ điều hành: iOS
+  - Độ phân giải màn hình: 1792 x 828 pixels
+  - Tính năng màn hình: True Tone, Wide Color, Haptic Touch
+  - Loại CPU: CPU 6 lõi với 2 lõi hiệu năng và 4 lõi tiết kiệm điện
+  - Phiên bản: Giá bán hiện tại
+  - iPhone 11 64GB: 8.290.000 đ
+  - iPhone 11 128GB: 8.990.000 đ
+  - iPhone 11 256GB: 10.990.000 đ
+  - Tiêu chí: iPhone 11 64GB
+  - Màn hình: 6.1 inch Liquid Retina HD
+  - Thời lượng pin: 17 giờ
+  - Giá thành: Thấp hơn
+  - Kích thước: 6.1 inch
+  - Trọng lượng: 194g
+  - Pin: 17 giờ phát video
+  - Giá bán: Rẻ hơn
+  - Màu sắc: 6 màu
+  - Chip: A13 Bionic
+  - Chống nước: IP68
+---
+# Product 40747
+- Code: 40747
+- Name: Samsung Galaxy S25 Ultra 5G 512GB Chính Hãng
+- Slug: samsung-galaxy-s25-ultra-512gb
+- Price: 28490000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-s25-ultra-512gb.html
+- Category: Điện thoại
+- Specifications:
+  - Tiêu chí: Samsung S25 Ultra 256GB
+  - Dung lượng: 256GB
+  - Lưu trữ ảnh 200MP (ước tính): ~10.000 ảnh
+  - Lưu trữ video 8K (ước tính): ~4 giờ
+  - Đối tượng phù hợp: Người dùng cơ bản
+  - Giá bán: 26.790.000đ
+---
+# Product 42640
+- Code: 42640
+- Name: Samsung Galaxy A56 5G 128GB Chính Hãng (BHĐT)
+- Slug: samsung-galaxy-a56-5g-sm-a566f-ds-8gb-128gb-cty-da-kich-hoat-f1920e
+- Price: 7690000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-a56-5g-sm-a566f-ds-8gb-128gb-cty-da-kich-hoat-f1920e.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 41929
+- Code: 41929
+- Name: Samsung Galaxy S25 Ultra 5G 256GB Chính Hãng (BHĐT)
+- Slug: samsung-galaxy-s25-ultra-sm-s938b-ds-12gb-256gb-cty-da-kich-hoat-aa944e
+- Price: 24190000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-s25-ultra-sm-s938b-ds-12gb-256gb-cty-da-kich-hoat-aa944e.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 43890
+- Code: 43890
+- Name: Samsung Galaxy Z Fold7 5G 512GB Chính Hãng
+- Slug: samsung-galaxy-z-fold-7-5g-512gb
+- Price: 40990000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-z-fold-7-5g-512gb.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản: Giá bán chính thức
+  - Samsung Galaxy Z Fold7 5G 512GB/12GB: 50.990.000đ
+  - Tiêu chí: Galaxy Z Fold7 5G 512GB
+  - Màn hình chính: 8.0" (2184 x 1968)
+  - Màn hình phụ: 6.5" FHD+
+  - Camera chính: 200MP F1.7
+  - Camera under-display: Không có
+  - CPU: 8 nhân (4.47GHz, 3.5GHz)
+  - Chipset: Snapdragon 8 Elite for Galaxy
+  - Trọng lượng: 215g
+  - Kết nối: Wi-Fi 7, Bluetooth 5.4
+  - Bộ nhớ: 512GB/12GB RAM
+  - Pin: 4400mAh (24h video)
+---
+# Product 1425
+- Code: 1425
+- Name: iPhone 11 128GB Chính Hãng (VN/A)
+- Slug: iphone-11-128gb-chinh-hang-1
+- Price: 7590000
+- Url: https://didongviet.vn/dien-thoai/iphone-11-128gb-chinh-hang-1.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản: Giá bán hiện tại
+  - iPhone 11 128GB: 8.990.000 đ
+  - Tiêu chí: iPhone 11 128GB
+  - Màn hình: 6.1 inch Liquid Retina HD
+  - Màu sắc: 6 màu
+  - Cổng kết nối: Lightning + sạc nhanh 18W
+  - Dung lượng pin: 3110 mAh
+  - Thời gian sử dụng: 17 giờ phát video
+  - Công nghệ màn hình: Liquid Retina HD LCD
+  - Camera sau: Camera kép 12MP
+  - Chip: A13 Bionic
+  - Chống nước: IP68
+---
+# Product 38201
+- Code: 38201
+- Name: iPhone 16 128GB Chính Hãng (VN/A)
+- Slug: apple-iphone-16-128gb-cty-06adc2
+- Price: 20690000
+- Url: https://didongviet.vn/dien-thoai/apple-iphone-16-128gb-cty-06adc2.html
+- Category: Điện thoại
+- Specifications:
+  - Thông số: Chi tiết
+  - Kích thước màn hình: 6.1 inches
+  - Công nghệ màn hình: OLED, MLA, 2000 nits, Dynamic Island
+  - Camera sau: Camera chính: 48MP, f/1.6, 26mm, Focus Pixels 100%, hỗ trợ ảnh có độ phân giải siêu caoCamera góc siêu rộng: 12MP, ƒ/2.2, 13 mm, Focus Pixels 100%
+  - Camera trước: 12MP, ƒ/1.9, Tự động lấy nét theo pha Focus Pixels
+  - Chipset: Apple A18
+  - Công nghệ NFC: Có
+  - Bộ nhớ trong: 128 GB
+  - Thẻ SIM: Sim kép (nano-Sim và e-Sim) - Hỗ trợ 2 e-Sim
+  - Hệ điều hành: iOS 18
+  - Độ phân giải màn hình: 2556 x 1179 pixels
+  - Tính năng màn hình: Dynamic Island, Màn hình HDR, True Tone, Dải màu rộng (P3), Haptic Touch, Tỷ lệ tương phản 2.000.000:1, Độ sáng tối đa 1000 nit, 460 ppi
+  - Loại CPU: CPU 6 lõi mới với 2 lõi hiệu năng và 4 lõi tiết kiệm điện
+  - Phiên bản: Giá bán tại Di Động Việt
+  - iPhone 16 thường 128GB: Từ 18.990.000đ
+  - iPhone 16 thường 256GB: Từ 21.990.000đ
+  - iPhone 16 thường 512GB: Từ 27.290.000đ
+  - Tiêu chí: iPhone 16
+  - Màn hình: 6.1 inch, Super Retina XDR, 60Hz
+  - Màu sắc: Xanh Lưu Ly, Xanh Mòng Két, Hồng, Trắng và Đen
+  - Cổng kết nối: USB-C, USB 2.0
+  - Thời gian sử dụng: 22h video, 18h stream, 80h audio
+  - Camera: 48MP Fusion, 12MP UW, macro, video 3D
+  - Chip: A18, 8GB RAM
+  - Nút bấm: Action Button, Camera Control
+---
+# Product 38207
+- Code: 38207
+- Name: iPhone 16 Pro 128GB Chính Hãng (VN/A)
+- Slug: iphone-16-pro
+- Price: 25490000
+- Url: https://didongviet.vn/dien-thoai/iphone-16-pro.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản: Giá bán tại Di Động Việt
+  - iPhone 16 Pro 128GB: Từ 24.590.000đ
+  - iPhone 16 Pro 256GB: Từ 27.690.000đ
+  - iPhone 16 Pro 512GB: Đang cập nhật
+  - iPhone 16 Pro 1TB: Từ 38.490.000đ
+  - Tiêu Chí: iPhone 16 Pro 128GB
+  - Giá bán tại Di Động Việt: 24.590.000 VNĐ
+  - Dung lượng khả dụng: ~115GB (sau khi cài iOS)
+  - Lưu trữ ảnh ProRAW: ~1.150 ảnh (100MB/ảnh)
+  - Video 4K ProRes: ~19 phút (6GB/phút)
+  - Ứng dụng trung bình: ~115 ứng dụng (1GB/app)
+  - Chênh lệch giá: Cơ bản
+  - Thông số kỹ thuật: iPhone 16 Pro
+  - Màn hình: 6.3" OLED ProMotion 120Hz
+  - Kích thước màn hình: 6.3 inch (16 cm)
+  - Độ phân giải màn hình: 2622x1206 pixel
+  - Công nghệ màn hình: ProMotion 120Hz với công nghệ MLA, độ sáng 2000 nits
+  - Tần số quét màn hình: 120Hz
+  - Chất liệu khung: Titanium
+  - Kích thước: 149.6 x 71.5 x 8.3 mm
+  - Trọng lượng sản phẩm: 199 g (0.44 pound)
+  - Phím cứng: Tăng/giảm âm lượng, Nút Tác Vụ, Điều Khiển Camera, Nút sườn
+  - Chip xử lý: Apple A18 Pro
+  - CPU: 6 lõi
+  - GPU: 6 lõi
+  - RAM: 8GB
+  - Dung lượng bộ nhớ trong: 128GB, 256GB, 512GB, 1TB
+  - Camera trước: 12 MP
+  - Camera sau: Camera chính 48MP + Ultra Wide 48MP + Telephoto 12MP (zoom quang 5x)
+  - Thu phóng quang học: 5X
+  - Face ID: Có
+  - Cổng sạc: USB-C
+  - SIM: SIM kép (nano-SIM và eSIM)
+  - Màu sắc: Titan Sa Mạc, Titan Trắng, Titan Tự Nhiên, Titan Đen
+  - Pin (Thời gian xem Video): 27 giờ
+  - Kết nối mạng: 5G, LTE Wi-Fi 7
+  - Kết nối khác: Bluetooth 5.3, NFC
+  - Chống nước: IP68
+  - Tiêu chí: iPhone 16 Pro
+  - Cổng kết nối: USB 3, 10 Gbps
+  - Thời gian sử dụng: Lên đến 27 giờ xem video
+  - Chipset: A18 Pro (tiến trình 3nm thế hệ 2)
+  - Khung viền: Titan cải tiến (nhẹ hơn)
+  - Viền màn hình: 1.2mm
+  - Nút Camera Control: Có
+  - Chip: A18 Pro (3nm gen 2)
+  - Camera: 48MP + Ultra Wide 48MP
+  - Zoom: Quang học 5x, kỹ thuật số 25x
+  - Tính năng độc quyền: Camera Control, Apple Intelligence
+---
+# Product 42003
+- Code: 42003
+- Name: Samsung Galaxy A06 5G 128GB Chính Hãng
+- Slug: samsung-galaxy-a06-5g-128gb
+- Price: 2890000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-a06-5g-128gb.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 29624
+- Code: 29624
+- Name: Samsung Galaxy A34 5G 128GB Chính Hãng
+- Slug: samsung-galaxy-a34-128gb
+- Price: 5790000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-a34-128gb.html
+- Category: Điện thoại
+- Specifications:
+  - Thông số: Chi tiết
+  - Kích thước màn hình: 6.6 inch
+  - Công nghệ màn hình: Super AMOLED 120Hz
+  - Camera sau: 48MP + 8MP + 5MP
+  - Camera trước: 13MP
+  - Chipset: MediaTek Dimensity 1080
+  - Công nghệ NFC: Có
+  - Bộ nhớ trong: 128GB
+  - SIM: Dual-SIM, Nano-SIM
+  - Hệ điều hành: Android
+  - Độ phân giải: 1080 x 2340 (FHD+)
+  - Loại CPU: Octa-Core
+  - Phiên bản: Giá bán hiện tại
+  - Samsung Galaxy A34 5G 6GB/128GB: 5.790.000đ
+  - Samsung Galaxy A34 5G 8GB/256GB: Đang cập nhật
+  - Tiêu chí: Galaxy A34 5G
+  - Màn hình: 6.6 inch Super AMOLED
+  - Màu sắc: 4 màu (có Xanh Lime mới)
+  - Cổng kết nối: USB-C 2.0, Jack 3.5mm
+  - Dung lượng pin: 5000mAh
+  - Thời gian sử dụng: 22 giờ internet
+  - Chip xử lý: MediaTek Dimensity 1080
+  - Camera chính: 48MP f/1.8 + OIS
+  - Kích thước: 161.3 x 78.1 x 8.2mm
+  - Độ sáng màn hình: 1000 nits
+  - Thiết kế: Camera đơn lẻ, viền đều
+---
+# Product 38204
+- Code: 38204
+- Name: iPhone 16 Plus 128GB Chính hãng (VN/A)
+- Slug: iphone-16-plus
+- Price: 23990000
+- Url: https://didongviet.vn/dien-thoai/iphone-16-plus.html
+- Category: Điện thoại
+- Specifications:
+  - Thông số: iPhone 16 Plus 128GB Chính hãng VN/A
+  - Kích thước màn hình: 6.7 inches
+  - Công nghệ màn hình: 60Hz, độ sáng tối đa 2000 nits
+  - Camera sau: 48MP Fusion + 12MP Ultra Wide (khẩu độ f/2.2)
+  - Camera trước: 12MP, ƒ/1.9, Tự động lấy nét theo pha Focus Pixels
+  - Chipset: A18 (tiến trình 3nm thế hệ 2)
+  - Công nghệ NFC: Có
+  - Bộ nhớ trong: 128 GB
+  - Thẻ SIM: Sim kép (nano-Sim và e-Sim) - Hỗ trợ 2 e-Sim
+  - Hệ điều hành: iOS 18
+  - Độ phân giải màn hình: 2796 x 1290-pixel
+  - Tính năng màn hình: Dynamic IslandMàn hình HDRTrue ToneDải màu rộng (P3)Haptic TouchTỷ lệ tương phản 2.000.000:1Độ sáng tối đa 1000 nit460 ppiLớp phủ kháng dầu chống in dấu vân tayHỗ trợ hiển thị đồng thời nhiều ngôn ngữ và ký tự
+  - Loại CPU: CPU 6 lõi mới với 2 lõi hiệu năng và 4 lõi tiết kiệm điện
+  - Phiên bản: Giá bán tại Di Động Việt
+  - iPhone 16 Plus 128GB: Từ 21.990.000đ
+  - iPhone 16 Plus 256GB: Từ 24.990.000đ
+  - iPhone 16 Plus 512GB: Từ 29.290.000đ
+  - Tiêu chí: iPhone 16 Plus
+  - Màn hình: 6.7 inch, Super Retina XDR OLED
+  - Màu sắc: Xanh Lưu Ly, Xanh Mòng Két, Hồng, Trắng và Đen
+  - Cổng kết nối: USB-C (USB 2.0)
+  - Thời gian sử dụng: Lên đến 27 giờ xem video
+  - Camera: 48MP Fusion, 12MP UW, macro, video 3D
+  - Chip: A18, 8GB RAM
+  - Nút bấm: Action Button, Camera Control
+  - Dung lượng pin: Lớn hơn iPhone 16, chưa công bố cụ thể
+  - Khung viền: Nhôm
+  - Viền màn hình: Không đổi
+  - RAM: 8GB
+  - Nút Camera Control: Có
+---
+# Product 42044
+- Code: 42044
+- Name: iPhone 16e 128GB Chính Hãng (VN/A)
+- Slug: iphone-16e-128gb
+- Price: 15190000
+- Url: https://didongviet.vn/dien-thoai/iphone-16e-128gb.html
+- Category: Điện thoại
+- Specifications:
+  - Thông số: iPhone 16e 128GB Chính hãng (VN/A)
+  - Kích thước màn hình: 6.1 inches
+  - Công nghệ màn hình: OLED, 60Hz, 800 nits
+  - Camera sau: Camera chính: 48MP, f/1.6, 26mm, Focus Pixels 100%
+  - Camera trước: 12MP, ƒ/1.9, Tự động lấy nét theo pha Focus Pixels
+  - Chipset: Apple A18
+  - Công nghệ NFC: Có
+  - Bộ nhớ trong: 128 GB
+  - Thẻ SIM: Sim kép (nano-Sim và e-Sim) - Hỗ trợ 2 e-Sim
+  - Hệ điều hành: iOS 18
+  - Độ phân giải màn hình: 2532 x 1170 pixels
+  - Tính năng màn hình: Dynamic IslandMàn hình HDRTrue ToneDải màu rộng (P3)Haptic TouchTỷ lệ tương phản 2.000.000:1Độ sáng tối đa 1200 nits
+  - Loại CPU: CPU 6 lõi với 2 lõi hiệu năng và 4 lõi tiết kiệm điện
+  - Phiên bản: Giá bán hiện tại tại Di Động Việt
+  - iPhone 16e 128GB: 15.190.000₫
+  - iPhone 16e 256GB: 19.290.000₫
+  - iPhone 16e 512GB: 24.990.000₫
+  - Tiêu chí: iPhone 16e
+  - Màn hình: 6.1 inch
+  - Màu sắc: Đen, trắng
+  - Cổng kết nối: USB-C (USB 2.0)
+  - Thời gian sử dụng: 26 giờ video
+  - Camera: 48MP Fusion (đơn)
+  - Chip: A18 (4-core GPU)
+  - Nút bấm: Chỉ Action
+  - Dung lượng pin: 3,961 mAh
+---
+# Product 43893
+- Code: 43893
+- Name: Samsung Galaxy Z Flip7 512GB Chính Hãng
+- Slug: samsung-galaxy-z-flip-7-5g-512gb
+- Price: 25990000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-z-flip-7-5g-512gb.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản: Giá bán chính thức
+  - Samsung Galaxy Z Flip7 5G 512GB: 32.990.000đ
+  - Tiêu chí: Galaxy Z Flip7 5G 512GB
+  - Màn hình chính: 6.9 inch Dynamic AMOLED 2X (2520x1080)
+  - Màn hình phụ: 4.1 inch Super AMOLED (1048x948)
+  - Màu sắc: Xanh Navy, Đen Jet, Đỏ Coral, Xanh Mint
+  - Cổng kết nối: Wi-Fi 6E/7 (6GHz), Bluetooth 5.4
+  - Dung lượng pin: 4300mAh
+  - Thời gian sử dụng: Lên tới 31 giờ phát video
+  - CPU: Exynos 2500 10 nhân (3.3GHz, 2.74GHz, 2.36GHz, 1.8GHz)
+  - Bộ nhớ khả dụng: 479.8GB
+  - Galaxy AI: Now Bar, Now Brief, Gemini AI 45 ngôn ngữ
+  - Samsung DeX: Có hỗ trợ
+  - Trọng lượng: 188g
+  - Kích thước gập: 85.5 x 75.2 x 13.7mm
+---
+# Product 13019
+- Code: 13019
+- Name: Samsung Galaxy Z Flip4 5G 128GB Chính Hãng
+- Slug: samsung-galaxy-z-flip4-5g-128gb
+- Price: 11390000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-z-flip4-5g-128gb.html
+- Category: Điện thoại
+- Specifications:
+  - Thông số: Chi tiết
+  - Kích thước màn hình: 6.7 inches
+  - Công nghệ màn hình: Dynamic AMOLED 2X, 120Hz
+  - Camera sau: 12MP + 12MP (góc rộng + siêu rộng)
+  - Camera trước: 10MP
+  - Chipset: Snapdragon 8+ Gen 1
+  - Công nghệ NFC: Có
+  - Bộ nhớ trong: 128GB
+  - Thẻ SIM: Dual-SIM (nano-SIM và e-SIM)
+  - Hệ điều hành: Android 12, One UI 4.1
+  - Độ phân giải màn hình: 2640 x 1080 (FHD+)
+  - Tính năng màn hình: Tần số quét 120Hz, HDR10+
+  - Loại CPU: Octa-Core
+  - Phiên bản: Giá bán hiện tại
+  - Samsung Galaxy Z Flip4 5G 128GB: 11.390.000đ
+  - Samsung Galaxy Z Flip4 5G 256GB: 11.990.000đ
+  - Tiêu chí: Samsung Galaxy Z Flip4 5G 128GB
+  - Màn hình: 6.7 inch FHD+ (2640 x 1080)
+  - Màu sắc: Tím Bora, Xám Graphite, Hồng Vàng, Xanh Lovebird
+  - Cổng kết nối: USB Type-C 2.0
+  - Dung lượng pin: 3700 mAh
+  - Thời gian sử dụng: 19 giờ phát video
+  - RAM: 8GB
+  - Trọng lượng: 187g
+  - Kích thước mở: 165.2 x 71.9 x 6.9mm
+  - Kích thước gấp: 84.9 x 71.9 x 15.9mm
+  - Hỗ trợ S Pen: Không
+  - Samsung DeX: Không
+  - Flex Mode: Có
+  - Chip xử lý: Snapdragon 8+ Gen 1 (4nm)
+  - Pin: 3700mAh
+  - Sạc nhanh: 25W
+  - Mặt kính: Corning Gorilla Glass Victus+
+  - Độ bền bản lề: Hơn 200.000 lần gập
+  - Chống nước: IPX8 (sâu 1.5m trong 30 phút)
+  - Camera chính: 12MP, cảm biến lớn hơn
+  - Màn hình ngoài: 1.9 inch, nhiều tiện ích hơn
+---
+# Product 13198
+- Code: 13198
+- Name: iPhone 14 Pro Max 256GB Chính hãng (VN/A)
+- Slug: iphone-14-pro-max-256gb
+- Price: 26990000
+- Url: https://didongviet.vn/dien-thoai/iphone-14-pro-max-256gb.html
+- Category: Điện thoại
+- Specifications:
+  - Tiêu chí: iPhone 14 Pro Max 256GB
+  - Dung lượng khả dụng: ~239GB (sau khi cài iOS)
+  - Lưu trữ ảnh ProRAW: ~2.390 ảnh (100MB/ảnh)
+  - Video 4K ProRes: ~40 phút (6GB/phút)
+  - Ứng dụng: ~239 ứng dụng (1GB/ứng dụng)
+  - Giá bán: 26.990.000VNĐ
+---
+# Product 14675
+- Code: 14675
+- Name: Samsung Galaxy S23 Plus 5G 512GB Chính Hãng
+- Slug: samsung-galaxy-s23-plus-5g-512gb
+- Price: 18790000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-s23-plus-5g-512gb.html
+- Category: Điện thoại
+- Specifications:
+  - Tiêu chí: S23 Plus 256GB
+  - Dung lượng: 256GB
+  - Lưu trữ ảnh: 50.000 ảnh chất lượng cao
+  - Video 4K: 15 giờ video 4K
+  - Ứng dụng/Game: 100+ apps, 15-20 game nặng
+  - Đối tượng phù hợp: Người dùng cơ bản
+  - Giá bán: 18.790.000đ
+---
+# Product 13199
+- Code: 13199
+- Name: iPhone 14 Pro Max 512GB Chính hãng (VN/A)
+- Slug: iphone-14-pro-max-512gb
+- Price: 34190000
+- Url: https://didongviet.vn/dien-thoai/iphone-14-pro-max-512gb.html
+- Category: Điện thoại
+- Specifications:
+  - Tiêu chí: iPhone 14 Pro Max 512GB
+  - Dung lượng khả dụng: ~495GB (sau khi cài iOS)
+  - Lưu trữ ảnh ProRAW: ~4.950 ảnh (100MB/ảnh)
+  - Video 4K ProRes: ~83 phút (6GB/phút)
+  - Ứng dụng: ~495 ứng dụng (1GB/ứng dụng)
+  - Giá bán: Từ 34.190.000VNĐ
+---
+# Product 13016
+- Code: 13016
+- Name: Samsung Galaxy Z Fold4 5G 256GB Chính Hãng
+- Slug: samsung-galaxy-z-fold4-5g-256gb
+- Price: 22990000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-z-fold4-5g-256gb.html
+- Category: Điện thoại
+- Specifications:
+  - Thông số: Chi tiết
+  - Màn hình chính: 7.6 inch Dynamic AMOLED 2X
+  - Màn hình phụ: 6.2 inch
+  - Độ phân giải: 2176 x 1812 pixel (chính), 2316 x 904 pixel (phụ)
+  - Camera sau: 50MP + 12MP + 10MP
+  - Camera trước: 4MP (dưới màn hình), 10MP (màn hình ngoài)
+  - Chip xử lý: Snapdragon 8+ Gen 1
+  - NFC: Có
+  - Bộ nhớ trong: 256GB
+  - SIM: Dual SIM (nano-SIM và eSIM)
+  - Hệ điều hành: Android 12, One UI 4.1.1
+  - Tính năng màn hình: Dynamic AMOLED 2X, 120Hz, HDR10+
+  - CPU: Octa-core (1x3.19 GHz + 3x2.75 GHz + 4x1.80 GHz)
+  - Phiên bản bộ nhớ: Giá bán hiện tại
+  - Samsung Galaxy Z Fold4 5G 256GB: 22.990.000 đ
+  - Samsung Galaxy Z Fold4 5G 512GB: 30.490.000 đ
+  - Tiêu chí: Galaxy Z Fold4
+  - RAM: 12GB
+  - Pin: 4400mAh
+  - Camera chính: 50MP, f/1.8, OIS
+  - Camera Under Display: 4MP cải tiến
+  - Trọng lượng: 263g
+  - Độ bền bản lề: 200.000 lần gập
+  - Thời lượng pin: 12 giờ
+  - Kháng nước: IPX8
+---
+# Product 13537
+- Code: 13537
+- Name: METAVERTU CURVE Calf Leather Dawning Orange
+- Slug: metavertu-calf-leather-dawning-orange
+- Price: 89990000
+- Url: https://didongviet.vn/dien-thoai/metavertu-calf-leather-dawning-orange.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 11872
+- Code: 11872
+- Name: Vertu Signature V Stainless Steel Pure Silver
+- Slug: vertu-signature-v-stainless-steel-pure-silver
+- Price: 446400000
+- Url: https://didongviet.vn/dien-thoai/vertu-signature-v-stainless-steel-pure-silver.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 11408
+- Code: 11408
+- Name: Samsung Galaxy A73 5G 128GB Chính Hãng
+- Slug: samsung-galaxy-a73
+- Price: 7290000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-a73.html
+- Category: Điện thoại
+- Specifications:
+  - Thông số: Chi tiết
+  - Kích thước màn hình: 6.7 inch
+  - Công nghệ màn hình: Super AMOLED Plus
+  - Camera sau: 108MP + 12MP + 5MP + 5MP
+  - Camera trước: 32MP
+  - Chipset: Snapdragon 778G
+  - NFC: Có
+  - Bộ nhớ trong: 128GB
+  - SIM: Dual SIM (Nano-SIM)
+  - Hệ điều hành: Android
+  - Độ phân giải: 1080 x 2400 (FHD+)
+  - CPU: Octa-Core
+  - Phiên bản (RAM/ROM): Giá bán hiện tại
+  - Samsung Galaxy A73 5G 128GB: 7.290.000 đ
+  - Tiêu chí: Galaxy A73 5G 128GB
+  - Màn hình: 6.7 inch Super AMOLED Plus
+  - Màu sắc: 4 màu (có thêm xanh bạc hà)
+  - Cổng kết nối: USB-C 2.0
+  - Dung lượng pin: 5000mAh
+  - Thời gian sử dụng: 18 giờ (4G)
+  - Camera chính: 108MP với OIS
+  - Chip xử lý: Snapdragon 778G
+---
+# Product 10392
+- Code: 10392
+- Name: iPhone 13 mini 128GB Chính Hãng (VN/A)
+- Slug: iphone-13-mini-128gb
+- Price: 16990000
+- Url: https://didongviet.vn/dien-thoai/iphone-13-mini-128gb.html
+- Category: Điện thoại
+- Specifications:
+  - Thông số: Chi tiết
+  - Màn hình: 5.4 inch, 800 nits
+  - Độ phân giải: 2340 x 1080 pixel
+  - Camera sau: 12MP (chính) + 12MP (siêu rộng)
+  - Camera trước: 12MP TrueDepth
+  - Chip xử lý: A15 Bionic (5nm)
+  - NFC: Có
+  - Bộ nhớ trong: 128GB
+  - SIM: Dual SIM (nano-SIM và eSIM)
+  - Hệ điều hành: iOS 15 (cập nhật lên iOS 18)
+  - Tính năng màn hình: Dynamic Island, Always-On display
+  - CPU: 6 nhân (2 hiệu năng cao + 4 tiết kiệm điện)
+  - Phiên bản: Giá bán hiện tại
+  - iPhone 13 mini 128GB: 13.990.000đ
+  - iPhone 13 mini 256GB: 16.490.000đ
+  - iPhone 13 mini 512GB: 18.990.000đ
+  - Tiêu chí: iPhone 13 mini
+  - Kích thước: 131.5 x 64.2 x 7.65 mm
+  - Trọng lượng: 141 gram
+  - Dung lượng pin: 2438 mAh
+  - Thời gian sử dụng: Đến 17 giờ phát video
+  - Hiệu năng: A15 Bionic, 4GB RAM
+  - Vật liệu: Khung nhôm
+  - Camera: Hệ thống 2 camera 12MP
+  - Bộ nhớ: 128GB/256GB/512GB
+  - Tùy chọn lưu trữ: 128GB/256GB/512GB
+  - Pin: 2438 mAh
+  - Notch: Nhỏ hơn 20%
+  - Camera chính: 12MP, f/1.6, cảm biến lớn hơn 47%
+  - Chế độ quay phim: Cinema Mode
+  - Photographic Styles: Có
+  - Màu sắc: 6 màu, thêm màu Hồng và Xanh lá
+---
+# Product 11917
+- Code: 11917
+- Name: Vertu Signature V Pure Black Lizard Red
+- Slug: vertu-signature-v-pure-black-lizard-red
+- Price: 526700000
+- Url: https://didongviet.vn/dien-thoai/vertu-signature-v-pure-black-lizard-red.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 10394
+- Code: 10394
+- Name: iPhone 13 256GB Chính Hãng (VN/A)
+- Slug: iphone-13-256gb
+- Price: 16990000
+- Url: https://didongviet.vn/dien-thoai/iphone-13-256gb.html
+- Category: Điện thoại
+- Specifications:
+  - Thông Số: Chi Tiết
+  - Màn Hình: 6.1 inch, Super Retina XDR OLED
+  - Độ Phân Giải: 1170 x 2532 pixels
+  - Chip: A15 Bionic 6 nhân
+  - Camera Sau: Kép 12MP
+  - Camera Trước: 12MP TrueDepth
+  - Bộ Nhớ Trong: 256GB
+  - Hệ Điều Hành: iOS 15 (Nâng cấp đến iOS 18.3.2)
+  - Công Nghệ: 5G, NFC, Face ID
+  - Phiên Bản: Giá Bán Hiện Tại
+  - iPhone 13 128GB: Từ 11.490.000đ
+  - iPhone 13 256GB: Từ 16.990.000đ
+  - iPhone 13 512GB: Đang cập nhật
+  - Tiêu chí: iPhone 13
+  - Màn hình: 6.1 inch, Super Retina XDR, 800 nits
+  - Kích thước: 146.7 x 71.5 x 7.65 mm
+  - Trọng lượng: 174 gram
+  - Pin: 3240 mAh
+  - Thời gian sử dụng: Lên đến 19 giờ phát video
+  - Khung viền: Nhôm
+  - Camera: Góc rộng + Siêu rộng
+  - Zoom quang học: Không có
+  - RAM: 4GB
+  - Dung lượng lưu trữ: 128GB đến 512GB
+  - Độ sáng màn hình: 800 nits (tối đa)
+  - Chế độ chụp ảnh: Photographic Styles
+  - Chế độ quay phim: Cinematic Mode, Photographic Styles
+  - Chip xử lý: A15 Bionic
+  - Màu sắc: Hồng, Xanh dương, Đen nửa đêm, Trắng sao, Xanh lá,  Đỏ
+  - Dung lượng pin: 3240 mAh
+  - Camera chính: 12MP, f/1.6, cảm biến lớn hơn, pixel 1.7μm
+  - Camera siêu rộng: 12MP, f/2.4, cảm biến mới
+  - Bộ nhớ: 128GB/256GB/512GB
+  - 5G: Hỗ trợ nhiều băng tần hơn
+---
+# Product 42104
+- Code: 42104
+- Name: iPhone 16e 512GB Chính Hãng (VN/A)
+- Slug: apple-iphone-16e-512gb
+- Price: 23990000
+- Url: https://didongviet.vn/dien-thoai/apple-iphone-16e-512gb.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản bộ nhớ: Giá bán hiện tại
+  - iPhone 16e 512GB: Từ 24.990.000đ
+---
+# Product 11310
+- Code: 11310
+- Name: Samsung Galaxy S22 Plus 5G 256GB Chính Hãng
+- Slug: samsung-galaxy-s22-plus-256gb
+- Price: 27490000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-s22-plus-256gb.html
+- Category: Điện thoại
+- Specifications:
+  - Thông số: Galaxy S22 Plus 128GB
+  - Dung lượng bộ nhớ: 128GB
+  - Lưu trữ ảnh: Khoảng 20.000 ảnh (5MB/ảnh)
+  - Lưu trữ video: Khoảng 8 giờ video 4K (12GB/giờ)
+  - Đối tượng phù hợp: Người dùng phổ thông, nhu cầu lưu trữ cơ bản
+  - Giá bán: 15.990.000đ
+---
+# Product 13194
+- Code: 13194
+- Name: iPhone 14 Plus 512GB Chính Hãng (VN/A)
+- Slug: iphone-14-plus-512gb
+- Price: 27190000
+- Url: https://didongviet.vn/dien-thoai/iphone-14-plus-512gb.html
+- Category: Điện thoại
+- Specifications:
+  - Tiêu chí: iPhone 14 Plus 512GB
+  - Dung lượng khả dụng: ~495GB (sau khi cài iOS)
+  - Lưu trữ ảnh ProRAW: ~4,950 ảnh (100MB/ảnh)
+  - Video 4K: ~83 phút (6GB/phút)
+  - Ứng dụng: ~495 ứng dụng (1GB/ứng dụng)
+  - Giá bán: Từ 27.190.000VNĐ
+---
+# Product 31469
+- Code: 31469
+- Name: Samsung Galaxy A24 128GB Chính Hãng
+- Slug: samsung-galaxy-a24-6-128gb-cty-385f35
+- Price: 5990000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-a24-6-128gb-cty-385f35.html
+- Category: Điện thoại
+- Specifications:
+  - Thông số kỹ thuật: Chi tiết
+  - Kích thước màn hình: 6.5 inch
+  - Công nghệ màn hình: Super AMOLED
+  - Camera sau: 50MP + 5MP + 2MP
+  - Camera trước: 13MP
+  - Chipset: MediaTek Helio G99
+  - Công nghệ NFC: Có
+  - Bộ nhớ trong: 128GB
+  - SIM: Dual-SIM Nano-SIM
+  - Hệ điều hành: Android
+  - Độ phân giải màn hình: 1080 x 2340 (FHD+)
+  - Tính năng màn hình: Super AMOLED 16M màu
+  - Loại CPU: Octa-Core (8 nhân)
+  - Phiên bản bộ nhớ: Giá bán hiện tại
+  - Samsung Galaxy A24 8GB/128GB: 5.990.000 đ
+  - Tiêu chí so sánh: Samsung Galaxy A24
+  - Màn hình: 6.5" Super AMOLED
+  - Màu sắc: 2 màu
+  - Cổng kết nối: Bluetooth 5.3
+  - Dung lượng pin: 5000mAh
+  - Thời gian sử dụng: 21h lướt web
+  - Camera chính: 50MP + OIS
+  - RAM: 8GB
+---
+# Product 11309
+- Code: 11309
+- Name: Samsung Galaxy S22 Plus 5G 128GB Chính Hãng
+- Slug: samsung-galaxy-s22-plus-128gb
+- Price: 18990000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-s22-plus-128gb.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản bộ nhớ: Giá bán hiện tại
+  - Samsung Galaxy S22 Plus 128GB: 15.990.000đ
+  - Samsung Galaxy S22 Plus 256GB: 18.090.000đ
+  - Thông số: Samsung Galaxy S22 Plus
+  - Màn hình: 6.6 inch, Dynamic AMOLED 2X, FHD+ (2340x1080), 120Hz, 1750 nits
+  - Pin: 4500mAh, sạc 45W
+  - Sạc nhanh: 45W
+  - Kích thước: 157.4 x 75.8 x 7.6 mm, 195g
+  - Độ sáng màn hình: 1750 nits
+  - Camera: 50MP + 12MP + 10MP
+  - Bút S Pen: Không
+  - Trọng lượng: 195g
+  - Thiết kế: Viền phẳng, góc bo tròn
+  - Giá bán: 15.990.000đ
+  - Chip xử lý: Exynos 2200 / Snapdragon 8 Gen 1
+  - Camera chính: 50MP, f/1.8, OIS
+  - Camera tele: 10MP, f/2.4, zoom quang 3x
+  - Hệ điều hành: Android 12, One UI 4.1
+---
+# Product 85
+- Code: 85
+- Name: iPhone 12 128GB Chính hãng (VN/A)
+- Slug: iphone-12-128gb-mau-tim-purple
+- Price: 15790000
+- Url: https://didongviet.vn/dien-thoai/iphone-12-128gb-mau-tim-purple.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 29577
+- Code: 29577
+- Name: METAVERTU CURVE Red Brown Alligator Leather Clous De Paris Pro
+- Slug: metavertu-red-brown-alligator-leather-clous-de-paris-pro-mau-d
+- Price: 249990000
+- Url: https://didongviet.vn/dien-thoai/metavertu-red-brown-alligator-leather-clous-de-paris-pro-mau-d.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 29573
+- Code: 29573
+- Name: METAVERTU CURVE Iron Black Alligator Leather Basic
+- Slug: metavertu-basic-alligator-leather-iron-black-mau-den
+- Price: 179990000
+- Url: https://didongviet.vn/dien-thoai/metavertu-basic-alligator-leather-iron-black-mau-den.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 29574
+- Code: 29574
+- Name: METAVERTU CURVE Basic Alligator Leather Creamy White
+- Slug: metavertu-basic-alligator-leather-creamy-white-mau-tr-ng
+- Price: 206990000
+- Url: https://didongviet.vn/dien-thoai/metavertu-basic-alligator-leather-creamy-white-mau-tr-ng.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 10404
+- Code: 10404
+- Name: iPhone 13 Pro Max 512GB Chính Hãng (VN/A)
+- Slug: iphone-13-pro-max-512gb
+- Price: 24990000
+- Url: https://didongviet.vn/dien-thoai/iphone-13-pro-max-512gb.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản: Giá bán hiện tại
+  - iPhone 13 Pro Max 512GB: Từ 25.990.000đ
+  - Tiêu chí: iPhone 13 Pro Max 512GB
+  - Màn hình: 6.7 inch, ProMotion 120Hz
+  - Chip: A15 Bionic (5 nhân GPU)
+  - Camera: Cảm biến rộng f/1.5, tele 3x
+  - Pin: 4352 mAh (28 giờ video)
+  - Kích thước notch: Nhỏ hơn 20%
+  - Tính năng mới: Chế độ Macro, Cinematic video, ProRes
+  - Khả năng lưu trữ: Lưu trữ hiệu quả hơn cho ProRes
+---
+# Product 10400
+- Code: 10400
+- Name: iPhone 13 Pro 512GB Chính Hãng (VN/A)
+- Slug: iphone-13-pro-512gb
+- Price: 30490000
+- Url: https://didongviet.vn/dien-thoai/iphone-13-pro-512gb.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản: Giá bán hiện tại
+  - iPhone 13 Pro 512GB: 30.490.000đ
+  - Tiêu chí: iPhone 13 Pro 512GB
+  - Chip xử lý: A15 Bionic (5 nhân GPU)
+  - Màn hình: ProMotion 120Hz, 1000 nits
+  - Camera chính: 12MP, f/1.5, cảm biến lớn hơn
+  - Camera Tele: Zoom quang 3x
+  - Camera Ultra Wide: f/1.8, chụp macro
+  - Dung lượng pin: 3095 mAh
+  - Tính năng quay phim: ProRes 4K@30fps, Cinematic Mode
+  - Face ID: Nhận diện khi đeo khẩu trang
+  - Sử dụng bộ nhớ 512GB: Hỗ trợ ProRes 4K, lưu trữ hiệu quả hơn
+---
+# Product 26475
+- Code: 26475
+- Name: METAVERTU CURVE Basic Carbon Fiber
+- Slug: metavertu-basic-carbon-fiber-mau-den
+- Price: 104900000
+- Url: https://didongviet.vn/dien-thoai/metavertu-basic-carbon-fiber-mau-den.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 29575
+- Code: 29575
+- Name: METAVERTU CURVE Basic Alligator Leather Flame Red
+- Slug: metavertu-basic-alligator-leather-flame-red-mau-d
+- Price: 206990000
+- Url: https://didongviet.vn/dien-thoai/metavertu-basic-alligator-leather-flame-red-mau-d.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 29576
+- Code: 29576
+- Name: METAVERTU CURVE Red Brown Alligator Leather Clous De Paris Basic
+- Slug: metavertu-red-brown-alligator-leather-clous-de-paris-basic-mau-d
+- Price: 179990000
+- Url: https://didongviet.vn/dien-thoai/metavertu-red-brown-alligator-leather-clous-de-paris-basic-mau-d.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 77
+- Code: 77
+- Name: iPhone 12 Pro Max 512GB Chính hãng (VN/A)
+- Slug: iphone-12-pro-max-512gb-vna
+- Price: 36990000
+- Url: https://didongviet.vn/dien-thoai/iphone-12-pro-max-512gb-vna.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 81
+- Code: 81
+- Name: iPhone 12 Pro 128GB Chính hãng (VN/A)
+- Slug: iphone-12-pro-128gb-like-new
+- Price: 25990000
+- Url: https://didongviet.vn/dien-thoai/iphone-12-pro-128gb-like-new.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 84
+- Code: 84
+- Name: iPhone 12 mini 256GB Chính Hãng (VN/A)
+- Slug: iphone-12-mini-256gb-vna
+- Price: 19990000
+- Url: https://didongviet.vn/dien-thoai/iphone-12-mini-256gb-vna.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 1417
+- Code: 1417
+- Name: iPhone 11 Pro Max 256GB Chính hãng (VN/A)
+- Slug: iphone-11-pro-max-256gb-chinh-hang
+- Price: 0
+- Url: https://didongviet.vn/dien-thoai/iphone-11-pro-max-256gb-chinh-hang.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản: Giá bán hiện tại
+  - iPhone 11 Pro Max 256GB: 29.990.000đ
+---
+# Product 1418
+- Code: 1418
+- Name: iPhone 11 Pro Max 512GB Chính hãng (VN/A)
+- Slug: iphone-11-pro-max-512gb-chinh-hang
+- Price: 0
+- Url: https://didongviet.vn/dien-thoai/iphone-11-pro-max-512gb-chinh-hang.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản: Giá bán hiện tại
+  - iPhone 11 Pro Max 512GB: 34.590.000đ
+---
+# Product 1421
+- Code: 1421
+- Name: iPhone 11 256GB Chính Hãng (VN/A)
+- Slug: iphone-11-256gb-chinh-hang
+- Price: 21790000
+- Url: https://didongviet.vn/dien-thoai/iphone-11-256gb-chinh-hang.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản: Giá bán hiện tại
+  - iPhone 11 256GB: 10.990.000 đ
+  - Tiêu chí: iPhone 11 256GB
+  - Màn hình: 6.1 inch Liquid Retina HD
+  - Màu sắc: 6 màu
+  - Cổng kết nối: Lightning + sạc nhanh 18W
+  - Dung lượng pin: 3110 mAh
+  - Thời gian sử dụng: 17 giờ phát video
+  - Công nghệ màn hình: Liquid Retina HD LCD
+  - Camera sau: Camera kép 12MP
+  - Chip: A13 Bionic
+  - Chống nước: IP68
+---
+# Product 1422
+- Code: 1422
+- Name: iPhone 11 Pro 256GB Chính hãng (VN/A)
+- Slug: iphone-11-pro-256gb-chinh-hang
+- Price: 27790000
+- Url: https://didongviet.vn/dien-thoai/iphone-11-pro-256gb-chinh-hang.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản: Giá bán hiện tại
+  - iPhone 11 Pro 256GB: 27.790.000đ
+---
+# Product 1423
+- Code: 1423
+- Name: iPhone 11 Pro 64GB Chính Hãng (VN/A)
+- Slug: iphone-11-pro-64gb-chinh-hang
+- Price: 11390000
+- Url: https://didongviet.vn/dien-thoai/iphone-11-pro-64gb-chinh-hang.html
+- Category: Điện thoại
+- Specifications:
+  - Thông số: iPhone 11 Pro
+  - Kích thước màn hình: 5.8 inches
+  - Công nghệ màn hình: Super Retina XDR OLED
+  - Camera sau: Ba camera 12MP
+  - Camera trước: TrueDepth 12MP, ƒ/2.2
+  - Chipset: Apple A13 Bionic
+  - Công nghệ NFC: Có
+  - Bộ nhớ trong: 64GB
+  - Thẻ SIM: Dual SIM (nano-SIM và eSIM)
+  - Hệ điều hành: iOS 13
+  - Độ phân giải màn hình: 2436×1125 pixels
+  - Tính năng màn hình: HDR, True Tone, Wide color (P3), Haptic Touch
+  - Loại CPU: CPU 6 lõi với Neural Engine thế hệ thứ ba
+  - Phiên bản: Giá bán hiện tại
+  - iPhone 11 Pro 64GB: 11.390.000đ
+  - iPhone 11 Pro 256GB: 27.790.000đ
+  - iPhone 11 Pro 512GB: Đang cập nhật
+  - Màn hình: 5.8" Super Retina XDR OLED
+  - Khung viền: Thép không gỉ
+  - Pin: 18 giờ phát video
+  - Màu sắc: 4 màu cao cấp
+---
+# Product 10391
+- Code: 10391
+- Name: iPhone 13 mini 256GB Chính Hãng (VN/A)
+- Slug: iphone-13-mini-256gb
+- Price: 18990000
+- Url: https://didongviet.vn/dien-thoai/iphone-13-mini-256gb.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản: Giá bán hiện tại
+  - iPhone 13 mini 256GB: 8.990.000 đ
+  - Tiêu chí: iPhone 13 mini 256GB
+  - Màn hình: 5.4 inch, 800 nits
+  - Notch: Nhỏ hơn 20%
+  - Chip xử lý: A15 Bionic (5nm)
+  - Camera chính: 12MP, f/1.6, cảm biến lớn hơn 47%
+  - Chế độ quay phim: Cinema Mode
+  - Photographic Styles: Có
+  - Dung lượng pin: 2438 mAh
+  - Thời gian sử dụng: Đến 17 giờ phát video
+  - Bộ nhớ: 256GB, đọc/ghi nhanh hơn
+  - Màu sắc: 6 màu, thêm màu Hồng và Xanh lá
+---
+# Product 10393
+- Code: 10393
+- Name: iPhone 13 128GB Chính Hãng (VN/A)
+- Slug: iphone-13-128gb
+- Price: 11890000
+- Url: https://didongviet.vn/dien-thoai/iphone-13-128gb.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản: Giá bán hiện tại
+  - iPhone 13 128GB Chính hãng VN/A: 11.490.000đ
+  - iPhone 13 256GB Chính hãng VN/A: 16.990.000đ
+  - iPhone 13 512GB Chính hãng VN/A: 26.990.000đ
+---
+# Product 10396
+- Code: 10396
+- Name: iPhone 13 512GB Chính Hãng (VN/A)
+- Slug: iphone-13-512gb-xanh-la-cay
+- Price: 26990000
+- Url: https://didongviet.vn/dien-thoai/iphone-13-512gb-xanh-la-cay.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản: Giá bán hiện tại
+  - iPhone 13 512GB: 26.990.000 đ
+  - Thông số: iPhone 13 512GB
+  - Chip xử lý: A15 Bionic (5nm)
+  - Dung lượng pin: 3240 mAh
+  - Camera chính: 12MP, f/1.6, cảm biến lớn hơn
+  - Dung lượng bộ nhớ: 512GB NVMe
+  - Độ sáng màn hình: 800 nits (thường), 1200 nits (HDR)
+  - Video: Cinematic mode, Photographic Styles
+  - Kích thước notch: Nhỏ hơn 20%
+  - Trọng lượng: 174 gram
+---
+# Product 10397
+- Code: 10397
+- Name: iPhone 13 Pro 256GB Chính Hãng (VN/A)
+- Slug: iphone-13-pro-256gb
+- Price: 26490000
+- Url: https://didongviet.vn/dien-thoai/iphone-13-pro-256gb.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản: Giá bán hiện tại
+  - iPhone 13 Pro 256GB: Từ 26.490.000đ
+  - Tiêu chí: iPhone 13 Pro 256GB
+  - Màn hình: ProMotion 120Hz, 1000 nits
+  - Chip xử lý: A15 Bionic, GPU 5 nhân
+  - Camera chính: 12MP, f/1.5, cảm biến lớn hơn
+  - Camera Ultra Wide: f/1.8, chụp macro
+  - Camera Tele: Zoom quang 3x
+  - Tính năng quay phim: Chế độ Cinematic, ProRes 4K
+  - Dung lượng pin: 3095 mAh
+  - Face ID: Nhận diện khi đeo khẩu trang
+  - Khả năng lưu trữ: Hỗ trợ ProRes 4K 30fps
+---
+# Product 10399
+- Code: 10399
+- Name: iPhone 13 Pro 128GB Chính hãng (VN/A)
+- Slug: iphone-13-pro-128gb-chinh-h-ng-vn-a-than-chi
+- Price: 21990000
+- Url: https://didongviet.vn/dien-thoai/iphone-13-pro-128gb-chinh-h-ng-vn-a-than-chi.html
+- Category: Điện thoại
+- Specifications:
+  - Thông số: Chi tiết
+  - Màn hình: ProMotion 120Hz, 1000 nits
+  - Độ phân giải: 2532 x 1170 pixel, mật độ điểm ảnh 460 ppi
+  - Camera sau: 3 camera 12MP (Góc rộng, Siêu rộng, Tele)
+  - Camera trước: 12MP, f/2.2
+  - Chip xử lý: A15 Bionic (5 nhân GPU)
+  - NFC: Có
+  - Bộ nhớ trong: 128GB
+  - SIM: Nano-SIM và eSIM
+  - Hệ điều hành: iOS 15 (có thể cập nhật)
+  - Tính năng màn hình: HDR, True Tone, Tần số quét 120Hz
+  - Kháng nước, bụi: IP68 (độ sâu 6m trong 30 phút)
+  - Phiên bản: Giá bán hiện tại
+  - iPhone 13 Pro 128GB: Từ 21.990.000đ
+  - iPhone 13 Pro 256GB: Từ 23.990.000đ
+  - iPhone 13 Pro 512GB: Từ 27.990.000đ
+  - iPhone 13 Pro 1TB: Từ 29.990.000đ
+  - Tiêu chí: iPhone 13 Pro 128GB
+  - Camera: Hệ thống 3 camera Pro
+  - Thời lượng pin: Dài hơn
+  - RAM: 6GB
+  - Lưu trữ tối đa: 1TB
+  - Khung viền: Thép không gỉ
+  - Khẩu độ camera chính: f/1.5
+  - Tính năng camera: Chụp macro, ProRAW, Quay ProRes
+  - Bộ nhớ tối đa: 1TB
+  - Kích thước: 146.7 x 71.5 x 7.65 mm
+  - Trọng lượng: 204g
+  - Pin: 3095 mAh
+  - Giá bán: Thấp hơn
+  - Camera chính: 12MP, f/1.5, cảm biến lớn hơn
+  - Camera Tele: Zoom quang 3x
+  - Camera Ultra Wide: f/1.8, chụp macro
+  - Dung lượng pin: 3095 mAh
+  - Tính năng quay phim: Chế độ Cinematic, ProRes
+  - Face ID: Nhận diện khi đeo khẩu trang
+---
+# Product 10401
+- Code: 10401
+- Name: iPhone 13 Pro Max 128GB Chính Hãng (VN/A)
+- Slug: iphone-13-pro-max-128gb
+- Price: 21990000
+- Url: https://didongviet.vn/dien-thoai/iphone-13-pro-max-128gb.html
+- Category: Điện thoại
+- Specifications:
+  - Thông số: Chi tiết
+  - Màn hình: 6.7 inch, ProMotion 120Hz
+  - Công nghệ màn hình: OLED, tần số quét 120Hz
+  - Camera sau: Hệ thống 3 camera 12MP (Góc rộng, Siêu rộng, Tele)
+  - Camera trước: 12MP TrueDepth
+  - Chip xử lý: A15 Bionic, GPU 5 lõi
+  - Công nghệ NFC: Có
+  - Bộ nhớ trong: 128GB
+  - Thẻ SIM: Nano-SIM và eSIM
+  - Hệ điều hành: iOS 15 (cập nhật lên iOS mới nhất)
+  - Độ phân giải màn hình: 2778 x 1284 pixel (458 ppi)
+  - Tính năng màn hình: True Tone, HDR, P3 wide color
+  - Loại CPU: 6 nhân (2 hiệu năng cao, 4 tiết kiệm năng lượng)
+  - Phiên bản: Giá bán hiện tại
+  - iPhone 13 Pro Max 128GB: 22.990.000đ
+  - iPhone 13 Pro Max 256GB: 23.990.000đ
+  - iPhone 13 Pro Max 512GB: 25.990.000đ
+  - iPhone 13 Pro Max 1TB: 27.990.000đ
+  - Tiêu chí: iPhone 13 Pro Max 128GB
+  - Kích thước và trọng lượng: 160.8 x 78.1 x 7.65 mm, 240g
+  - Camera: Cảm biến rộng f/1.5, tele 3x
+  - Pin: 4352 mAh (28 giờ video)
+  - Hiệu năng: A15 Bionic (5 nhân GPU)
+  - Chất liệu: Khung thép không gỉ
+  - Chip: A15 Bionic (5 nhân GPU)
+  - Kích thước: 160.8 x 78.1 x 7.65 mm
+  - Trọng lượng: 240g
+  - Bộ nhớ: 128GB, 256GB, 512GB, 1TB
+  - Kích thước notch: Nhỏ hơn 20%
+  - Tính năng mới: Chế độ Macro, Cinematic video, ProRes
+---
+# Product 10402
+- Code: 10402
+- Name: iPhone 13 Pro Max 256GB Chính Hãng (VN/A)
+- Slug: iphone-13-pro-max-256gb
+- Price: 22990000
+- Url: https://didongviet.vn/dien-thoai/iphone-13-pro-max-256gb.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản: Giá bán hiện tại
+  - iPhone 13 Pro Max 256GB: 22.990.000đ
+  - Tiêu chí: iPhone 13 Pro Max 256GB
+  - Màn hình: 6.7 inch, ProMotion 120Hz
+  - Chip: A15 Bionic (5 nhân GPU)
+  - Camera: Cảm biến rộng f/1.5, tele 3x
+  - Pin: 4352 mAh (28 giờ video)
+  - Bộ nhớ: 256GB với tốc độ nhanh hơn
+  - Kích thước notch: Nhỏ hơn 20%
+  - Tính năng mới: Chế độ Macro, Cinematic video, ProRes
+---
+# Product 10405
+- Code: 10405
+- Name: iPhone 13 Pro Max 1TB Chính Hãng (VN/A)
+- Slug: iphone-13-pro-max-1tb
+- Price: 29990000
+- Url: https://didongviet.vn/dien-thoai/iphone-13-pro-max-1tb.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản: Giá bán hiện tại
+  - iPhone 13 Pro Max 1TB: 29.990.000đ
+  - Tiêu chí: iPhone 13 Pro Max 1TB
+  - Dung lượng lưu trữ: 1TB
+  - Màn hình: 6.7 inch, ProMotion 120Hz
+  - Chip: A15 Bionic (5 nhân GPU)
+  - Camera: Cảm biến rộng f/1.5, tele 3x
+  - Pin: 4352 mAh (28 giờ video)
+  - Kích thước notch: Nhỏ hơn 20%
+  - Tính năng mới: Chế độ Macro, Cinematic video, ProRes
+---
+# Product 11311
+- Code: 11311
+- Name: Samsung Galaxy S22 Ultra 5G 512GB Chính Hãng
+- Slug: samsung-galaxy-s22-ultra-512gb-likenew-chinh-hang
+- Price: 28390000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-s22-ultra-512gb-likenew-chinh-hang.html
+- Category: Điện thoại
+- Specifications:
+  - Tiêu chí: Galaxy S22 Ultra 512GB
+  - Dung lượng khả dụng: Khoảng 470GB
+  - Khả năng lưu trữ video: 16-20 giờ video 4K hoặc 4-5 giờ video 8K
+  - Cài đặt ứng dụng/game: Tối đa 150 ứng dụng và game nặng
+  - Đối tượng phù hợp: Nhu cầu lưu trữ dữ liệu cao
+  - Giá bán khởi điểm: 28.390.000đ
+---
+# Product 11315
+- Code: 11315
+- Name: Samsung Galaxy S22 Ultra 5G 128GB Chính Hãng
+- Slug: samsung-galaxy-s22-ultra-128gb
+- Price: 21390000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-s22-ultra-128gb.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản bộ nhớ: Giá bán hiện tại
+  - Samsung Galaxy S22 Ultra 128GB: 16.990.000đ
+  - Samsung Galaxy S22 Ultra 256GB: 19.490.000đ
+  - Samsung Galaxy S22 Ultra 512GB: 28.390.000đ
+  - Thông số: Samsung Galaxy S22 Ultra
+  - Màn hình: 6.8 inch, 1750 nits
+  - Camera: 108MP + 12MP + 10MP + 10MP
+  - S Pen: Tích hợp
+  - Pin: 5000mAh
+  - Bộ nhớ: 128GB/256GB/512GB
+  - Kích thước: 163.3 x 77.9 x 8.9mm
+  - Thiết kế: Vuông vức, phẳng, tích hợp S Pen
+  - Chipset: Snapdragon 8 Gen 1
+  - Camera chính: 108MP, F1.8, OIS cải tiến
+  - Bút S Pen: Tích hợp, độ trễ 2.8ms
+  - Sạc: Hỗ trợ sạc nhanh 45W
+---
+# Product 11890
+- Code: 11890
+- Name: Vertu Aster P Ti Gothic Calf Moon White
+- Slug: vertu-aster-p-ti-gothic-calf-moon-white
+- Price: 153600000
+- Url: https://didongviet.vn/dien-thoai/vertu-aster-p-ti-gothic-calf-moon-white.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 11911
+- Code: 11911
+- Name: Vertu Signature V Pure Silver Clous De Paris
+- Slug: vertu-signature-v-pure-silver-clous-de-paris-9719c
+- Price: 625600000
+- Url: https://didongviet.vn/dien-thoai/vertu-signature-v-pure-silver-clous-de-paris-9719c.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 11916
+- Code: 11916
+- Name: Vertu Signature V Alligator Navy Blue
+- Slug: vertu-signature-v-alligator-navy-blue
+- Price: 547400000
+- Url: https://didongviet.vn/dien-thoai/vertu-signature-v-alligator-navy-blue.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 13187
+- Code: 13187
+- Name: iPhone 14 128GB Chính hãng (VN/A)
+- Slug: iphone-14-128gb
+- Price: 13490000
+- Url: https://didongviet.vn/dien-thoai/iphone-14-128gb.html
+- Category: Điện thoại
+- Specifications:
+  - Thông số: iPhone 14 128GB Chính hãng (VN/A)
+  - Kích thước màn hình: 6.1 inches
+  - Công nghệ màn hình: OLED, notch, 1200 nits
+  - Camera sau: Camera chính: 12MP, f/1.5, Focus Pixels 100%Camera góc siêu rộng: 12MP, ƒ/2.4, 120°
+  - Camera trước: 12MP, ƒ/1.9, Tự động lấy nét theo pha
+  - Chipset: Apple A15 Bionic
+  - Công nghệ NFC: Có
+  - Bộ nhớ trong: 128 GB
+  - Thẻ SIM: Sim kép (nano-Sim và e-Sim)
+  - Hệ điều hành: iOS 16 (có thể cập nhật lên iOS mới hơn)
+  - Độ phân giải màn hình: 2532 x 1170 pixels
+  - Tính năng màn hình: True Tone, Dải màu rộng (P3), Haptic Touch, HDR
+  - Loại CPU: CPU 6 lõi (2 lõi hiệu năng và 4 lõi tiết kiệm điện)
+  - Phiên bản: Giá bán tại Di Động Việt
+  - iPhone 14 128GB Chính hãng (VN/A): 12.990.000đ
+  - iPhone 14 256GB Chính hãng (VN/A): 21.890.000đ
+  - iPhone 14 512GB Chính hãng (VN/A): 23.290.000đ
+  - Tiêu chí: iPhone 14
+  - Màn hình: 6.1 inch, Super Retina XDR, 60Hz
+  - Màu sắc: Đen, Trắng, Tím, Xanh dương, Vàng, Đỏ
+  - Cổng kết nối: Lightning
+  - Thời gian sử dụng: 20h video, 16h stream, 80h audio
+  - Camera: 12MP (f/1.5), 12MP UW, Photonic Engine, Action Mode
+  - Chip: A15 Bionic (5nm, 5 nhân GPU)
+  - Nút bấm: Nút gạt rung truyền thống
+  - Dung lượng pin: Tiêu chuẩn iPhone 14, cải thiện nhẹ
+  - Tính năng an toàn: Phát hiện va chạm, SOS khẩn cấp qua vệ tinh
+  - Vật liệu: Nhôm, kính cường lực
+---
+# Product 13189
+- Code: 13189
+- Name: iPhone 14 512GB Chính Hãng (VN/A)
+- Slug: iphone-14-512gb
+- Price: 21290000
+- Url: https://didongviet.vn/dien-thoai/iphone-14-512gb.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản: Giá bán hiện tại
+  - iPhone 14 512GB: Từ 23.290.000 đ
+  - Tiêu chí: iPhone 14 512GB
+  - Màn hình: 6.1 inch Super Retina XDR OLED, 60Hz
+  - Màu sắc: Midnight, Starlight, Blue, Purple, (PRODUCT)RED, Yellow
+  - Cổng kết nối: Lightning
+  - Dung lượng pin: 3279 mAh
+  - Thời gian sử dụng: Đến 20 giờ xem video
+  - Công nghệ màn hình: Notch, HDR, True Tone, 1200 nits
+  - Camera chính: 12MP, f/1.5
+  - Chip xử lý: A15 Bionic (5 nhân GPU)
+  - Trọng lượng: 172g
+---
+# Product 13191
+- Code: 13191
+- Name: iPhone 14 Pro 512GB Chính Hãng (VN/A)
+- Slug: iphone-14-pro-512gb
+- Price: 30990000
+- Url: https://didongviet.vn/dien-thoai/iphone-14-pro-512gb.html
+- Category: Điện thoại
+- Specifications:
+  - Tiêu chí: iPhone 14 Pro 512GB
+  - Dung lượng khả dụng: ~495GB (sau khi cài iOS)
+  - Ảnh ProRAW 48MP: ~4.950 ảnh (100MB/ảnh)
+  - Video 4K ProRes: ~83 phút (6GB/phút)
+  - Ứng dụng: ~495 ứng dụng (1GB/ứng dụng)
+  - Giá bán tại Di Động Việt: 30.990.000đ
+---
+# Product 13192
+- Code: 13192
+- Name: iPhone 14 Plus 256GB Chính Hãng (VN/A)
+- Slug: iphone-14-plus-256gb
+- Price: 24490000
+- Url: https://didongviet.vn/dien-thoai/iphone-14-plus-256gb.html
+- Category: Điện thoại
+- Specifications:
+  - Tiêu chí: iPhone 14 Plus 256GB
+  - Dung lượng khả dụng: ~239GB (sau khi cài iOS)
+  - Lưu trữ ảnh ProRAW: ~2,390 ảnh (100MB/ảnh)
+  - Video 4K: ~41 phút (6GB/phút)
+  - Ứng dụng: ~239 ứng dụng (1GB/ứng dụng)
+  - Giá bán: Từ 24.390.000VNĐ
+---
+# Product 13193
+- Code: 13193
+- Name: iPhone 14 Pro 128GB Chính hãng (VN/A)
+- Slug: iphone-14-pro-128gb
+- Price: 21990000
+- Url: https://didongviet.vn/dien-thoai/iphone-14-pro-128gb.html
+- Category: Điện thoại
+- Specifications:
+  - Thông số: Chi tiết
+  - Màn hình: 6.1 inch, 2556 x 1179 pixel
+  - Độ phân giải: 2556 x 1179 pixel
+  - Camera sau: 48MP (chính) + 12MP (siêu rộng) + 12MP (tele 2x) + 12MP (tele 3x)
+  - Camera trước: 12MP TrueDepth
+  - Chip xử lý: A16 Bionic (4nm)
+  - NFC: Có
+  - Bộ nhớ trong: 128GB
+  - SIM: Dual SIM (nano-SIM và eSIM)
+  - Hệ điều hành: iOS (cập nhật lên iOS mới nhất)
+  - Tính năng màn hình: Always-On Display
+  - CPU: 6 nhân (2 hiệu năng cao + 4 tiết kiệm điện)
+  - Phiên bản bộ nhớ: Giá bán hiện tại
+  - iPhone 14 Pro 128GB: 21.990.000đ
+  - iPhone 14 Pro 256GB: 24.990.000đ
+  - iPhone 14 Pro 512GB: 28.990.000đ
+  - iPhone 14 Pro 1TB: 33.990.000đ
+  - Tiêu chí: iPhone 14 Pro
+  - Thiết kế: Dynamic Island
+  - Camera chính: 48MP, f/1.78
+  - Camera phụ: Ultra Wide 12MP, Telephoto 12MP (3x)
+  - Độ sáng màn hình: 2000 nits
+  - Khung viền: Thép không gỉ
+  - Dung lượng RAM: 6GB
+  - Thời lượng pin: Xem video đến 23 giờ
+  - Kích thước: 147.5 x 71.5 x 7.85 mm
+  - Trọng lượng: 206 gram
+  - Màu sắc: Deep Purple, Gold, Silver, Space Black
+  - Cổng kết nối: Lightning, hỗ trợ SOS qua vệ tinh
+  - Thời gian sử dụng: Xem video đến 23 giờ
+  - Công nghệ màn hình: Dynamic Island, Always-On Display, ProMotion 120Hz
+  - Tính năng chụp ảnh: Photonic Engine, Action Mode
+  - Tính năng an toàn: Phát hiện va chạm, SOS qua vệ tinh
+  - Bluetooth: 5.3
+---
+# Product 13195
+- Code: 13195
+- Name: iPhone 14 Pro 256GB Chính Hãng (VN/A)
+- Slug: iphone-14-pro-256gb
+- Price: 25990000
+- Url: https://didongviet.vn/dien-thoai/iphone-14-pro-256gb.html
+- Category: Điện thoại
+- Specifications:
+  - Tiêu chí: iPhone 14 Pro 256GB
+  - Dung lượng khả dụng: ~239GB (sau khi cài iOS)
+  - Ảnh ProRAW 48MP: ~2.390 ảnh (100MB/ảnh)
+  - Video 4K ProRes: ~40 phút (6GB/phút)
+  - Ứng dụng: ~239 ứng dụng (1GB/ứng dụng)
+  - Giá bán tại Di Động Việt: 25.990.000VNĐ
+---
+# Product 13196
+- Code: 13196
+- Name: iPhone 14 Pro 1TB Chính Hãng (VN/A)
+- Slug: iphone-14-pro-1tb
+- Price: 32190000
+- Url: https://didongviet.vn/dien-thoai/iphone-14-pro-1tb.html
+- Category: Điện thoại
+- Specifications:
+  - Tiêu chí: iPhone 14 Pro 1TB
+  - Dung lượng khả dụng: ~983GB (sau khi cài iOS)
+  - Ảnh ProRAW 48MP: ~9.830 ảnh (100MB/ảnh)
+  - Video 4K ProRes: ~164 phút (6GB/phút)
+  - Ứng dụng: ~983 ứng dụng (1GB/ứng dụng)
+  - Giá bán tại Di Động Việt: 32.190.000VNĐ
+---
+# Product 13197
+- Code: 13197
+- Name: iPhone 14 Pro Max 128GB Chính hãng (VN/A)
+- Slug: iphone-14-pro-max-128gb
+- Price: 24990000
+- Url: https://didongviet.vn/dien-thoai/iphone-14-pro-max-128gb.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản: Giá tại Di Động Việt
+  - iPhone 14 Pro Max 128GB: Từ 24.990.000đ
+  - iPhone 14 Pro Max 256GB: Từ 26.990.000đ
+  - iPhone 14 Pro Max 512GB: Đang cập nhật
+  - iPhone 14 Pro Max 1TB: Đang cập nhật
+  - Tiêu chí: iPhone 14 Pro Max
+  - Giá bán: 24.990.000đ
+  - Dung lượng khả dụng: ~113GB (sau khi cài iOS)
+  - Lưu trữ ảnh ProRAW: ~1.130 ảnh (100MB/ảnh)
+  - Video 4K ProRes: ~19 phút (6GB/phút)
+  - Ứng dụng: ~113 ứng dụng (1GB/ứng dụng)
+  - Thông số: iPhone 14 Pro Max
+  - Màn hình: 6.7" OLED 120Hz, 2000 nits
+  - Kích thước: 160.7x77.6x7.85mm, 240g
+  - Trọng lượng: 240g
+  - Chip: A16 Bionic 4nm
+  - RAM: 6GB LPDDR5
+  - Bộ nhớ: 128/256/512GB/1TB
+  - Camera: 48MP + 12MP + 12MP
+  - Pin: 4323mAh, 29h video
+  - Độ sáng: 2000 nits
+  - Camera chính: 48MP f/1.78, ProRAW
+  - Camera tele: 12MP 3x zoom quang
+  - Camera trước: 12MP f/1.9, tự động lấy nét
+  - Tính năng mới: Emergency SOS, Crash Detection
+  - Dung lượng: 128/256/512GB/1TB
+  - Hệ điều hành: iOS 16, cập nhật 6-7 năm
+---
+# Product 13200
+- Code: 13200
+- Name: iPhone 14 Pro Max 1TB Chính hãng (VN/A)
+- Slug: iphone-14-pro-max-1tb
+- Price: 40790000
+- Url: https://didongviet.vn/dien-thoai/iphone-14-pro-max-1tb.html
+- Category: Điện thoại
+- Specifications:
+  - Tiêu chí: iPhone 14 Pro Max 1TB
+  - Dung lượng khả dụng: ~983GB (sau khi cài iOS)
+  - Lưu trữ ảnh ProRAW: ~9.830 ảnh (100MB/ảnh)
+  - Video 4K ProRes: ~164 phút (6GB/phút)
+  - Ứng dụng: ~983 ứng dụng (1GB/ứng dụng)
+  - Giá bán tại Di Động Việt: Từ 40.790.000VNĐ
+---
+# Product 13540
+- Code: 13540
+- Name: METAVERTU CURVE Basic Carbon Fiber
+- Slug: metavertu-basic-carbon-fiber
+- Price: 99990000
+- Url: https://didongviet.vn/dien-thoai/metavertu-basic-carbon-fiber.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 24911
+- Code: 24911
+- Name: iVertu 5G Calf Leather Gentleman Blue
+- Slug: ivertu-5g-calf-leather-gentleman-blue-mau-xanh
+- Price: 74900000
+- Url: https://didongviet.vn/dien-thoai/ivertu-5g-calf-leather-gentleman-blue-mau-xanh.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 24912
+- Code: 24912
+- Name: iVertu 5G Jade Black Calf Leather
+- Slug: ivertu-5g-jade-black-calf-leather
+- Price: 74900000
+- Url: https://didongviet.vn/dien-thoai/ivertu-5g-jade-black-calf-leather.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 24913
+- Code: 24913
+- Name: iVertu 5G Calf Leather Dawning Orange
+- Slug: ivertu-5g-calf-leather-dawning-orange-mau-cam
+- Price: 74900000
+- Url: https://didongviet.vn/dien-thoai/ivertu-5g-calf-leather-dawning-orange-mau-cam.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 24914
+- Code: 24914
+- Name: iVertu 5G Calf Leather Caramel Brown
+- Slug: vertu-ivertu-5g-caramel-brown-calf-744120
+- Price: 74900000
+- Url: https://didongviet.vn/dien-thoai/vertu-ivertu-5g-caramel-brown-calf-744120.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 24915
+- Code: 24915
+- Name: iVertu 5G Calf Leather Retro Red
+- Slug: vertu-ivertu-5g-retro-red-calf-c4988b
+- Price: 74900000
+- Url: https://didongviet.vn/dien-thoai/vertu-ivertu-5g-retro-red-calf-c4988b.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 24916
+- Code: 24916
+- Name: iVertu 5G Monogram Canvas Leather Orange
+- Slug: vertu-ivertu-5g-orange-monogram-canvas-leather-ae96ba
+- Price: 82900000
+- Url: https://didongviet.vn/dien-thoai/vertu-ivertu-5g-orange-monogram-canvas-leather-ae96ba.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 24917
+- Code: 24917
+- Name: iVertu 5G Calf Leather Imperial Green
+- Slug: vertu-ivertu-5g-imperial-green-calf-53d680
+- Price: 74900000
+- Url: https://didongviet.vn/dien-thoai/vertu-ivertu-5g-imperial-green-calf-53d680.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 24918
+- Code: 24918
+- Name: iVertu 5G Calf Leather Lake Blue
+- Slug: ivertu-5g-calf-leather-lake-blue-mau-xanh
+- Price: 74900000
+- Url: https://didongviet.vn/dien-thoai/ivertu-5g-calf-leather-lake-blue-mau-xanh.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 24919
+- Code: 24919
+- Name: iVertu 5G Monogram Canvas Leather Blue
+- Slug: vertu-vertu-ivertu-5g-blue-monogram-canvas-leather-84880c
+- Price: 89900000
+- Url: https://didongviet.vn/dien-thoai/vertu-vertu-ivertu-5g-blue-monogram-canvas-leather-84880c.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 24920
+- Code: 24920
+- Name: iVERTU 5G Stitching (Red & Brown) Calf
+- Slug: vertu-ivertu-5g-stitching-red-and-brown-calf-5e8d33
+- Price: 127900000
+- Url: https://didongviet.vn/dien-thoai/vertu-ivertu-5g-stitching-red-and-brown-calf-5e8d33.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 24921
+- Code: 24921
+- Name: iVERTU 5G Stitching (Brown & Black) Calf
+- Slug: vertu-ivertu-5g-stitching-caramel-brown-and-black-calf-c48e2f
+- Price: 120900000
+- Url: https://didongviet.vn/dien-thoai/vertu-ivertu-5g-stitching-caramel-brown-and-black-calf-c48e2f.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 24922
+- Code: 24922
+- Name: iVertu Lizard Leather Dazzling Blue
+- Slug: vertu-ivertu-5g-dazzling-blue-lizard-7513c8
+- Price: 149900000
+- Url: https://didongviet.vn/dien-thoai/vertu-ivertu-5g-dazzling-blue-lizard-7513c8.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 24923
+- Code: 24923
+- Name: iVertu 5G Leather Stitching (Blue & Brown) Calf
+- Slug: ivertu-5g-leather-stitching-blue-and-brown-calf-mau-xanh
+- Price: 120900000
+- Url: https://didongviet.vn/dien-thoai/ivertu-5g-leather-stitching-blue-and-brown-calf-mau-xanh.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 24924
+- Code: 24924
+- Name: iVERTU 5G Onyx Lizard
+- Slug: vertu-ivertu-5g-onyx-lizard-0743f9
+- Price: 142900000
+- Url: https://didongviet.vn/dien-thoai/vertu-ivertu-5g-onyx-lizard-0743f9.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 24925
+- Code: 24925
+- Name: iVERTU 5G Flame Red Alli
+- Slug: vertu-ivertu-5g-flame-red-alli-eb5deb
+- Price: 245900000
+- Url: https://didongviet.vn/dien-thoai/vertu-ivertu-5g-flame-red-alli-eb5deb.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 24926
+- Code: 24926
+- Name: iVERTU 5G Iron Black Alli
+- Slug: vertu-ivertu-5g-iron-black-alli-f222fe
+- Price: 189900000
+- Url: https://didongviet.vn/dien-thoai/vertu-ivertu-5g-iron-black-alli-f222fe.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 24932
+- Code: 24932
+- Name: Vertu Signature V Pure Black Full Gold
+- Slug: vertu-signature-v-pure-black-full-gold-mau-vang
+- Price: 2259900000
+- Url: https://didongviet.vn/dien-thoai/vertu-signature-v-pure-black-full-gold-mau-vang.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 24933
+- Code: 24933
+- Name: Vertu Aster P Ti Gothic Calf Moon White
+- Slug: vertu-aster-p-ti-gothic-calf-moon-white-mau-tr-ng
+- Price: 165990000
+- Url: https://didongviet.vn/dien-thoai/vertu-aster-p-ti-gothic-calf-moon-white-mau-tr-ng.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 24934
+- Code: 24934
+- Name: Vertu Aster P Baroque Calf Jade Black
+- Slug: vertu-aster-p-baroque-calf-jade-black-mau-den
+- Price: 137990000
+- Url: https://didongviet.vn/dien-thoai/vertu-aster-p-baroque-calf-jade-black-mau-den.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 24935
+- Code: 24935
+- Name: Vertu Aster P Gothic Calf Black
+- Slug: vertu-aster-p-gothic-calf-mau-den
+- Price: 165990000
+- Url: https://didongviet.vn/dien-thoai/vertu-aster-p-gothic-calf-mau-den.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 24936
+- Code: 24936
+- Name: Vertu Aster P Baroque Calf Brown
+- Slug: vertu-aster-p-baroque-calf-brown
+- Price: 137990000
+- Url: https://didongviet.vn/dien-thoai/vertu-aster-p-baroque-calf-brown.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 24937
+- Code: 24937
+- Name: Vertu Aster P Gothic Raspberry Red
+- Slug: vertu-aster-p-gothic-raspberry-red-mau-d
+- Price: 137990000
+- Url: https://didongviet.vn/dien-thoai/vertu-aster-p-gothic-raspberry-red-mau-d.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 24938
+- Code: 24938
+- Name: Vertu Aster P Gothic Calf Gentleman Blue
+- Slug: vertu-aster-p-gothic-calf-gentleman-blue-mau-xanh
+- Price: 137990000
+- Url: https://didongviet.vn/dien-thoai/vertu-aster-p-gothic-calf-gentleman-blue-mau-xanh.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 24939
+- Code: 24939
+- Name: Vertu Aster P Baroque Calf Dawning Orange
+- Slug: vertu-aster-p-baroque-calf-dawning-orange-mau-cam
+- Price: 137990000
+- Url: https://didongviet.vn/dien-thoai/vertu-aster-p-baroque-calf-dawning-orange-mau-cam.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 24944
+- Code: 24944
+- Name: Vertu Aster P Ti Gothic Yellow Gold Pure Black Calf
+- Slug: vertu-aster-p-ti-gothic-yellow-gold-pure-black-calf-mau-den
+- Price: 327900000
+- Url: https://didongviet.vn/dien-thoai/vertu-aster-p-ti-gothic-yellow-gold-pure-black-calf-mau-den.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 24959
+- Code: 24959
+- Name: iVertu 5G Jade Black Calf Leather
+- Slug: vertu-ivertu-5g-jade-black-calf-demo-03d7e1
+- Price: 74990000
+- Url: https://didongviet.vn/dien-thoai/vertu-ivertu-5g-jade-black-calf-demo-03d7e1.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 24962
+- Code: 24962
+- Name: Vertu Signature V Alligator Navy Blue
+- Slug: vertu-signature-v-alligator-navy-blue-mau-d
+- Price: 650990000
+- Url: https://didongviet.vn/dien-thoai/vertu-signature-v-alligator-navy-blue-mau-d.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 24966
+- Code: 24966
+- Name: Vertu Signature V Pure Black Lizard Red
+- Slug: vertu-signature-v-pure-black-lizard-red-mau-d
+- Price: 634990000
+- Url: https://didongviet.vn/dien-thoai/vertu-signature-v-pure-black-lizard-red-mau-d.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 26478
+- Code: 26478
+- Name: METAVERTU CURVE Basic Alligator Leather Creamy White
+- Slug: vertu-metavertu-alligator-leather-creamy-white-basic-new-9a8893
+- Price: 206990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-alligator-leather-creamy-white-basic-new-9a8893.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 26479
+- Code: 26479
+- Name: METAVERTU CURVE Alligator Leather Creamy White Pro
+- Slug: vertu-metavertu-alligator-leather-creamy-white-pro-new-ac7cba
+- Price: 216299000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-alligator-leather-creamy-white-pro-new-ac7cba.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 26480
+- Code: 26480
+- Name: METAVERTU CURVE Basic Alligator Leather Flame Red
+- Slug: vertu-metavertu-alligator-leather-flame-red-basic-new-521aa9
+- Price: 206990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-alligator-leather-flame-red-basic-new-521aa9.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 26481
+- Code: 26481
+- Name: METAVERTU CURVE Pro Alligator Leather Flame Red
+- Slug: vertu-metavertu-alligator-leather-flame-red-pro-new-f0f768
+- Price: 239990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-alligator-leather-flame-red-pro-new-f0f768.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 26483
+- Code: 26483
+- Name: METAVERTU CURVE Pro Himalaya Alligator Leather 18K Gold & Diamonds
+- Slug: metavertu-pro-himalaya-alligator-leather-18k-gold-diamonds
+- Price: 1039999000
+- Url: https://didongviet.vn/dien-thoai/metavertu-pro-himalaya-alligator-leather-18k-gold-diamonds.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 27638
+- Code: 27638
+- Name: Vertu Aster P Gothic Calf Caramel Brown
+- Slug: vertu-aster-p-gothic-calf-caramel-brown-mau-nau
+- Price: 165990000
+- Url: https://didongviet.vn/dien-thoai/vertu-aster-p-gothic-calf-caramel-brown-mau-nau.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 29571
+- Code: 29571
+- Name: Vertu Aster P Gothic Alligator Navy Blue
+- Slug: vertu-aster-p-gothic-alligator-navy-blue-75d295
+- Price: 271990000
+- Url: https://didongviet.vn/dien-thoai/vertu-aster-p-gothic-alligator-navy-blue-75d295.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 29572
+- Code: 29572
+- Name: Vertu Aster P Gothic Alligator Iron Black
+- Slug: vertu-aster-p-gothic-da-ca-s-u-mau-den
+- Price: 271990000
+- Url: https://didongviet.vn/dien-thoai/vertu-aster-p-gothic-da-ca-s-u-mau-den.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 29658
+- Code: 29658
+- Name: METAVERTU CURVE Sakura Pink Alligator Leather Clous De Paris Basic
+- Slug: vertu-metavertu-sakura-pink-alligator-leather-clous-de-paris-bacsic-78048b
+- Price: 264900000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-sakura-pink-alligator-leather-clous-de-paris-bacsic-78048b.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 29659
+- Code: 29659
+- Name: METAVERTU CURVE Sakura Pink Alligator Leather Clous De Paris Pro
+- Slug: vertu-metavertu-sakura-pink-alligator-leather-clous-de-paris-pro-cd3fe7
+- Price: 249990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-sakura-pink-alligator-leather-clous-de-paris-pro-cd3fe7.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 29660
+- Code: 29660
+- Name: METAVERTU CURVE Grape Purple Alligator Leather Clous De Paris Basic
+- Slug: vertu-metavertu-grape-purple-alligator-leather-clous-de-paris-basic-cf502f
+- Price: 209990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-grape-purple-alligator-leather-clous-de-paris-basic-cf502f.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 29661
+- Code: 29661
+- Name: METAVERTU CURVE Grape Purple Alligator Leather Clous De Paris Pro
+- Slug: vertu-metavertu-grape-purple-alligator-leather-clous-de-paris-pro-2047ea
+- Price: 249990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-grape-purple-alligator-leather-clous-de-paris-pro-2047ea.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 29662
+- Code: 29662
+- Name: METAVERTU CURVE Grey Alligator Leather Clous De Paris Basic
+- Slug: vertu-metavertu-grey-alligator-leather-clous-de-paris-basic-e31cee
+- Price: 219990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-grey-alligator-leather-clous-de-paris-basic-e31cee.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 29663
+- Code: 29663
+- Name: METAVERTU CURVE Grey Alligator Leather Clous De Paris Pro
+- Slug: vertu-metavertu-grey-alligator-leather-clous-de-paris-pro-6adaa0
+- Price: 249990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-grey-alligator-leather-clous-de-paris-pro-6adaa0.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 29664
+- Code: 29664
+- Name: METAVERTU CURVE Navy Blue Alligator Leather Clous De Paris Basic
+- Slug: vertu-metavertu-navy-blue-alligator-leather-clous-de-paris-basic-138c58
+- Price: 209990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-navy-blue-alligator-leather-clous-de-paris-basic-138c58.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 29665
+- Code: 29665
+- Name: METAVERTU CURVE Navy Blue Alligator Leather Clous De Paris Pro
+- Slug: vertu-metavertu-navy-blue-alligator-leather-clous-de-paris-pro-81f9b9
+- Price: 249990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-navy-blue-alligator-leather-clous-de-paris-pro-81f9b9.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 29666
+- Code: 29666
+- Name: METAVERTU CURVE Dark Green Alligator Leather Clous De Paris Basic
+- Slug: vertu-metavertu-dark-green-alligator-leather-clous-de-paris-basic-1dd8c1
+- Price: 209990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-dark-green-alligator-leather-clous-de-paris-basic-1dd8c1.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 29667
+- Code: 29667
+- Name: METAVERTU CURVE Dark Green Alligator Leather Clous De Paris Pro
+- Slug: vertu-metavertu-dark-green-alligator-leather-clous-de-paris-pro-f76ac5
+- Price: 249990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-dark-green-alligator-leather-clous-de-paris-pro-f76ac5.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 29668
+- Code: 29668
+- Name: METAVERTU CURVE Calf Leather Gentleman Blue Basic
+- Slug: vertu-metavertu-calf-leather-gentleman-blue-basic-54f868
+- Price: 99990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-calf-leather-gentleman-blue-basic-54f868.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 29669
+- Code: 29669
+- Name: METAVERTU CURVE Calf Leather Gentleman Blue Pro
+- Slug: vertu-metavertu-calf-leather-gentleman-blue-pro-918f32
+- Price: 129990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-calf-leather-gentleman-blue-pro-918f32.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 29670
+- Code: 29670
+- Name: METAVERTU CURVE Calf Leather Raspberry Red Basic
+- Slug: vertu-metavertu-calf-leather-raspberry-red-basic-0ad5ce
+- Price: 104900000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-calf-leather-raspberry-red-basic-0ad5ce.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 29671
+- Code: 29671
+- Name: METAVERTU CURVE Calf Leather Raspberry Red Pro
+- Slug: metavertu-calf-leather-rasberry-red-pro
+- Price: 129990000
+- Url: https://didongviet.vn/dien-thoai/metavertu-calf-leather-rasberry-red-pro.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 29672
+- Code: 29672
+- Name: METAVERTU CURVE Calf Leather Vienna Green Basic
+- Slug: vertu-metavertu-calf-leather-vienna-green-basic-2647d2
+- Price: 99990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-calf-leather-vienna-green-basic-2647d2.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 29673
+- Code: 29673
+- Name: METAVERTU CURVE Calf Leather Vienna Green Pro
+- Slug: vertu-metavertu-calf-leather-vienna-green-pro-eac878
+- Price: 129990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-calf-leather-vienna-green-pro-eac878.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 30255
+- Code: 30255
+- Name: METAVERTU CURVE Orange Alligator Leather Clous De Paris Basic
+- Slug: vertu-metavertu-orange-alligator-leather-clous-de-paris-basic-f68a53
+- Price: 219990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-orange-alligator-leather-clous-de-paris-basic-f68a53.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 30256
+- Code: 30256
+- Name: METAVERTU CURVE Orange Alligator Leather Clous De Paris Pro
+- Slug: vertu-metavertu-orange-alligator-leather-clous-de-paris-pro-7fb025
+- Price: 249990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-orange-alligator-leather-clous-de-paris-pro-7fb025.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 30258
+- Code: 30258
+- Name: METAVERTU CURVE Iron Black Alligator Leather Pro
+- Slug: vertu-metavertu-iron-black-alligator-leather-pro-a5ef33
+- Price: 219990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-iron-black-alligator-leather-pro-a5ef33.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 30260
+- Code: 30260
+- Name: METAVERTU CURVE Amber Brown Alligator Leather Clous De Paris Pro
+- Slug: vertu-metavertu-amber-brown-alligator-leather-clous-de-paris-pro-96bbd3
+- Price: 249990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-amber-brown-alligator-leather-clous-de-paris-pro-96bbd3.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 30272
+- Code: 30272
+- Name: METAVERTU CURVE Amber Brown Alligator Leather Clous De Paris Basic
+- Slug: vertu-metavertu-amber-brown-alligator-leather-clous-de-paris-basic-9a1922
+- Price: 219999000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-amber-brown-alligator-leather-clous-de-paris-basic-9a1922.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 30277
+- Code: 30277
+- Name: METAVERTU CURVE Iron Black Alligator Leather Basic
+- Slug: vertu-metavertu-iron-black-alligator-leather-basic-4a3194
+- Price: 189990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-iron-black-alligator-leather-basic-4a3194.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 30610
+- Code: 30610
+- Name: iPhone 15 256GB Chính hãng (VN/A)
+- Slug: apple-iphone-15-256gb-cty-00bfbf
+- Price: 20190000
+- Url: https://didongviet.vn/dien-thoai/apple-iphone-15-256gb-cty-00bfbf.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản bộ nhớ: Giá bán hiện tại
+  - iPhone 15 256GB + 6GB RAM: Từ 18.890.000 đ
+  - Tiêu chí: iPhone 15 256GB
+  - Màn hình: 6.1 inch Super Retina XDR, 2556 x 1179 pixels
+  - Màu sắc: Đen, Xanh dương, Xanh lá, Vàng, Hồng
+  - Cổng kết nối: USB-C
+  - Dung lượng pin: Khoảng 3349 mAh
+  - Thời gian sử dụng: 20 giờ phát video
+  - Công nghệ màn hình: Dynamic Island, True Tone, HDR
+  - Chip xử lý: A16 Bionic
+  - RAM: 6GB
+  - Camera chính: 48MP, f/1.6, zoom quang 2x
+  - Camera góc rộng: 12MP, f/2.4
+  - Camera trước: 12MP, f/1.9, tự động lấy nét
+  - Quay video: 4K 60fps, Dolby Vision HDR, Action mode
+  - Công nghệ kết nối: 5G, Wi-Fi 6, Bluetooth 5.3
+  - Trọng lượng: 171g
+---
+# Product 30611
+- Code: 30611
+- Name: iPhone 15 512GB Chính hãng (VN/A)
+- Slug: iphone-15-512
+- Price: 26990000
+- Url: https://didongviet.vn/dien-thoai/iphone-15-512.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản bộ nhớ: Giá bán hiện tại
+  - iPhone 15 512GB: 26.990.000đ
+  - Tiêu chí: iPhone 15 512GB
+  - Màn hình: Super Retina XDR OLED 6.1", 2556 x 1179px, 460ppi, Dynamic Island
+  - Màu sắc: Đen, Xanh Blue, Xanh lá, Vàng, Hồng
+  - Cổng kết nối: USB-C
+  - Pin: 3349 mAh
+  - Thời gian sử dụng: Phát video: 20 giờ
+  - Chipset: A16 Bionic (4nm)
+  - Camera chính: 48MP, f/1.6, OIS
+  - Camera góc rộng: 12MP, f/2.4, 120°
+  - Camera Telephoto: 12MP (2x) từ sensor chính
+  - Khả năng zoom: Zoom quang 4x
+---
+# Product 30614
+- Code: 30614
+- Name: iPhone 15 Plus 512GB Chính hãng (VN/A)
+- Slug: apple-iphone-15-plus-512gb-cty-db29fb
+- Price: 31390000
+- Url: https://didongviet.vn/dien-thoai/apple-iphone-15-plus-512gb-cty-db29fb.html
+- Category: Điện thoại
+- Specifications:
+  - Tiêu chí: iPhone 15 Plus 512GB
+  - Dung lượng khả dụng: ~495GB (sau khi cài iOS)
+  - Lưu trữ ảnh ProRAW: ~4.950 ảnh (100MB/ảnh)
+  - Video 4K ProRes: ~83 phút (6GB/phút)
+  - Giá bán: Từ 31.390.000VNĐ
+---
+# Product 30615
+- Code: 30615
+- Name: iPhone 15 Pro 128GB Chính hãng (VN/A)
+- Slug: iphone-15-pro
+- Price: 23490000
+- Url: https://didongviet.vn/dien-thoai/iphone-15-pro.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên Bản: Giá tại Di Động Việt
+  - iPhone 15 Pro 128GB: Từ 24.290.000 VNĐ
+  - iPhone 15Pro256GB: Từ 29.590.000 VNĐ
+  - iPhone 15 Pro 512GB: Từ 32.890.000 VNĐ
+  - iPhone 15 Pro 1TB: Đang cập nhật
+  - Tiêu Chí: iPhone 15 Pro
+  - Giá bán: Từ 24.290.000 VNĐ
+  - Dung lượng khả dụng: ~113GB (sau iOS)
+  - Số video 4K có thể lưu: ~25 phút
+  - Ứng dụng cài đặt: 80-100 ứng dụng
+  - Thích hợp cho: Sử dụng cơ bản
+  - Thông Số: iPhone 15
+  - Màn hình: 6.1" OLED 120Hz 2000 nits
+  - Chip: A17 Pro 3nm
+  - RAM: 6GB
+  - Bộ nhớ: 128/256/512GB
+  - Camera chính: 48MP f/1.6
+  - Camera telephoto: 12MP f/2.8 (2x)
+  - Zoom quang: 2x sensor crop
+  - Khung máy: Thép không gỉ
+  - Trọng lượng: 206g
+  - Pin: 3200 mAh
+  - Thời gian video: 23 giờ
+  - Action Button: Công tắc rung
+  - ProRes video: Không
+  - Màu sắc: 5 màu (nhôm)
+  - Giá khởi điểm: 27.999.000 VNĐ
+  - Tiêu Chí So Sánh: iPhone 14 Pro
+  - Chip xử lý: A16 Bionic 4nm
+  - Cổng kết nối: Lightning
+  - Dynamic Island: 24.3mm²
+  - Gaming: 60fps Metal
+  - Video ProRes: 4K 30fps
+  - Camera zoom: 3x optical (77mm)
+  - S Pen: Không có
+  - Tính năng AI: iOS 17 ML
+---
+# Product 30617
+- Code: 30617
+- Name: iPhone 15 Pro 512GB Chính hãng (VN/A)
+- Slug: apple-iphone-15-pro-512gb-cty-3c4d30
+- Price: 32890000
+- Url: https://didongviet.vn/dien-thoai/apple-iphone-15-pro-512gb-cty-3c4d30.html
+- Category: Điện thoại
+- Specifications:
+  - Tiêu chí: iPhone 15 Pro 512GB
+  - Dung lượng khả dụng: ~495GB (sau khi cài iOS)
+  - Lưu trữ ảnh ProRAW: ~4.950 ảnh (100MB/ảnh)
+  - Video 4K ProRes: ~83 phút (6GB/phút)
+  - Giá bán: Từ 32.890.000VNĐ
+---
+# Product 30618
+- Code: 30618
+- Name: iPhone 15 Pro 1TB Chính hãng (VN/A)
+- Slug: apple-iphone-15-pro-1tb-cty-3929ea
+- Price: 38990000
+- Url: https://didongviet.vn/dien-thoai/apple-iphone-15-pro-1tb-cty-3929ea.html
+- Category: Điện thoại
+- Specifications:
+  - Tiêu chí: iPhone 15 Pro 1TB
+  - Dung lượng khả dụng: ~983GB (sau khi cài iOS)
+  - Lưu trữ ảnh ProRAW: ~9.830 ảnh (100MB/ảnh)
+  - Video 4K ProRes: ~164 phút (6GB/phút)
+  - Giá bán: Từ 36.990.000 VNĐ
+---
+# Product 30621
+- Code: 30621
+- Name: iPhone 15 Pro Max 512GB Chính hãng (VN/A)
+- Slug: apple-iphone-15-pro-max-512gb-cty-f2ca56
+- Price: 31990000
+- Url: https://didongviet.vn/dien-thoai/apple-iphone-15-pro-max-512gb-cty-f2ca56.html
+- Category: Điện thoại
+- Specifications:
+  - Tiêu chí: iPhone 15 Pro Max 512GB
+  - Dung lượng khả dụng: ~495GB (sau khi cài iOS)
+  - Lưu trữ ảnh ProRAW: ~4.950 ảnh (100MB/ảnh)
+  - Video 4K ProRes: ~83 phút (6GB/phút)
+  - Ứng dụng: ~495 ứng dụng (1GB/ứng dụng)
+  - Giá bán tại Di Động Việt: Từ 31.990.000VNĐ
+---
+# Product 30622
+- Code: 30622
+- Name: iPhone 15 Pro Max 1TB Chính hãng (VN/A)
+- Slug: apple-iphone-15-pro-max-1tb-cty-397edf
+- Price: 37790000
+- Url: https://didongviet.vn/dien-thoai/apple-iphone-15-pro-max-1tb-cty-397edf.html
+- Category: Điện thoại
+- Specifications:
+  - Tiêu chí: iPhone 15 Pro Max 1TB
+  - Dung lượng khả dụng: ~983GB (Sau khi cài iOS)
+  - Ảnh ProRAW: ~9,920 ảnh (100MB/ảnh)
+  - Video 4K ProRes: ~164 giờ (6GB/phút)
+  - Ứng dụng: ~983 ứng dụng (1GB/ứng dụng)
+  - Giá bán tại Di Động Việt: Từ 37.790.000VNĐ
+---
+# Product 31126
+- Code: 31126
+- Name: Samsung Galaxy Z Flip5 5G 256GB Chính Hãng
+- Slug: samsung-galaxy-z-flip5
+- Price: 13990000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-z-flip5.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản: Giá hiện tại
+  - Samsung Z Flip5 256GB: 13.990.000đ
+  - Samsung Z Flip5 512GB: 14.990.000đ
+  - Tiêu chí: Samsung Galaxy Z Flip5
+  - Màn hình: 6.7 inch (chính), 3.4 inch (phụ)
+  - Màu sắc: Xanh Mint, Xám Indie, Kem Latte và Tím Fancy
+  - Dung lượng pin: 3700 mAh
+  - Hỗ trợ S Pen: Không
+  - Hệ thống camera: 12MP (chính) + 12MP (siêu rộng)
+  - Bộ nhớ RAM: 8GB
+  - Trọng lượng: 187g
+  - Màn hình ngoài: 3.4 inch Super AMOLED
+  - Thiết kế bản lề: Gập phẳng không kẽ hở
+  - Bộ vi xử lý: Snapdragon 8 Gen 2 for Galaxy
+  - Bộ nhớ trong: UFS 4.0
+---
+# Product 32645
+- Code: 32645
+- Name: Samsung Galaxy Z Fold5 5G 512GB Chính Hãng
+- Slug: samsung-galaxy-z-fold-5-5g-256gb-cty-86e371
+- Price: 29390000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-z-fold-5-5g-256gb-cty-86e371.html
+- Category: Điện thoại
+- Specifications:
+  - Tiêu chí: Samsung Z Fold5 256GB
+  - Dung lượng: 256GB
+  - Lưu trữ ảnh (ước tính): ~60.000 ảnh
+  - Lưu trữ video 4K (ước tính): ~30 giờ
+  - Đối tượng phù hợp: Người dùng cơ bản
+  - Giá bán (tham khảo): 26.290.000đ
+---
+# Product 32654
+- Code: 32654
+- Name: Samsung Galaxy Z Fold5 5G 1TB Chính Hãng
+- Slug: samsung-galaxy-z-fold-5-5g-1t-cty-8d120e
+- Price: 31990000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-z-fold-5-5g-1t-cty-8d120e.html
+- Category: Điện thoại
+- Specifications:
+  - Tiêu chí: Samsung Z Fold5 512GB
+  - Dung lượng: 512GB
+  - Lưu trữ video 8K (ước tính): ~12 giờ
+  - Đối tượng phù hợp: Người dùng chuyên nghiệp
+  - Giá bán: 29.390.000đ
+---
+# Product 32683
+- Code: 32683
+- Name: METAVERTU Stitching Calf Leather Jazz Black Basic
+- Slug: vertu-metavertu-stitching-calf-leather-jazz-black-basic-a6e68b
+- Price: 113990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-stitching-calf-leather-jazz-black-basic-a6e68b.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 32684
+- Code: 32684
+- Name: METAVERTU CURVE Stitching Calf Leather Jazz Black Pro
+- Slug: vertu-metavertu-stitching-calf-leather-jazz-black-pro-1c4b5b
+- Price: 145990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-stitching-calf-leather-jazz-black-pro-1c4b5b.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 32685
+- Code: 32685
+- Name: Vertu Signature V Diamond White Alligator
+- Slug: vertu-signature-v-diamond-white-alligator-62855e
+- Price: 2549900000
+- Url: https://didongviet.vn/dien-thoai/vertu-signature-v-diamond-white-alligator-62855e.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 32686
+- Code: 32686
+- Name: Vertu Signature V Gold Diamond Alligator
+- Slug: vertu-signature-v-gold-diamond-alligator-f112c8
+- Price: 3139900000
+- Url: https://didongviet.vn/dien-thoai/vertu-signature-v-gold-diamond-alligator-f112c8.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 32707
+- Code: 32707
+- Name: Vertu Aster P Gothic Calf Blue Leather
+- Slug: vertu-aster-p-ti-gothic-calf-gentleman-blue-2d7371
+- Price: 165990000
+- Url: https://didongviet.vn/dien-thoai/vertu-aster-p-ti-gothic-calf-gentleman-blue-2d7371.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 32708
+- Code: 32708
+- Name: METAVERTU CURVE Basic Carbon Fiber Clous De Paris
+- Slug: vertu-metavertu-basic-carbon-fiber-clous-de-paris
+- Price: 113990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-basic-carbon-fiber-clous-de-paris.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 32710
+- Code: 32710
+- Name: METAVERTU CURVE Dark Green Alligator Leather Basic
+- Slug: vertu-metavertu-dark-green-alligator-leather-basic
+- Price: 209990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-dark-green-alligator-leather-basic.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 32711
+- Code: 32711
+- Name: METAVERTU CURVE Grey Alligator Leather Basic
+- Slug: vertu-metavertu-grey-alligator-leather-basic-2d92f9
+- Price: 194900000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-grey-alligator-leather-basic-2d92f9.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 32712
+- Code: 32712
+- Name: METAVERTU CURVE Lizard Leather Gradient Orange Clous De Paris
+- Slug: vertu-metavertu-lizard-leather-gradient-orange-clous-de-paris-f617be
+- Price: 170990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-lizard-leather-gradient-orange-clous-de-paris-f617be.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 32716
+- Code: 32716
+- Name: METAVERTU CURVE Race Track Design Black Calf Basic
+- Slug: vertu-metavertu-race-track-design-black-calf-basic-cb0576
+- Price: 119990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-race-track-design-black-calf-basic-cb0576.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 32717
+- Code: 32717
+- Name: METAVERTU CURVE Race Track Design Black Calf Pro
+- Slug: vertu-metavertu-race-track-design-black-calf-pro-3eb89b
+- Price: 149990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-race-track-design-black-calf-pro-3eb89b.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 32718
+- Code: 32718
+- Name: METAVERTU CURVE Race Track Design Black Alligator Basic
+- Slug: vertu-metavertu-race-track-design-black-alligator-basic-7efe3a
+- Price: 219990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-race-track-design-black-alligator-basic-7efe3a.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 32719
+- Code: 32719
+- Name: METAVERTU CURVE Race Track Design Black Alligator Pro
+- Slug: vertu-metavertu-race-track-design-black-alligator-pro-a19329
+- Price: 242990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-race-track-design-black-alligator-pro-a19329.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 32720
+- Code: 32720
+- Name: METAVERTU CURVE Race Track Design Black Alligator Clous De Paris Basic
+- Slug: vertu-metavertu-race-track-design-black-alligator-clous-de-paris-basic-3e96aa
+- Price: 219990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-race-track-design-black-alligator-clous-de-paris-basic-3e96aa.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 32721
+- Code: 32721
+- Name: METAVERTU CURVE Race Track Design Black Alligator Clous De Paris Pro
+- Slug: vertu-metavertu-race-track-design-black-alligator-clous-de-paris-pro-5a3a8f
+- Price: 249990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-race-track-design-black-alligator-clous-de-paris-pro-5a3a8f.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 33043
+- Code: 33043
+- Name: HONOR X6a 4GB/128GB Chính Hãng
+- Slug: honor-x6a-128gb
+- Price: 2490000
+- Url: https://didongviet.vn/dien-thoai/honor-x6a-128gb.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 33507
+- Code: 33507
+- Name: Samsung Galaxy M34 5G 128GB Chính Hãng
+- Slug: samsung-galaxy-m34-5g-8gb-128gb
+- Price: 5290000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-m34-5g-8gb-128gb.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản: Giá bán hiện tại
+  - Samsung Galaxy M34 5G 128GB: 5.290.000đ
+  - Tiêu chí: Galaxy M34 5G 128GB
+  - Màn hình: Super AMOLED 6.5" 120Hz
+  - Màu sắc: 3 màu xanh hiện đại
+  - Cổng kết nối: USB Type-C 2.0
+  - Dung lượng pin: 6000mAh
+  - Thời gian sử dụng: 25-30 giờ
+  - Công nghệ màn hình: Super AMOLED
+  - Camera chính: 50MP với OIS
+---
+# Product 34116
+- Code: 34116
+- Name: OPPO Find N3 Flip 256GB Chính Hãng
+- Slug: oppo-find-n3-flip-256gb
+- Price: 16490000
+- Url: https://didongviet.vn/dien-thoai/oppo-find-n3-flip-256gb.html
+- Category: Điện thoại
+- Specifications:
+  - Thông số kỹ thuật: OPPO Find N3 Flip
+  - Chip xử lý: MediaTek Dimensity 9200 (4nm)
+  - GPU đồ họa: ARM Immortalis-G715 MC11
+  - RAM hệ thống: 12GB LPDDR5X
+  - Cụm camera sau: 3 ống kính: 50MP + 48MP + 32MP
+  - Camera tele: 32MP telephoto 2x zoom quang học
+  - Camera góc rộng: 48MP siêu góc rộng 114°
+  - Thiết kế camera: Cụm camera tròn bao quanh
+  - Lựa chọn màu sắc: Vàng Astral, Đen Cosmic
+---
+# Product 34303
+- Code: 34303
+- Name: Samsung Galaxy S23 5G 128GB Chính Hãng
+- Slug: samsung-galaxy-s23-sm-s911b-ds-8gb-128gb-cty-c8a24f
+- Price: 12990000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-s23-sm-s911b-ds-8gb-128gb-cty-c8a24f.html
+- Category: Điện thoại
+- Specifications:
+  - Samsung Galaxy S23: Giá bán hiện tại
+  - Samsung Galaxy S23 128GB: 12.990.000đ
+  - Samsung Galaxy S23 256GB: 14.590.000đ
+  - Thông số: Samsung Galaxy S23 5G
+  - Màn hình: 6.1 inches, phẳng
+  - Kích thước: 146.3 x 70.9 x 7.6mm
+  - Trọng lượng: 168g
+  - Pin: 3900mAh
+  - Giá bán: Thấp hơn đáng kể
+  - Camera chính: 50MP
+  - Bút S Pen: Không có
+  - Bộ nhớ: 128GB/256GB
+  - Chipset: Snapdragon® 8 Gen 2 for Galaxy
+  - Độ sáng màn hình: 1750 nits
+  - Cảm biến vân tay: Siêu âm trong màn hình thế hệ mới
+  - Bluetooth: v5.3
+  - Kính cường lực: Gorilla Glass Victus 2
+  - Hệ điều hành: Android mới hơn
+---
+# Product 34479
+- Code: 34479
+- Name: METAVERTU CURVE Race Track Design Blue Calf Basic
+- Slug: metavertu-race-track-design-blue-calf-basic
+- Price: 116990000
+- Url: https://didongviet.vn/dien-thoai/metavertu-race-track-design-blue-calf-basic.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 34480
+- Code: 34480
+- Name: METAVERTU CURVE Race Track Design Blue Calf Pro
+- Slug: metavertu-race-track-design-blue-calf-pro
+- Price: 146990000
+- Url: https://didongviet.vn/dien-thoai/metavertu-race-track-design-blue-calf-pro.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 34481
+- Code: 34481
+- Name: METAVERTU CURVE Race Track Design Orange Calf Basic
+- Slug: vertu-metavertu-race-track-design-orange-calf-basic-f659b3
+- Price: 116990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-race-track-design-orange-calf-basic-f659b3.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 34482
+- Code: 34482
+- Name: METAVERTU CURVE Race Track Design Orange Calf Pro
+- Slug: vertu-metavertu-race-track-design-orange-calf-pro-038a71
+- Price: 146990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-race-track-design-orange-calf-pro-038a71.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 34483
+- Code: 34483
+- Name: METAVERTU CURVE Race Track Design Brown Calf Basic
+- Slug: vertu-metavertu-race-track-design-brown-calf-basic-4809aa
+- Price: 116990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-race-track-design-brown-calf-basic-4809aa.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 34484
+- Code: 34484
+- Name: METAVERTU CURVE Race Track Design Brown Calf Pro
+- Slug: vertu-metavertu-race-track-design-brown-calf-pro-c4ec03
+- Price: 146990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-race-track-design-brown-calf-pro-c4ec03.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 34485
+- Code: 34485
+- Name: METAVERTU CURVE Race Track Design Verona Green Calf Basic
+- Slug: vertu-metavertu-race-track-design-verona-green-calf-basic-cca7e5
+- Price: 116990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-race-track-design-verona-green-calf-basic-cca7e5.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 34486
+- Code: 34486
+- Name: METAVERTU CURVE Race Track Design Verona Green Calf Pro
+- Slug: vertu-metavertu-race-track-design-verona-green-calf-pro-161957
+- Price: 146990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-race-track-design-verona-green-calf-pro-161957.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 34487
+- Code: 34487
+- Name: METAVERTU CURVE Enameled Calf Leather Blue Basic
+- Slug: vertu-metavertu-enameled-calf-leather-blue-basic-3ee18d
+- Price: 109990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-enameled-calf-leather-blue-basic-3ee18d.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 34488
+- Code: 34488
+- Name: METAVERTU CURVE Enameled Calf Leather Blue Pro
+- Slug: vertu-metavertu-enameled-calf-leather-blue-pro-5d1990
+- Price: 146990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-enameled-calf-leather-blue-pro-5d1990.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 34489
+- Code: 34489
+- Name: METAVERTU CURVE Iron Black Alligator Leather Gold V Pro
+- Slug: vertu-metavertu-iron-black-alligator-leather-gold-v-pro-95c7f8
+- Price: 319990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-iron-black-alligator-leather-gold-v-pro-95c7f8.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 34490
+- Code: 34490
+- Name: METAVERTU CURVE Enameled Calf Leather White Pro
+- Slug: vertu-metavertu-enameled-calf-leather-white-pro-ea426c
+- Price: 146990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-enameled-calf-leather-white-pro-ea426c.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 34491
+- Code: 34491
+- Name: METAVERTU CURVE Enameled Calf Leather White Basic
+- Slug: vertu-metavertu-enameled-calf-leather-white-basic-4476f2
+- Price: 109990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-enameled-calf-leather-white-basic-4476f2.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 34492
+- Code: 34492
+- Name: METAVERTU CURVE Enameled Calf Leather Brown Pro
+- Slug: vertu-metavertu-enameled-calf-leather-brown-pro-dacd97
+- Price: 146990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-enameled-calf-leather-brown-pro-dacd97.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 34493
+- Code: 34493
+- Name: METAVERTU CURVE Enameled Calf Leather Brown Basic
+- Slug: vertu-metavertu-enameled-calf-leather-brown-basic-e8dce2
+- Price: 109990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-enameled-calf-leather-brown-basic-e8dce2.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 34494
+- Code: 34494
+- Name: METAVERTU CURVE  Enameled Calf Leather Black Pro
+- Slug: vertu-metavertu-enameled-calf-leather-black-pro-159c7e
+- Price: 146990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-enameled-calf-leather-black-pro-159c7e.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 34495
+- Code: 34495
+- Name: METAVERTU CURVE Enameled Calf Leather Black Basic
+- Slug: vertu-metavertu-enameled-calf-leather-black-basic-bdb05a
+- Price: 109990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-enameled-calf-leather-black-basic-bdb05a.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 34496
+- Code: 34496
+- Name: METAVERTU CURVE Enameled Calf Leather Orange Pro
+- Slug: vertu-metavertu-enameled-calf-leather-orange-pro-e9f674
+- Price: 146990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-enameled-calf-leather-orange-pro-e9f674.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 34497
+- Code: 34497
+- Name: METAVERTU CURVE Enameled Calf Leather Orange Basic
+- Slug: vertu-metavertu-enameled-calf-leather-orange-basic-65af66
+- Price: 109990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-enameled-calf-leather-orange-basic-65af66.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 34593
+- Code: 34593
+- Name: METAVERTU 2 MAX Generation Carbon
+- Slug: metavertu-2-generation-carbon-cdce44
+- Price: 139990000
+- Url: https://didongviet.vn/dien-thoai/metavertu-2-generation-carbon-cdce44.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 34594
+- Code: 34594
+- Name: METAVERTU 2 MAX Generation Black Alligator Leader
+- Slug: metavertu-2-generation-black-alligator-leader-62f7b5
+- Price: 234900000
+- Url: https://didongviet.vn/dien-thoai/metavertu-2-generation-black-alligator-leader-62f7b5.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 34595
+- Code: 34595
+- Name: METAVERTU 2 MAX Generation White Alligator Leader
+- Slug: metavertu-2-generation-white-alligator-leader-515f58
+- Price: 218990000
+- Url: https://didongviet.vn/dien-thoai/metavertu-2-generation-white-alligator-leader-515f58.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 34596
+- Code: 34596
+- Name: METAVERTU 2 MAX Generation Blue Alligator Leader
+- Slug: metavertu-2-generation-blue-alligator-leader-2098fb
+- Price: 218990000
+- Url: https://didongviet.vn/dien-thoai/metavertu-2-generation-blue-alligator-leader-2098fb.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 34841
+- Code: 34841
+- Name: Samsung Galaxy A25 5G 128GB Chính Hãng
+- Slug: samsung-galaxy-a25
+- Price: 4590000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-a25.html
+- Category: Điện thoại
+- Specifications:
+  - Thông số: Samsung Galaxy A25 5G 128GB
+  - Màn hình: Super AMOLED 6.5 inch, 120Hz
+  - Chip: Exynos 1280 (2.4GHz, 2GHz)
+  - RAM/ROM: 6GB RAM, 128GB bộ nhớ trong (khả dụng 108.3GB)
+  - Camera sau: 50MP (OIS) + 8MP + 2MP
+  - Camera trước: 13MP
+  - Pin: 5000mAh
+  - Kết nối: 5G, NFC, Bluetooth 5.3
+  - Hệ điều hành: Android
+  - Kích thước: 161.0 x 76.5 x 8.3 mm, nặng 197g
+  - Phiên bản: Giá bán hiện tại
+  - Samsung Galaxy A25 5G 128GB: 4.590.000đ
+  - Samsung Galaxy A25 5G 256GB: Đang cập nhật
+  - chip: Exynos 1280 (2.4GHz, 2GHz)
+  - RAM: 6GB
+  - Bộ nhớ trong: 128GB, mở rộng đến 1TB
+  - Thời lượng phát nhạc: 124 giờ
+  - Bảo mật: Vân tay cạnh viền, nhận diện khuôn mặt
+---
+# Product 34850
+- Code: 34850
+- Name: METAVERTU 2 MAX Generation Red Alligator Leader
+- Slug: metavertu-2-generation-red-alligator-leader-4aa463
+- Price: 264990000
+- Url: https://didongviet.vn/dien-thoai/metavertu-2-generation-red-alligator-leader-4aa463.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 34851
+- Code: 34851
+- Name: METAVERTU 2 MAX Generation Green Alligator Leader
+- Slug: metavertu-2-generation-green-alligator-leader-5b1ba0
+- Price: 264990000
+- Url: https://didongviet.vn/dien-thoai/metavertu-2-generation-green-alligator-leader-5b1ba0.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 34852
+- Code: 34852
+- Name: METAVERTU 2 MAX Generation Grey Alligator Leader
+- Slug: metavertu-2-generation-grey-alligator-leader-bab96b
+- Price: 264990000
+- Url: https://didongviet.vn/dien-thoai/metavertu-2-generation-grey-alligator-leader-bab96b.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 34853
+- Code: 34853
+- Name: METAVERTU 2 MAX Generation Orange Alligator Leader
+- Slug: metavertu-2-generation-orange-alligator-leader-d09af5
+- Price: 264990000
+- Url: https://didongviet.vn/dien-thoai/metavertu-2-generation-orange-alligator-leader-d09af5.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 34854
+- Code: 34854
+- Name: METAVERTU 2 MAX Generation Brown Alligator Leader
+- Slug: metavertu-2-generation-brown-alligator-leader-784e82
+- Price: 264900000
+- Url: https://didongviet.vn/dien-thoai/metavertu-2-generation-brown-alligator-leader-784e82.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 34855
+- Code: 34855
+- Name: METAVERTU 2 MAX Generation Purple Alligator Leader
+- Slug: metavertu-2-generation-purple-alligator-leader-f9b96e
+- Price: 264990000
+- Url: https://didongviet.vn/dien-thoai/metavertu-2-generation-purple-alligator-leader-f9b96e.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 34856
+- Code: 34856
+- Name: METAVERTU 2 MAX Generation Pink Alligator Leader
+- Slug: metavertu-2-generation-pink-alligator-leader-e10621
+- Price: 264990000
+- Url: https://didongviet.vn/dien-thoai/metavertu-2-generation-pink-alligator-leader-e10621.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 34857
+- Code: 34857
+- Name: METAVERTU 2 MAX Generation Black Calf
+- Slug: metavertu-2-generation-black-calf-61c261
+- Price: 144990000
+- Url: https://didongviet.vn/dien-thoai/metavertu-2-generation-black-calf-61c261.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 34858
+- Code: 34858
+- Name: METAVERTU 2 MAX Generation Blue Calf
+- Slug: metavertu-2-generation-blue-calf-8056a7
+- Price: 139990000
+- Url: https://didongviet.vn/dien-thoai/metavertu-2-generation-blue-calf-8056a7.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 34859
+- Code: 34859
+- Name: METAVERTU 2 MAX Generation Orange Calf
+- Slug: metavertu-2-generation-orange-calf-9ebad0
+- Price: 139990000
+- Url: https://didongviet.vn/dien-thoai/metavertu-2-generation-orange-calf-9ebad0.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 34861
+- Code: 34861
+- Name: METAVERTU 2 MAX Generation Brown Calf
+- Slug: metavertu-2-generation-brown-calf-82a396
+- Price: 139990000
+- Url: https://didongviet.vn/dien-thoai/metavertu-2-generation-brown-calf-82a396.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 34934
+- Code: 34934
+- Name: Samsung Galaxy S24 Plus 5G 512GB Chính Hãng
+- Slug: samsung-galaxy-s24-plus-sm-s926b-ds-12gb-512gb-cty-7d9401
+- Price: 27490000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-s24-plus-sm-s926b-ds-12gb-512gb-cty-7d9401.html
+- Category: Điện thoại
+- Specifications:
+  - Yếu tố: Galaxy S24 Plus 256GB
+  - Dung lượng lưu trữ: 256GB
+  - Lưu trữ ảnh: Khoảng 70.000 ảnh (12MP)
+  - Lưu trữ video 4K: Khoảng 6 giờ
+  - Đối tượng phù hợp: Người dùng cơ bản, không có nhu cầu lưu trữ quá cao
+  - Giá bán: 17.290.000đ
+---
+# Product 34939
+- Code: 34939
+- Name: Samsung Galaxy S24 Ultra 5G 256GB Chính Hãng
+- Slug: samsung-galaxy-s24-ultra-sm-s928b-ds-12gb-256gb-cty-38473d
+- Price: 21690000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-s24-ultra-sm-s928b-ds-12gb-256gb-cty-38473d.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản bộ nhớ: Giá bán hiện tại
+  - Samsung Galaxy S24 Ultra 256GB: 21.990.000đ
+  - Samsung Galaxy S24 Ultra 512GB: 25.990.000đ
+  - Samsung Galaxy S24 Ultra 1TB: 32.090.000đ
+  - Tiêu chí: Samsung Galaxy S24 Ultra
+  - Màn hình: 6.8 inch phẳng, 2600 nits
+  - Chất liệu khung viền: Titan
+  - Camera chính: 200MP
+  - Zoom quang học: 3x và 5x
+  - Bút S Pen: Có
+  - Pin: 5000mAh
+  - RAM: 12GB
+  - Camera tele: 10MP (3x) + 50MP (5x)
+  - Thiết kế: Vuông vức, phẳng
+  - Dung lượng lưu trữ tối đa: 1TB
+  - Chip xử lý: Snapdragon 8 Gen 3
+  - Công nghệ AI: Galaxy AI tích hợp
+  - Kính cường lực: Gorilla Glass Armor
+  - Chuẩn USB: USB 3.2
+---
+# Product 34949
+- Code: 34949
+- Name: Samsung Galaxy S24 Ultra 5G 1TB Chính Hãng
+- Slug: samsung-galaxy-s24-ultra-sm-s928b-ds-12gb-1t-cty-4cb49e
+- Price: 32090000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-s24-ultra-sm-s928b-ds-12gb-1t-cty-4cb49e.html
+- Category: Điện thoại
+- Specifications:
+  - Tiêu chí: Samsung S24 Ultra 1TB
+  - Dung lượng lưu trữ: 1000GB
+  - Lưu trữ video 4K: Khoảng 50-60 giờ
+  - Lưu trữ ảnh RAW: Khoảng 100.000 ảnh
+  - Đối tượng phù hợp: Chuyên gia, creator, game thủ
+  - Giá bán khởi điểm: 32.090.000đ
+---
+# Product 35612
+- Code: 35612
+- Name: METAVERTU 2 MAX Generation Carbon Texture Auspicious Phoenix basic
+- Slug: metavertu-2-generation-carbon-texture-auspicious-phoenix-basic-dd3cf6
+- Price: 158990000
+- Url: https://didongviet.vn/dien-thoai/metavertu-2-generation-carbon-texture-auspicious-phoenix-basic-dd3cf6.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 35613
+- Code: 35613
+- Name: METAVERTU 2 MAX Generation Carbon Texture Auspicious Phoenix pro
+- Slug: metavertu-2-generation-carbon-texture-auspicious-phoenix-pro-5635d0
+- Price: 189990000
+- Url: https://didongviet.vn/dien-thoai/metavertu-2-generation-carbon-texture-auspicious-phoenix-pro-5635d0.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 35614
+- Code: 35614
+- Name: METAVERTU 2 MAX Generation Luxury Custom Made Alligator Gold Black
+- Slug: metavertu-2-generation-luxury-custom-made-alligator-gold-black-271bf9
+- Price: 496990000
+- Url: https://didongviet.vn/dien-thoai/metavertu-2-generation-luxury-custom-made-alligator-gold-black-271bf9.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 35615
+- Code: 35615
+- Name: METAVERTU 2nd Generation Luxury Custom Made Gold with Diamonds Alligator Black
+- Slug: metavertu-2-generation-luxury-custom-made-gold-with-diamonds-alligator-black-6223c0
+- Price: 891990000
+- Url: https://didongviet.vn/dien-thoai/metavertu-2-generation-luxury-custom-made-gold-with-diamonds-alligator-black-6223c0.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 35616
+- Code: 35616
+- Name: METAVERTU CURVE 2nd Generation Luxury Custom Made Gold Plain Weave with Diamond Alligator Black
+- Slug: metavertu-2-generation-luxury-custom-made-gold-plain-weave-with-diamond-alligator-black-e3007f
+- Price: 1209900000
+- Url: https://didongviet.vn/dien-thoai/metavertu-2-generation-luxury-custom-made-gold-plain-weave-with-diamond-alligator-black-e3007f.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 35617
+- Code: 35617
+- Name: METAVERTU 2nd Generation Luxury Custom Made Gold V Shaped with Diamonds Alligator Web3 Black
+- Slug: metavertu-2-generation-luxury-custom-made-gold-v-shaped-with-diamonds-alligator-web3-black-b4ed3e
+- Price: 1209900000
+- Url: https://didongviet.vn/dien-thoai/metavertu-2-generation-luxury-custom-made-gold-v-shaped-with-diamonds-alligator-web3-black-b4ed3e.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 35618
+- Code: 35618
+- Name: METAVERTU 2nd Generation Luxury Custom Made Gold Plain Weave with Diamond Himalaya Alligator White
+- Slug: metavertu-2-generation-luxury-custom-made-gold-plain-weave-with-diamond-himalaya-alligator-white-2e2540
+- Price: 1469900000
+- Url: https://didongviet.vn/dien-thoai/metavertu-2-generation-luxury-custom-made-gold-plain-weave-with-diamond-himalaya-alligator-white-2e2540.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 35619
+- Code: 35619
+- Name: METAVERTU 2 MAX Customized Himalaya Alligator Leather White
+- Slug: metavertu-2-customized-himalaya-alligator-leather-white-8036e1
+- Price: 1469900000
+- Url: https://didongviet.vn/dien-thoai/metavertu-2-customized-himalaya-alligator-leather-white-8036e1.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 35620
+- Code: 35620
+- Name: METAVERTU 2nd Generation Luxury Custom Made Golden Carved Floral Decoration with Alligator Black
+- Slug: metavertu-2-generation-luxury-custom-made-golden-carved-floral-decoration-with-alligator-black-8d20ff
+- Price: 891990000
+- Url: https://didongviet.vn/dien-thoai/metavertu-2-generation-luxury-custom-made-golden-carved-floral-decoration-with-alligator-black-8d20ff.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 35621
+- Code: 35621
+- Name: METAVERTU 2nd Generation Luxury Custom Made Gold RadiantBlade Edition with Black Ink Calfskin Phone
+- Slug: metavertu-2-generation-luxury-custom-made-gold-radiantblade-edition-with-black-ink-calfskin-phone-5c5e10
+- Price: 364990000
+- Url: https://didongviet.vn/dien-thoai/metavertu-2-generation-luxury-custom-made-gold-radiantblade-edition-with-black-ink-calfskin-phone-5c5e10.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 35756
+- Code: 35756
+- Name: Samsung Galaxy A35 5G 128GB Chính Hãng
+- Slug: samsung-galaxy-a35-5g-128gb
+- Price: 6190000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-a35-5g-128gb.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản bộ nhớ: Giá bán hiện tại
+  - Samsung Galaxy A35: 6.190.000đ
+  - Tiêu chí: Samsung Galaxy A35
+  - Thiết kế màn hình: Đục lỗ (Infinity-O)
+  - Chất liệu mặt lưng: Kính
+  - Kính cường lực: Gorilla Glass Victus+
+  - Chip xử lý: Exynos 1380
+  - Camera chính: 50MP
+---
+# Product 36167
+- Code: 36167
+- Name: METAVERTU CURVE Race Track Design Raspberry Red Calf basic
+- Slug: vertu-metavertu-race-track-design-raspberry-red-calf-basic-afb0c5
+- Price: 116990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-race-track-design-raspberry-red-calf-basic-afb0c5.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 36168
+- Code: 36168
+- Name: METAVERTU CURVE Race Italian Elegance Calf Pro
+- Slug: vertu-metavertu-race-italian-elegance-calf-pro-b6c755
+- Price: 146990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-race-italian-elegance-calf-pro-b6c755.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 36213
+- Code: 36213
+- Name: Vertu Ironflip Basalt Black Alli Bes Fee Alligator Skin
+- Slug: vertu-ironflip-basalt-black-alli-bes-fee-alligator-skin-fa0049
+- Price: 160990000
+- Url: https://didongviet.vn/dien-thoai/vertu-ironflip-basalt-black-alli-bes-fee-alligator-skin-fa0049.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 36214
+- Code: 36214
+- Name: Vertu Ironflip Amber Brown Bes Fee Alligator Skin
+- Slug: vertu-ironflip-amber-brown-bes-fee-alligator-skin-8e6bc6
+- Price: 160990000
+- Url: https://didongviet.vn/dien-thoai/vertu-ironflip-amber-brown-bes-fee-alligator-skin-8e6bc6.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 36215
+- Code: 36215
+- Name: Vertu Ironflip Navy Blue Alli Bes Fee Alligator Skin
+- Slug: vertu-ironflip-navy-blue-alli-bes-fee-alligator-skin-277cf8
+- Price: 160990000
+- Url: https://didongviet.vn/dien-thoai/vertu-ironflip-navy-blue-alli-bes-fee-alligator-skin-277cf8.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 36216
+- Code: 36216
+- Name: Vertu Ironflip Creamy White Alli Bes Fee Alligator Skin
+- Slug: vertu-ironflip-creamy-white-alli-bes-fee-alligator-skin-ce24fb
+- Price: 195990000
+- Url: https://didongviet.vn/dien-thoai/vertu-ironflip-creamy-white-alli-bes-fee-alligator-skin-ce24fb.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 36217
+- Code: 36217
+- Name: Vertu Ironflip Sakura Pink Alli Bes Fee Alligator Skin
+- Slug: vertu-ironflip-sakura-pink-alli-bes-fee-alligator-skin-afad3b
+- Price: 194900000
+- Url: https://didongviet.vn/dien-thoai/vertu-ironflip-sakura-pink-alli-bes-fee-alligator-skin-afad3b.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 36218
+- Code: 36218
+- Name: Vertu Ironflip Flame Red Alli Bes Fee Alligator Skin
+- Slug: vertu-ironflip-flame-red-alli-bes-fee-alligator-skin-f3cff3
+- Price: 194900000
+- Url: https://didongviet.vn/dien-thoai/vertu-ironflip-flame-red-alli-bes-fee-alligator-skin-f3cff3.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 36219
+- Code: 36219
+- Name: Vertu Ironflip Dawning Orange Calf Bes Fee
+- Slug: vertu-ironflip-dawning-orange-calf-bes-fee-e58125
+- Price: 124990000
+- Url: https://didongviet.vn/dien-thoai/vertu-ironflip-dawning-orange-calf-bes-fee-e58125.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 36220
+- Code: 36220
+- Name: Vertu Ironflip Jade Black Calf Bes Fee
+- Slug: vertu-ironflip-jade-black-calf-bes-fee-09c79b
+- Price: 124990000
+- Url: https://didongviet.vn/dien-thoai/vertu-ironflip-jade-black-calf-bes-fee-09c79b.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 36221
+- Code: 36221
+- Name: Vertu Ironflip Gentleman Blue Calf Bes Fee
+- Slug: vertu-ironflip-gentleman-blue-calf-bes-fee-86a8c1
+- Price: 124900000
+- Url: https://didongviet.vn/dien-thoai/vertu-ironflip-gentleman-blue-calf-bes-fee-86a8c1.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 36222
+- Code: 36222
+- Name: Vertu Ironflip Caramel Brown Calf Bes Fee
+- Slug: vertu-ironflip-caramel-brown-calf-bes-fee-685df9
+- Price: 124900000
+- Url: https://didongviet.vn/dien-thoai/vertu-ironflip-caramel-brown-calf-bes-fee-685df9.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 36227
+- Code: 36227
+- Name: Vertu Ironflip Raspberry Red Calf Bes Fee
+- Slug: vertu4-ironflip-raspberry-red-calf-bes-fee-07e904
+- Price: 124900000
+- Url: https://didongviet.vn/dien-thoai/vertu4-ironflip-raspberry-red-calf-bes-fee-07e904.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 36307
+- Code: 36307
+- Name: METAVERTU 2 MAX Iron Black Alligator BES Fee Pro
+- Slug: metavertu2-iron-black-alli-bes-fee-pro-87af56
+- Price: 255990000
+- Url: https://didongviet.vn/dien-thoai/metavertu2-iron-black-alli-bes-fee-pro-87af56.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 36348
+- Code: 36348
+- Name: METAVERTU 2 MAX Generation Black Alligator Leader BASIC
+- Slug: metavertu-2-generation-black-alligator-leader-basic-74817a
+- Price: 218990000
+- Url: https://didongviet.vn/dien-thoai/metavertu-2-generation-black-alligator-leader-basic-74817a.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 36349
+- Code: 36349
+- Name: METAVERTU 2 MAX Generation Blue Alligator Leader BASIC
+- Slug: metavertu-2-generation-blue-alligator-leader-basic-fd3c62
+- Price: 250990000
+- Url: https://didongviet.vn/dien-thoai/metavertu-2-generation-blue-alligator-leader-basic-fd3c62.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 36350
+- Code: 36350
+- Name: METAVERTU 2 MAX Generation White Alligator Leader BASIC
+- Slug: metavertu-2-generation-white-alligator-leader-basic-4e4285
+- Price: 250990000
+- Url: https://didongviet.vn/dien-thoai/metavertu-2-generation-white-alligator-leader-basic-4e4285.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 36351
+- Code: 36351
+- Name: METAVERTU 2 MAX  Raspberry Red Calf
+- Slug: metavertu-2-raspberry-red-calf-0a40f6
+- Price: 139990000
+- Url: https://didongviet.vn/dien-thoai/metavertu-2-raspberry-red-calf-0a40f6.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 36352
+- Code: 36352
+- Name: METAVERTU 2 MAX Generation Grey Alligator Leader BASIC
+- Slug: metavertu-2-generation-grey-alligator-leader-basic-9ffe70
+- Price: 264990000
+- Url: https://didongviet.vn/dien-thoai/metavertu-2-generation-grey-alligator-leader-basic-9ffe70.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 36396
+- Code: 36396
+- Name: Samsung Galaxy Z Fold6 5G 256GB Chính Hãng
+- Slug: samsung-galaxy-z-fold6-5g-256gb
+- Price: 31000000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-z-fold6-5g-256gb.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản: Giá bán hiện tại
+  - Samsung Galaxy Z Fold 6 256GB: 31.090.000đ
+  - Samsung Galaxy Z Fold 6 512GB: 43.990.000đ
+  - Samsung Galaxy Z Fold 6 1TB: 35.990.000đ
+  - Thông số: Samsung Galaxy Z Fold6
+  - Màn hình: 7.6 inch chính, 6.3 inch phụ
+  - Camera: 50MP + 12MP + 10MP, thuật toán mới
+  - Pin: 4400mAh
+  - RAM: 12GB
+  - Hỗ trợ S Pen: Có
+  - Trọng lượng: 239g
+  - Độ mỏng: 5.6mm (mở), 12.1mm (gập)
+  - Chip xử lý: Snapdragon 8 Gen 3
+  - Màu sắc: Xám Metal, Hồng Rosé, Xanh Navy
+---
+# Product 37326
+- Code: 37326
+- Name: METAVERTU 2 MAX Custom Made Lotus Cluster Alligator Black
+- Slug: metavertu-2-custom-made-lotus-cluster-alligator-black-29c179
+- Price: 488990000
+- Url: https://didongviet.vn/dien-thoai/metavertu-2-custom-made-lotus-cluster-alligator-black-29c179.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 37327
+- Code: 37327
+- Name: METAVERTU 2 MAX Custom Made Lotus Memory With Alligator Navy Blue
+- Slug: metavertu-2-custom-made-lotus-memory-with-alligator-navy-blue-226fc2
+- Price: 541990000
+- Url: https://didongviet.vn/dien-thoai/metavertu-2-custom-made-lotus-memory-with-alligator-navy-blue-226fc2.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 37328
+- Code: 37328
+- Name: Vertu Ironflip Bamboo Green Alligator
+- Slug: vertu-ironflip-bamboo-green-alligator-4d78cb
+- Price: 203990000
+- Url: https://didongviet.vn/dien-thoai/vertu-ironflip-bamboo-green-alligator-4d78cb.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 37329
+- Code: 37329
+- Name: Vertu Ironflip Navy Blue Alligator
+- Slug: vertu-ironflip-navy-blue-alligator-01cd58
+- Price: 160990000
+- Url: https://didongviet.vn/dien-thoai/vertu-ironflip-navy-blue-alligator-01cd58.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 37330
+- Code: 37330
+- Name: Vertu Ironflip Rococo Himalaya Niloticus Crocodile
+- Slug: vertu-ironflip-rococo-himalaya-niloticus-crocodile-d5295c
+- Price: 494900000
+- Url: https://didongviet.vn/dien-thoai/vertu-ironflip-rococo-himalaya-niloticus-crocodile-d5295c.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 37331
+- Code: 37331
+- Name: Vertu Ironflip Elephant Grey Alligator
+- Slug: vertu-ironflip-elephant-grey-alligator-7bce9e
+- Price: 203990000
+- Url: https://didongviet.vn/dien-thoai/vertu-ironflip-elephant-grey-alligator-7bce9e.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 37332
+- Code: 37332
+- Name: Vertu Ironflip Radiant Phoenix Alligator
+- Slug: vertu-ironflip-radiant-phoenix-alligator-106bcf
+- Price: 203990000
+- Url: https://didongviet.vn/dien-thoai/vertu-ironflip-radiant-phoenix-alligator-106bcf.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 37343
+- Code: 37343
+- Name: Vertu SIGNATURE V Stainless Steel Silver Powder Blue
+- Slug: vertu-signature-v-stainless-steel-silver-powder-blue-d55169
+- Price: 485990000
+- Url: https://didongviet.vn/dien-thoai/vertu-signature-v-stainless-steel-silver-powder-blue-d55169.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 37344
+- Code: 37344
+- Name: Vertu SIGNATURE V Stainless Steel Silver Raspberry Red
+- Slug: vertu-signature-v-stainless-steel-silver-raspberry-red-346b33
+- Price: 485990000
+- Url: https://didongviet.vn/dien-thoai/vertu-signature-v-stainless-steel-silver-raspberry-red-346b33.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 37345
+- Code: 37345
+- Name: Vertu SIGNATURE V Stainless Steel Silver Dawning Orange
+- Slug: vertu-signature-v-stainless-steel-silver-dawning-orange-0c4819
+- Price: 485990000
+- Url: https://didongviet.vn/dien-thoai/vertu-signature-v-stainless-steel-silver-dawning-orange-0c4819.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 37346
+- Code: 37346
+- Name: Vertu SIGNATURE V Stainless Steel Silver Khaki Brown
+- Slug: vertu-signature-v-stainless-steel-silver-khaki-brown-a10b2b
+- Price: 485990000
+- Url: https://didongviet.vn/dien-thoai/vertu-signature-v-stainless-steel-silver-khaki-brown-a10b2b.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 37348
+- Code: 37348
+- Name: METAVERTU 2 MAX Special Radiant Phoenix Alligator
+- Slug: vertu-metavertu-2-alligator-radiant-phoenix-ea2142
+- Price: 264990000
+- Url: https://didongviet.vn/dien-thoai/vertu-metavertu-2-alligator-radiant-phoenix-ea2142.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 37490
+- Code: 37490
+- Name: Samsung Galaxy Z Fold6 5G 512GB Chính Hãng
+- Slug: samsung-galaxy-z-fold-6-5g-sm-f956f-ds-12gb-512gb-cty-455812
+- Price: 36000000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-z-fold-6-5g-sm-f956f-ds-12gb-512gb-cty-455812.html
+- Category: Điện thoại
+- Specifications:
+  - Tiêu chí: Samsung Z Fold6 256GB
+  - Dung lượng: 256GB
+  - Lưu trữ video 4K (ước tính): ~30 giờ
+  - Đối tượng phù hợp: Người dùng với nhu cầu cơ bản
+  - Giá bán: 31.000.000đ
+---
+# Product 37556
+- Code: 37556
+- Name: Vertu Ironflip Basic Blc/Bls Carbon Texture Taffeta Bes Fee
+- Slug: vertu-ironflip-basic-blc-bls-carbon-texture-taffeta-bes-fee-825d08
+- Price: 137900000
+- Url: https://didongviet.vn/dien-thoai/vertu-ironflip-basic-blc-bls-carbon-texture-taffeta-bes-fee-825d08.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 37557
+- Code: 37557
+- Name: Vertu Ironflip Basic Blc/Bls Carbon Texture Auspicious Phoenix Bes Fee
+- Slug: vertu-ironflip-basic-blc-bls-carbon-texture-auspicious-phoenix-bes-fee-3fd83d
+- Price: 150900000
+- Url: https://didongviet.vn/dien-thoai/vertu-ironflip-basic-blc-bls-carbon-texture-auspicious-phoenix-bes-fee-3fd83d.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 37558
+- Code: 37558
+- Name: Vertu Ironflip Basic Blc/Bls Carbon Texture Yellow Bes Fee
+- Slug: vertu-ironflip-basic-blc-bls-carbon-texture-yellow-bes-fee-d0c1af
+- Price: 150900000
+- Url: https://didongviet.vn/dien-thoai/vertu-ironflip-basic-blc-bls-carbon-texture-yellow-bes-fee-d0c1af.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 37559
+- Code: 37559
+- Name: Vertu Ironflip Rewards YG With Blc/Bls Basalt Black Alli Bes Fee
+- Slug: vertu-ironflip-rewards-yg-with-blc-bls-basalt-black-alli-bes-fee-8e4638
+- Price: 250900000
+- Url: https://didongviet.vn/dien-thoai/vertu-ironflip-rewards-yg-with-blc-bls-basalt-black-alli-bes-fee-8e4638.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 37560
+- Code: 37560
+- Name: Vertu Ironflip Verona Green Calf Skin
+- Slug: vertu-ironflip-verona-green-calfskin-ddec3c
+- Price: 124900000
+- Url: https://didongviet.vn/dien-thoai/vertu-ironflip-verona-green-calfskin-ddec3c.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 37561
+- Code: 37561
+- Name: METAVERTU 2 MAX Luxury Custom Made Golden Lotus Whisper With Alligator Skin Phone Black
+- Slug: metavertu-2-luxury-custom-made-golden-lotus-whisper-with-alligator-skin-phone-black-11539b
+- Price: 488900000
+- Url: https://didongviet.vn/dien-thoai/metavertu-2-luxury-custom-made-golden-lotus-whisper-with-alligator-skin-phone-black-11539b.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 37830
+- Code: 37830
+- Name: OPPO A79 5G 256GB Chính Hãng
+- Slug: oppo-a79-5g-256gb
+- Price: 6290000
+- Url: https://didongviet.vn/dien-thoai/oppo-a79-5g-256gb.html
+- Category: Điện thoại
+- Specifications:
+  - Thông số: Chi tiết
+  - Màn hình: 6.72 inch, LCD LTPS, FHD+ (2400 x 1080), 90Hz
+  - Kích thước: 165.6 mm x 76.0 mm x 7.99/8.04 mm
+  - Trọng lượng: Khoảng 193 g
+  - Chip: MediaTek Dimensity 6020
+  - RAM: 8GB LPDDR4x
+  - Lưu trữ: 256GB UFS 2.2, hỗ trợ thẻ nhớ
+  - Camera sau: Chính 50MP (f/1.8), Phụ 2MP (f/2.4)
+  - Camera trước: 8MP (f/2.0)
+  - Pin: 5000mAh, sạc nhanh SUPERVOOC 33W
+  - Kết nối: 5G, Wi-Fi 2.4/5GHz, Bluetooth 5.3, NFC, USB Type-C
+  - Màu sắc: Đen Huyền Bí (Sleek Black), Tím Lông Vũ (Misty Purple)
+  - Tính năng bổ sung: Vân tay cạnh, nhận diện khuôn mặt, EIS/OIS, ColorOS 13.1 (Android 13)
+  - Tên sản phẩm: Giá bán tại Di Động Việt
+  - OPPO A79 5G 4GB/128GB: Đang cập nhật
+  - OPPO A79 5G 256GB: 6.290.000đ
+---
+# Product 38088
+- Code: 38088
+- Name: Vertu Ironflip Black Matte Titanium Alloy Mech
+- Slug: vertu-ironflip-black-matte-titanium-alloy-mech-76a98d
+- Price: 164900000
+- Url: https://didongviet.vn/dien-thoai/vertu-ironflip-black-matte-titanium-alloy-mech-76a98d.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 38104
+- Code: 38104
+- Name: Samsung Galaxy A06 128GB Chính Hãng
+- Slug: samsung-galaxy-a06-128gb
+- Price: 2490000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-a06-128gb.html
+- Category: Điện thoại
+- Specifications:
+  - Thông số: Samsung Galaxy A06 128GB
+  - Màn hình: PLS LCD 6.7 inch, HD+ (720 x 1600)
+  - Vi xử lý: Mediatek Helio G85 (2GHz, 1.8GHz)
+  - RAM/ROM: 6GB RAM, 128GB bộ nhớ trong
+  - Camera sau: 50MP (F1.8) + 2MP (F2.4)
+  - Camera trước: 8MP (F2.0)
+  - Pin: 5000mAh
+  - Kết nối: 4G LTE, Wi-Fi, Bluetooth 5.3, USB Type-C
+  - Hệ điều hành: Android
+  - Kích thước: 167.3 x 77.3 x 8.0 mm, 189g
+  - Phiên bản: Giá bán hiện tại
+  - Samsung Galaxy A06 128GB: 2.990.000đ
+  - Samsung Galaxy A06 64GB: Đang cập nhật
+  - RAM: 6GB
+  - Cổng kết nối: USB Type-C
+  - Bluetooth: Bluetooth 5.3
+  - Cảm biến: Vân tay, ánh sáng, tiệm cận, gia tốc
+---
+# Product 38126
+- Code: 38126
+- Name: Xiaomi Redmi 14C 128GB Chính Hãng
+- Slug: xiaomi-redmi-14c-f2cc7a
+- Price: 2790000
+- Url: https://didongviet.vn/dien-thoai/xiaomi-redmi-14c-f2cc7a.html
+- Category: Điện thoại
+- Specifications:
+  - Thông số: Xiaomi Redmi 14C 4G 4GB/128GB
+  - Màn hình: 6.88 inch, 120Hz
+  - Kích thước: 171.88 x 77.8 x 8.22 mm
+  - Trọng lượng: Khoảng 204-211 g
+  - Chip xử lý: MediaTek Helio G81-Ultra
+  - RAM: 4GB
+  - Lưu trữ: 128GB
+  - Camera sau: 50MP (chính) + Camera phụ
+  - Camera trước: 13MP
+  - Pin: 5160mAh
+  - Kết nối: 4G LTE, Wi-Fi 2.4/5 GHz, Bluetooth 5.4, GPS, FM, 3.5mm, Type-C
+  - Bảo mật: Vân tay cạnh máy, Mở khóa khuôn mặt AI
+  - Hệ điều hành: Xiaomi HyperOS (Android 13)
+  - Màu sắc: Đen Màn Đêm, Xanh Trời Sao, Xanh Xô Thơm
+  - Tên sản phẩm: Giá bán tại Di Động Việt
+  - Redmi 14C 4G 4GB/128GB: 2.690.000đ
+  - Redmi 14C 4G 6GB/128GB: Đang cập nhật
+  - Kết nối Bluetooth: 5.4
+---
+# Product 38203
+- Code: 38203
+- Name: iPhone 16 512GB Chính Hãng (VN/A)
+- Slug: apple-iphone-16-512gb-cty-11bbae
+- Price: 27290000
+- Url: https://didongviet.vn/dien-thoai/apple-iphone-16-512gb-cty-11bbae.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản: Giá bán hiện tại
+  - iPhone 16 512GB: Từ 27.290.000đ
+  - Thông số: iPhone 16 512GB
+  - Màn hình: Super Retina XDR OLED 6.1 inch
+  - Màu sắc: Đen, Trắng, Hồng, Xanh mòng két, Xanh lưu ly
+  - Cổng kết nối: USB-C
+  - Dung lượng pin: Phát video 22 giờ
+  - Thời gian sử dụng: Lên đến 22 giờ phát video
+  - Công nghệ màn hình: Dynamic Island, HDR
+  - Chip xử lý: A18
+  - Camera sau: Camera chính 48MP, góc siêu rộng 12MP
+  - Nút tùy chỉnh: Nút Action và Camera Control
+  - Hỗ trợ AI: Apple Intelligence
+---
+# Product 38206
+- Code: 38206
+- Name: iPhone 16 Plus 512GB Chính hãng (VN/A)
+- Slug: apple-iphone-16-plus-512gb-cty-5fe2a8
+- Price: 29290000
+- Url: https://didongviet.vn/dien-thoai/apple-iphone-16-plus-512gb-cty-5fe2a8.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản: Giá bán hiện tại
+  - iPhone 16 Plus 512GB: 29.290.000đ
+  - Thông số: iPhone 16 Plus 512GB
+  - Chip xử lý: Apple A18
+  - GPU: 5 lõi
+  - Neural Engine: 16 lõi
+  - Camera chính: 48MP, f/1.6, Focus Pixels 100%
+  - Camera góc rộng: 12MP, f/2.2, Focus Pixels 100%
+  - Quay video: 4K Dolby Vision 60fps, Action mode 2.8K
+  - Nút điều khiển: Action button + Camera Control
+  - Thời lượng pin: 27 giờ xem video
+  - Sạc không dây: MagSafe 25W
+  - Bluetooth: 5.3
+  - Chống nước: IP68 (6m trong 30 phút)
+---
+# Product 38209
+- Code: 38209
+- Name: iPhone 16 Pro 512GB Chính Hãng (VN/A)
+- Slug: apple-iphone-16-pro-512gb-cty-868163
+- Price: 34690000
+- Url: https://didongviet.vn/dien-thoai/apple-iphone-16-pro-512gb-cty-868163.html
+- Category: Điện thoại
+- Specifications:
+  - Tiêu chí: iPhone 16 Pro 512GB
+  - Dung lượng khả dụng: ~495GB (sau khi cài iOS)
+  - Ảnh ProRAW 48MP: ~4.950 ảnh (100MB/ảnh)
+  - Video 4K ProRes: ~83 phút (6GB/phút)
+  - Ứng dụng: ~495 ứng dụng (1GB/ứng dụng)
+  - Giá bán: 33.690.000VNĐ
+---
+# Product 38210
+- Code: 38210
+- Name: iPhone 16 Pro 1TB Chính Hãng (VN/A)
+- Slug: apple-iphone-16-pro-1tb-cty-b61053
+- Price: 38490000
+- Url: https://didongviet.vn/dien-thoai/apple-iphone-16-pro-1tb-cty-b61053.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản: Giá bán hiện tại
+  - iPhone 16 Pro 1TB: 38.490.000đ
+  - Thông số: iPhone 16 Pro 1TB
+  - Bộ xử lý: A18 Pro
+  - Hỗ trợ AI: Apple Intelligence
+  - Kích thước: 149.6 x 71.5 x 8.25 mm
+  - Thời lượng pin: 27 giờ xem video
+  - Camera chính: 48MP, ƒ/1.78, sensor lớn hơn
+  - Camera góc siêu rộng: 48MP, ƒ/2.2, 13mm
+  - Camera tele: 12MP, zoom quang 5x, ƒ/2.8
+  - Khả năng quay video: 4K 120fps Dolby Vision
+  - Quay video chuyên nghiệp: Log video, ProRes 4K 120fps
+  - Màn hình: 6.3", 2622 x 1206 pixels
+  - Tốc độ truyền dữ liệu: USB 3 (10Gb/s)
+  - Điều khiển: Action button + Camera Control
+  - Kết nối không dây: Wi-Fi 7, Bluetooth 5.3
+  - Sạc không dây: MagSafe 25W, Qi2 15W
+  - Thực tế ảo: Hỗ trợ Vision Pro AR
+  - Chống nước: IP68 (6m, 30 phút)
+  - Kích thước RAM: 8GB
+---
+# Product 38212
+- Code: 38212
+- Name: iPhone 16 Pro Max 1TB Chính Hãng (VN/A)
+- Slug: apple-iphone-16-pro-max-1tb-cty-296ec5
+- Price: 41990000
+- Url: https://didongviet.vn/dien-thoai/apple-iphone-16-pro-max-1tb-cty-296ec5.html
+- Category: Điện thoại
+- Specifications:
+  - Tiêu chí: iPhone 16 Pro Max 1TB
+  - Dung lượng khả dụng: ~983GB (sau khi cài iOS)
+  - Lưu trữ ảnh ProRaw: ~9,830 ảnh (100MB/ảnh)
+  - Video 4K ProRes: ~164 phút (6GB/phút)
+  - Ứng dụng: ~983 ứng dụng (1GB/ứng dụng)
+  - Đối tượng phù hợp: Chuyên gia, creator content
+  - Giá bán tại Di Động Việt: 42.590.000đ
+---
+# Product 38718
+- Code: 38718
+- Name: Xiaomi 14T 5G 512GB Chính Hãng
+- Slug: xiaomi-14t-12gb-512gb-cty-a9944d
+- Price: 11590000
+- Url: https://didongviet.vn/dien-thoai/xiaomi-14t-12gb-512gb-cty-a9944d.html
+- Category: Điện thoại
+- Specifications:
+  - Thông số: Xiaomi 14T 5G 12GB/512GB
+  - Chip xử lý: MediaTek Dimensity 8300-Ultra (4nm)
+  - Màn hình: 6.67 inches, AMOLED, 144Hz, 3000nits (đỉnh)
+  - RAM: 12GB (LPDDR5X)
+  - Bộ nhớ trong: 512GB (UFS 4.0)
+  - Pin: 5000mAh
+  - Sạc: 67W có dây
+  - Camera sau: Leica 50MP (chính OIS/Laser AF), 50MP (tele), 12MP (siêu rộng)
+  - Camera trước: 32MP
+  - Hệ điều hành: Xiaomi HyperOS (Android 14)
+  - Kết nối: 5G, Wi-Fi 6, Bluetooth 5.4, NFC, USB-C, Dual SIM
+  - Kích thước: 162.2 x 75.7 x 8.5mm/8.6mm
+  - Trọng lượng: 193g/197g
+  - Màu sắc: Đen, Xanh, Trắng
+  - Tính năng bổ sung: Cảm biến vân tay dưới màn hình, Loa kép Dolby Atmos, IP68
+  - Tên sản phẩm chi tiết: Giá bán tại Di Động Việt
+  - Xiaomi 14T 5G 12GB/256GB: Đang cập nhật
+  - Xiaomi 14T 5G 12GB/512GB: 12.990.000đ
+  - Xiaomi 14T 5G 16GB/512GB: Đang cập nhật
+---
+# Product 38721
+- Code: 38721
+- Name: Xiaomi 14T Pro 5G 512GB Chính Hãng
+- Slug: xiaomi-14t-pro-12gb-512gb-cty-71bdba
+- Price: 14690000
+- Url: https://didongviet.vn/dien-thoai/xiaomi-14t-pro-12gb-512gb-cty-71bdba.html
+- Category: Điện thoại
+- Specifications:
+  - Thông số: Xiaomi 14T Pro 5G 12GB/512GB
+  - Chipset: MediaTek Dimensity 9300+
+  - Màn hình: 6.67 inches, AMOLED, 144Hz, 2712 x 1220 pixels
+  - Camera sau: Chính 50MP (Leica), Góc siêu rộng 12MP
+  - RAM: 12GB
+  - Lưu trữ: 512GB
+  - Hệ điều hành: Xiaomi HyperOS
+  - Kích thước: 160.4 x 75.1 x 8.39 mm
+  - Kết nối: 5G
+  - Trọng lượng: Khoảng 198.3g (Có thể khác tùy phiên bản vật liệu)
+  - Camera trước: Khoảng 20MP
+  - Pin: Khoảng 5000mAh
+  - Sạc: Hỗ trợ sạc nhanh khoảng 120W
+  - Màu sắc: Đen, Trắng, Xanh
+  - Tính năng khác: Kháng nước bụi IP68, Loa kép stereo, Cảm biến vân tay màn hình
+  - Tên sản phẩm chi tiết: Giá bán tại Di Động Việt
+  - Xiaomi 14T Pro 5G 12GB/256GB: Đang cập nhật
+  - Xiaomi 14T Pro 5G 12GB/512GB: 16.990.000đ
+---
+# Product 38910
+- Code: 38910
+- Name: OPPO A3 128GB Chính Hãng
+- Slug: oppo-a3-6gb-128gb
+- Price: 4090000
+- Url: https://didongviet.vn/dien-thoai/oppo-a3-6gb-128gb.html
+- Category: Điện thoại
+- Specifications:
+  - Tên sản phẩm: Giá bán tại Di Động Việt
+  - OPPO A3 128GB: 4.090.000đ
+  - OPPO A3 Pro 5G: Đang cập nhật
+---
+# Product 39001
+- Code: 39001
+- Name: Samsung Galaxy S24 FE 5G 128GB Chính Hãng
+- Slug: samsung-galaxy-s24-fe-sm-s721b-ds-8gb-128gb-cty-f2c3f9
+- Price: 10790000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-s24-fe-sm-s721b-ds-8gb-128gb-cty-f2c3f9.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản bộ nhớ: Giá bán hiện tại
+  - Samsung Galaxy S24 FE: 10.490.000 đ
+  - Thông số: Galaxy S24 FE
+  - Màn hình: 6,7 inch, Dynamic AMOLED 2X, 120Hz, 2500 nits
+  - Màu sắc: Xanh Topaz, Đen Graphite, Xám Opal, Xanh Jade
+  - Dung lượng pin: 4700mAh
+  - Thời gian sử dụng: Lên đến 28 giờ xem video
+  - Chipset: Exynos 2400e (3nm)
+  - Trọng lượng: 213g
+  - RAM: 8GB LPDDR5X
+  - Khung viền: Nhôm
+  - Camera: 50MP chính + 12MP góc siêu rộng + 8MP tele
+  - Bút S Pen: Không
+  - Pin: 4700mAh
+  - Kết nối: Wi-Fi 6E, Bluetooth 5.3
+  - Hệ điều hành: Android 14, One UI 6.1
+  - Thời gian cập nhật: 7 năm (đến 10/2031)
+---
+# Product 39792
+- Code: 39792
+- Name: Samsung Galaxy A16 5G 128GB Chính Hãng
+- Slug: samsung-galaxy-a16-5g-sm-a166p-ds-8gb-128gb-cty-38ad09
+- Price: 4990000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-a16-5g-sm-a166p-ds-8gb-128gb-cty-38ad09.html
+- Category: Điện thoại
+- Specifications:
+  - Thông số: Samsung Galaxy A16 5G
+  - Màn hình: 6.7 inch Super AMOLED, 90Hz
+  - Chipset: MediaTek Dimensity 6300 (6nm)
+  - Bộ nhớ: 128GB/256GB, microSDXC
+  - Camera chính: 50MP + 5MP + 2MP
+  - Camera selfie: 13MP
+  - Pin: 5000mAh, sạc nhanh 25W
+  - Hệ điều hành: Android 14, 6 bản nâng cấp
+  - Chống nước: IP54 (chống bụi, giọt nước)
+  - Sản phẩm: Giá tham khảo
+  - Samsung Galaxy A16 5G: 4.990.000 đ
+---
+# Product 40184
+- Code: 40184
+- Name: TECNO Spark GO 1 64GB Chính Hãng
+- Slug: tecno-spark-go-1-4gb-64gb-cty-4c8813
+- Price: 1840000
+- Url: https://didongviet.vn/dien-thoai/tecno-spark-go-1-4gb-64gb-cty-4c8813.html
+- Category: Điện thoại
+- Specifications:
+  - Tên sản phẩm: Mức giá
+  - TECNO Spark GO 1 64GB màu trắng: 2.190.000 đ
+  - TECNO Spark GO 1 64GB màu đen: 2.190.000 đ
+---
+# Product 40317
+- Code: 40317
+- Name: Xiaomi 15 5G 256GB Chính Hãng
+- Slug: xiaomi-15-d98a70
+- Price: 17990000
+- Url: https://didongviet.vn/dien-thoai/xiaomi-15-d98a70.html
+- Category: Điện thoại
+- Specifications:
+  - Thông số: Xiaomi 15 5G 12GB/256GB
+  - Chipset: Qualcomm Snapdragon 8 Elite
+  - Màn hình: LTPO OLED 6.36 inch, 120Hz, 1200 x 2670 pixels
+  - RAM: 12GB, LPDDR5X 8533Mbps
+  - Bộ nhớ trong: 256GB, UFS 4.0
+  - Sạc nhanh: 90 W
+  - Kablosuz sạc nhanh: 50 W
+  - Camera chính: 50 MP, OIS
+  - Camera ultra rộng: 50 MP
+  - Camera selfie: 32 MP
+  - Pin: 5240 mAh (typ)
+  - Chống nước: IP68
+  - Kích thước: 152,3mm x 71,2mm x 8,08mm
+  - Trọng lượng: 191g
+  - CPU: 2 x Lõi Prime (tối đa 4,32 GHz), 6 x Lõi hiệu suất (tối đa 3,53 GHz)
+  - GPU: Adreno™ GPU
+  - Tên sản phẩm chi tiết: Giá bán tại Di Động Việt
+  - Xiaomi 15 5G 12GB/256GB: 20.390.000đ
+  - Xiaomi 15 5G 12GB/512GB: Đang cập nhật
+  - Xiaomi 15 Ultra 5G 16GB/512GB: Đang cập nhật
+  - Pin (typ): 5240 mAh
+---
+# Product 40447
+- Code: 40447
+- Name: realme Note 60 64GB Chính Hãng
+- Slug: realme-note-60-4gb-64gb-5e93c0
+- Price: 2790000
+- Url: https://didongviet.vn/dien-thoai/realme-note-60-4gb-64gb-5e93c0.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 40452
+- Code: 40452
+- Name: Xiaomi Redmi Note 14 128GB Chính Hãng
+- Slug: xiaomi-redmi-note-14-31a992
+- Price: 4190000
+- Url: https://didongviet.vn/dien-thoai/xiaomi-redmi-note-14-31a992.html
+- Category: Điện thoại
+- Specifications:
+  - Thông số: Xiaomi Redmi Note 14 4G 6GB/128GB
+  - Chip xử lý: MediaTek Helio G99-Ultra, 6nm
+  - Pin: 5500 mAh
+  - Camera sau: 108MP + 2MP (camera đo chiều sâu)
+  - Màn hình: 6.67 inches, AMOLED
+  - RAM và bộ nhớ: 6GB + 128GB, (Tùy chọn 8GB + 128GB, 8GB + 256GB*)
+  - Sạc nhanh: Turbo 33W*
+  - Kích thước: Chiều dài: 163,25 mm, Chiều rộng: 76,55 mm, Độ dày: 8,16 mm
+  - Trọng lượng: 196,5 g
+  - Hệ điều hành: Android
+  - Sim: 2 SIM Nano
+  - GPU: Mali-G57 MC2
+  - CPU: 8 lõi, tốc độ tối đa 2,2GHz
+  - Tên sản phẩm: Giá bán tại Di Động Việt
+  - Xiaomi Redmi Note 14 4G 6GB/128GB Chính Hãng: 4.790.000đ
+  - Xiaomi Redmi Note 14 5G 256GBChính Hãng: 7.290.000đ
+  - Chipset: MediaTek Helio G99-Ultra
+---
+# Product 40459
+- Code: 40459
+- Name: Samsung Galaxy S25 5G 256GB Chính Hãng
+- Slug: samsung-galaxy-s25-256gb
+- Price: 16590000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-s25-256gb.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản bộ nhớ: Giá bán hiện tại
+  - Samsung Galaxy S25 256GB: 16.490.000 đ
+  - Samsung Galaxy S25 512GB: 22.190.000đ
+  - Tiêu chí: Galaxy S25 5G 256GB
+  - Màn hình: 6.2 inch Dynamic AMOLED 2X
+  - Dung lượng pin: 4000mAh
+  - Thời gian sử dụng: 29 giờ xem video
+  - Công nghệ màn hình: 120Hz, HDR10+, 2600 nits
+  - Camera sau: 50MP (f/1.8) + 12MP (f/2.2) + 10MP (f/2.4, 3x)
+  - Kích thước: 146.3 x 70.9 x 7.2mm
+  - Trọng lượng: 168g
+  - Màu sắc: Bạc Shadow, Xanh Icy, Xanh Navy, và Xanh Mint
+  - Bộ nhớ trong: 256GB/ 512GB
+  - Bút S Pen: Không hỗ trợ
+  - Chipset: Snapdragon 8 Elite (3nm)
+  - Công nghệ sạc: 65W có dây, 15W không dây
+  - Khung viền: Titanium
+  - Hệ điều hành: One UI 7.0 (Android 16)
+  - Công nghệ AI: Galaxy AI 2.0
+---
+# Product 40460
+- Code: 40460
+- Name: Samsung Galaxy S25 Plus 5G 256GB Chính Hãng
+- Slug: samsung-galaxy-s25-plus-256gb
+- Price: 20690000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-s25-plus-256gb.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản: Giá bán hiện tại
+  - Samsung Galaxy S25 Plus 256GB: 22.490.000đ
+  - Samsung Galaxy S25 Plus 512GB: 25.390.000đ
+  - Thông số: S25 Plus
+  - Kích thước màn hình: 6.7 inches
+  - Dung lượng pin: 4900 mAh
+  - Kích thước: 158.4 x 75.8 x 7.3 mm
+  - Trọng lượng: 190g
+  - Giá bán: 22.490.000đ
+  - Camera: 50MP + 10MP + 12MP
+  - Tính năng đặc trưng: Không có S Pen
+  - Chipset: Snapdragon 8 Elite (4.47GHz, 3.5GHz)
+  - Pin: 4900 mAh
+  - Khả năng chống nước: IP68 (2m, 30 phút)
+---
+# Product 40467
+- Code: 40467
+- Name: Itel Phone IT8010
+- Slug: itel-phone-it8010-1c1036
+- Price: 0
+- Url: https://didongviet.vn/dien-thoai/itel-phone-it8010-1c1036.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 40468
+- Code: 40468
+- Name: Itel RS4 256GB
+- Slug: itel-rs4-8gb-256gb-ca8e65
+- Price: 0
+- Url: https://didongviet.vn/dien-thoai/itel-rs4-8gb-256gb-ca8e65.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 40469
+- Code: 40469
+- Name: Itel S23 128GB
+- Slug: itel-s23-8gb-128gb-07f00f
+- Price: 0
+- Url: https://didongviet.vn/dien-thoai/itel-s23-8gb-128gb-07f00f.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 40470
+- Code: 40470
+- Name: Itel S23 256GB
+- Slug: itel-s23-8gb-256gb-3cc1c9
+- Price: 0
+- Url: https://didongviet.vn/dien-thoai/itel-s23-8gb-256gb-3cc1c9.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 40471
+- Code: 40471
+- Name: vivo Y19S 128GB Chính Hãng
+- Slug: vivo-y19s-8gb-128gb-4af227
+- Price: 0
+- Url: https://didongviet.vn/dien-thoai/vivo-y19s-8gb-128gb-4af227.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 40472
+- Code: 40472
+- Name: vivo Y03 64GB Chính Hãng
+- Slug: vivo-y03-4gb-64gb-7fbc13
+- Price: 0
+- Url: https://didongviet.vn/dien-thoai/vivo-y03-4gb-64gb-7fbc13.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 40473
+- Code: 40473
+- Name: vivo X100 Pro Chính Hãng
+- Slug: vivo-x100-pro-6197d2
+- Price: 0
+- Url: https://didongviet.vn/dien-thoai/vivo-x100-pro-6197d2.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 40538
+- Code: 40538
+- Name: Samsung Galaxy A16 LTE 128GB Chính Hãng
+- Slug: samsung-galaxy-a16
+- Price: 3590000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-a16.html
+- Category: Điện thoại
+- Specifications:
+  - Tiêu chuẩn: Samsung Galaxy A16
+  - Màn hình: 6.7″, Super AMOLED, 90Hz
+  - Chipset: MediaTek Helio G99
+  - RAM: 4GB/6GB
+  - Bộ nhớ: 128GB/256GB, microSDXC
+  - Camera sau: 50MP + 5MP + 2MP
+  - Camera trước: 13MP
+  - Pin: 5000mAh, sạc nhanh 25W
+---
+# Product 40730
+- Code: 40730
+- Name: Samsung Galaxy S25 5G 512GB Chính Hãng
+- Slug: samsung-galaxy-s25-512gb
+- Price: 19690000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-s25-512gb.html
+- Category: Điện thoại
+- Specifications:
+  - Tiêu chí: Samsung S25 256GB
+  - Dung lượng: 256GB
+  - Lưu trữ ảnh 50MP (ước tính): ~50.000 ảnh
+  - Lưu trữ video 8K (ước tính): ~4 giờ
+  - Đối tượng phù hợp: Người dùng phổ thông
+  - Giá bán: 17.990.000đ
+---
+# Product 40739
+- Code: 40739
+- Name: Samsung Galaxy S25 Plus 5G 512GB Chính Hãng
+- Slug: samsung-galaxy-s25-plus-512gb
+- Price: 25990000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-s25-plus-512gb.html
+- Category: Điện thoại
+- Specifications:
+  - Tiêu chí: Samsung S25 Plus 256GB
+  - Dung lượng: 256GB
+  - Lưu trữ ảnh (ước tính): ~60.000 ảnh
+  - Lưu trữ video 4K (ước tính): ~35-40 giờ
+  - Đối tượng phù hợp: Người dùng phổ thông
+  - Giá bán: 21.590.000đ
+---
+# Product 40753
+- Code: 40753
+- Name: Samsung Galaxy S25 Ultra 5G 1TB Chính Hãng
+- Slug: samsung-galaxy-s25-ultra-1tb
+- Price: 29990000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-s25-ultra-1tb.html
+- Category: Điện thoại
+- Specifications:
+  - Tiêu chí: Samsung S25 256GB
+  - Dung lượng: 256GB
+  - Lưu trữ ảnh 50MP (ước tính): ~50.000 ảnh
+  - Lưu trữ video 8K (ước tính): ~4 giờ
+  - Đối tượng phù hợp: Người dùng phổ thông
+  - Giá bán: 17.990.000đ
+---
+# Product 40988
+- Code: 40988
+- Name: Xiaomi 15 Ultra 5G 16GB/512GB Chính Hãng
+- Slug: xiaomi-15-ultra-97a250
+- Price: 27990000
+- Url: https://didongviet.vn/dien-thoai/xiaomi-15-ultra-97a250.html
+- Category: Điện thoại
+- Specifications:
+  - Thông số: Xiaomi 15 Ultra 5G 16GB/512GB
+  - Chipset: Snapdragon 8 Elite (3nm)
+  - Camera sau: 50MP+50MP+200MP
+  - Màn hình: 6.73" AMOLED 3200x1440 522ppi
+  - RAM: 16GB LPDDR5X 8533Mbps
+  - Bộ nhớ: 512GB UFS 4.1
+  - Kích thước: 161,3mm x 75,3mm x 9,35mm
+  - Trọng lượng: 226g
+  - CPU: 2 x Lõi Prime (4,32GHz), 6 x Lõi hiệu suất (3,53GHz)
+  - GPU: Adreno™ GPU
+  - AI: Công cụ AI của Qualcomm
+  - Hệ điều hành: Xiaomi HyperOS 2
+  - Camera trước: Chưa có thông tin cụ thể
+  - Pin: Chưa có thông tin cụ thể
+  - Kết nối: 5G, Wi-Fi, Bluetooth, NFC (chưa có thông tin chi tiết)
+  - Màu sắc: Trắng, Đen
+  - Tính năng khác: Chưa có thông tin cụ thể
+  - Tên sản phẩm: Giá bán hiện tại
+  - Xiaomi 15 Ultra 12GB/256GB: Đang cập nhật
+  - Xiaomi 15 Ultra 16GB/512GB: 32.990.000đ
+  - Xiaomi 15 Ultra 16GB/1TB: Đang cập nhật
+---
+# Product 41159
+- Code: 41159
+- Name: Xiaomi Redmi Note 14 Pro Plus 5G 256GB Chính Hãng
+- Slug: xiaomi-redmi-note-14-pro-plus-5g-8gb-256gb-cty-af78b5
+- Price: 8590000
+- Url: https://didongviet.vn/dien-thoai/xiaomi-redmi-note-14-pro-plus-5g-8gb-256gb-cty-af78b5.html
+- Category: Điện thoại
+- Specifications:
+  - Thông tin: Chi tiết
+  - Màn hình: AMOLED 3000 nits
+  - Công nghệ sạc: Sạc nhanh HyperCharge 120W
+  - Camera sau: 200MP (f/1.65), OIS; 8MP (f/2.2) góc siêu rộng; 2MP (f/2.4) macro
+  - Chipset: Snapdragon 7s Gen 3
+  - Pin: 5110mAh
+  - Chuẩn kháng bụi và nước: IP68
+  - RAM: 8GB
+  - Bộ nhớ trong: 256GB (LPDDR4X + UFS2.2)
+  - Hệ điều hành: Android 14
+  - CPU: 8 lõi, tối đa 2.5GHz
+  - GPU: Qualcomm Adreno
+  - Camera trước: 20MP (f/2.2)
+  - Kích thước: 162.53 mm x 74.67 mm x 8.75 mm (Đen Bán Dạ và Xanh Băng Giá), 8.85 mm (Tím Oải Hương)
+  - Trọng lượng: 210.14 g (Đen Bán Dạ và Xanh Băng Giá), 205.13 g (Tím Oải Hương)
+  - Tên sản phẩm: Giá bán tại Di Động Việt
+  - Xiaomi Redmi Note 14 Pro Plus 4G 8GB/256GB: Đang cập nhật
+  - Xiaomi Redmi Note 14 Pro 5G 8GB/256GB: 10.690.000đ
+  - Thông số: Redmi Note 14 Pro Plus 5G
+  - Camera selfie: 20MP f/2.2
+  - Bluetooth: 5.4
+---
+# Product 41289
+- Code: 41289
+- Name: Samsung Galaxy A16 LTE 128GB Chính Hãng (BHĐT)
+- Slug: samsung-galaxy-a16-lte-sm-a165f-ds-4gb-128gb-cty-da-kich-hoat-05ee92
+- Price: 3090000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-a16-lte-sm-a165f-ds-4gb-128gb-cty-da-kich-hoat-05ee92.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 41467
+- Code: 41467
+- Name: OPPO Reno13 F 256GB Chính Hãng
+- Slug: oppo-reno13-f-4g-8gb-256gb-cty-e6ade2
+- Price: 8490000
+- Url: https://didongviet.vn/dien-thoai/oppo-reno13-f-4g-8gb-256gb-cty-e6ade2.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 41904
+- Code: 41904
+- Name: Samsung Galaxy S25 Plus 5G 256GB Chính Hãng (BHĐT)
+- Slug: samsung-galaxy-s25-plus-sm-s936b-ds-12gb-256gb-cty-da-kich-hoat-5d3d8d
+- Price: 19890000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-s25-plus-sm-s936b-ds-12gb-256gb-cty-da-kich-hoat-5d3d8d.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 41914
+- Code: 41914
+- Name: Samsung Galaxy S25 5G 256GB Chính Hãng (BHĐT)
+- Slug: samsung-galaxy-s25-sm-s931b-ds-12gb-256gb-cty-da-kich-hoat-51cd36
+- Price: 15890000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-s25-sm-s931b-ds-12gb-256gb-cty-da-kich-hoat-51cd36.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 41919
+- Code: 41919
+- Name: Samsung Galaxy S25 5G 512GB Chính Hãng (BHĐT)
+- Slug: samsung-galaxy-s25-sm-s931b-ds-12gb-512gb-cty-da-kich-hoat-2def82
+- Price: 18890000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-s25-sm-s931b-ds-12gb-512gb-cty-da-kich-hoat-2def82.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 41934
+- Code: 41934
+- Name: Samsung Galaxy S25 Ultra 5G 512GB Chính Hãng (BHĐT)
+- Slug: samsung-galaxy-s25-ultra-sm-s938b-ds-12gb-512gb-cty-da-kich-hoat-5bb86d
+- Price: 27190000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-s25-ultra-sm-s938b-ds-12gb-512gb-cty-da-kich-hoat-5bb86d.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 41995
+- Code: 41995
+- Name: Samsung Galaxy A36 5G 128GB Chính Hãng
+- Slug: samsung-galaxy-a36-5g-128gb
+- Price: 6890000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-a36-5g-128gb.html
+- Category: Điện thoại
+- Specifications:
+  - Thông số: Chi tiết
+  - Kích thước màn hình: 6.7 inch
+  - Công nghệ màn hình: Super AMOLED 120Hz
+  - Camera sau: 50MP + 8MP + 5MP
+  - Camera trước: 12MP
+  - Chipset: Snapdragon 6 Gen 3
+  - Công nghệ NFC: Có
+  - Bộ nhớ trong: 128GB
+  - SIM: Dual-SIM (Nano-SIM + eSIM)
+  - Hệ điều hành: Android
+  - Độ phân giải: 1080 x 2340 (FHD+)
+  - Tính năng màn hình: 16 triệu màu
+  - Loại CPU: Octa-Core
+  - Phiên bản: Giá bán hiện tại
+  - Samsung Galaxy A36 5G 8GB/128GB: 7.090.000đ
+  - Tiêu chí: Galaxy A36 5G
+  - Màn hình: 6.7 inch
+  - Màu sắc: 3 màu
+  - Cổng kết nối: USB Type-C 2.0
+  - Dung lượng pin: 5000mAh
+  - Thời gian sử dụng: 29 giờ
+---
+# Product 41999
+- Code: 41999
+- Name: Samsung Galaxy A26 5G 128GB Chính Hãng
+- Slug: samsung-galaxy-a26-5g-128gb
+- Price: 5690000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-a26-5g-128gb.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 42050
+- Code: 42050
+- Name: TECNO Camon 30S 8GB 256GB Chính Hãng
+- Slug: tecno-camon-30s-8gb-256gb
+- Price: 4440000
+- Url: https://didongviet.vn/dien-thoai/tecno-camon-30s-8gb-256gb.html
+- Category: Điện thoại
+- Specifications:
+  - Điện thoại: Giá bán tại Di Động Việt
+  - TECNO CAMON 30S: 4.390.000 đ
+---
+# Product 42644
+- Code: 42644
+- Name: Samsung Galaxy A36 5G 128GB Chính Hãng (BHĐT)
+- Slug: samsung-galaxy-a36-5g-sm-a366f-ds-8gb-128gb-cty-da-kich-hoat-7a0d22
+- Price: 6190000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-a36-5g-sm-a366f-ds-8gb-128gb-cty-da-kich-hoat-7a0d22.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 42648
+- Code: 42648
+- Name: Samsung Galaxy A26 5G 128GB Chính Hãng (BHĐT)
+- Slug: samsung-galaxy-a26-5g-sm-a266f-ds-8gb-128gb-cty-da-kich-hoat-e42267
+- Price: 5090000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-a26-5g-sm-a266f-ds-8gb-128gb-cty-da-kich-hoat-e42267.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 42652
+- Code: 42652
+- Name: Samsung Galaxy A06 5G 128GB Chính Hãng (BHĐT)
+- Slug: samsung-galaxy-a06-5g-sm-a066f-ds-4gb-128gb-cty-da-kich-hoat-e49a34
+- Price: 2390000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-a06-5g-sm-a066f-ds-4gb-128gb-cty-da-kich-hoat-e49a34.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 42697
+- Code: 42697
+- Name: TECNO Camon 40 256GB Chính Hãng
+- Slug: tecno-camon-40-8gb-256gb-cty-828f9d
+- Price: 5290000
+- Url: https://didongviet.vn/dien-thoai/tecno-camon-40-8gb-256gb-cty-828f9d.html
+- Category: Điện thoại
+- Specifications:
+  - Pin: 5200mAh, sạc nhanh 45W
+  - Màn hình: 6.78 inch AMOLED, 120Hz, độ phân giải FHD+
+  - Bộ xử lý: Mediatek Helio G100 Ultimate
+  - RAM/ROM: 8GB/256GB
+  - Camera sau: 108MP (chính) + 13MP (góc rộng) + 5MP (macro)
+  - Camera trước: 50MP
+  - Hệ điều hành: HiOS 14 (Android 14)
+  - Trọng lượng: 195g
+  - Thiết kế: Mặt lưng kính, khung nhôm, chống nước IP54
+  - Dung lượng pin: 5200mAh, sạc nhanh 45W
+  - Điện thoại: Giá bán tại Di Động Việt
+  - TECNO Camon 40 256GB: 5.690.000 đ
+---
+# Product 42701
+- Code: 42701
+- Name: TECNO Camon 40 Pro 256GB Chính Hãng
+- Slug: tecno-camon-40-pro-8gb-256gb-cty-0a7670
+- Price: 5690000
+- Url: https://didongviet.vn/dien-thoai/tecno-camon-40-pro-8gb-256gb-cty-0a7670.html
+- Category: Điện thoại
+- Specifications:
+  - Hạng mục: Thông số chi tiết
+  - Kích thước: 6.78 inch
+  - Trọng lượng: 178g
+  - Chất liệu: Khung kim loại
+  - Chuẩn kháng nước - bụi: IP68 / IP69
+  - Công nghệ: AMOLED
+  - Độ phân giải: 50MP
+  - Tần số quét: 120Hz
+  - Tính năng hỗ trợ: Lấy nét tự động, chụp chân dung AI
+  - Vi xử lý: MediaTek Helio G100 Ultimate
+  - Hệ điều hành: Android 15, giao diệnHiOS 15
+  - RAM: 8GB, 12GB
+  - Bộ nhớ trong: 256GB
+  - SIM: 2 Nano SIM
+  - Kết nối không dây: 4G, Wi-Fi 802.11 a/b/g/n/ac, Bluetooth 5.4, NFC
+  - Cổng kết nối: USB Type-C, OTG
+  - Định vị: GPS, GLONASS, GALILEO, BDS
+  - Dung lượng pin: 5200mAh
+  - Sạc nhanh: 70W
+  - Bảo mật: Cảm biến vân tay dưới màn hình, nhận diện khuôn mặt
+  - Sản phẩm: Giá bán tại Di Động Việt
+  - TECNO Camon 40 Pro: 5.690.000 đ đ
+  - Thông số: TECNO Camon 40 Pro
+  - Màn hình: 6.78”, AMOLED, 120Hz
+  - Chip: Mediatek Helio G100 Ultimate (6 nm)
+  - Camera sau: 50 MP
+  - Camera trước: 50 MP
+  - Pin: 5200 mAh
+  - Camera góc rộng: 8 MP
+---
+# Product 42705
+- Code: 42705
+- Name: TECNO Spark 30 5G 128GB Chính Hãng
+- Slug: tecno-spark-30-5g-6gb-128gb-cty-57ac31
+- Price: 3190000
+- Url: https://didongviet.vn/dien-thoai/tecno-spark-30-5g-6gb-128gb-cty-57ac31.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 42709
+- Code: 42709
+- Name: realme C65s 256GB Chính Hãng
+- Slug: realme-c65s-8gb-256gb-cty-3db2c2
+- Price: 0
+- Url: https://didongviet.vn/dien-thoai/realme-c65s-8gb-256gb-cty-3db2c2.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 42713
+- Code: 42713
+- Name: Xiaomi Redmi Note 14 5G 256GB Chính Hãng
+- Slug: xiaomi-redmi-note-14-5g-8gb-256gb-cty-f4dba7
+- Price: 6490000
+- Url: https://didongviet.vn/dien-thoai/xiaomi-redmi-note-14-5g-8gb-256gb-cty-f4dba7.html
+- Category: Điện thoại
+- Specifications:
+  - Tên sản phẩm: Giá bán tại Di Động Việt
+  - Xiaomi Redmi Note 14 5G 8GB/256GB: 7.290.000đ
+  - Thông số: Redmi Note 14 5G 8GB
+  - Chipset: MediaTek Dimensity 7025 Ultra
+  - Độ sáng màn hình: 2100 nits (đỉnh)
+  - Camera trước: 20MP
+  - Dung lượng pin: 5110mAh
+  - Công suất sạc: 45W
+  - Chống nước/bụi: IP64
+  - Cảm biến vân tay: Dưới màn hình (quang học)
+  - Chống rung camera: OIS (chính)
+---
+# Product 42917
+- Code: 42917
+- Name: Vertu Quantum Flip Gold V Basalt Black Alli
+- Slug: vertu-quantumgold-v-basalt-black-alli-1tb-bba152
+- Price: 294900000
+- Url: https://didongviet.vn/dien-thoai/vertu-quantumgold-v-basalt-black-alli-1tb-bba152.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 42918
+- Code: 42918
+- Name: Vertu Quantum Flip Navy Blue Alli
+- Slug: vertu-quantumnavy-blue-alli-1tb-0568d5
+- Price: 205900000
+- Url: https://didongviet.vn/dien-thoai/vertu-quantumnavy-blue-alli-1tb-0568d5.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 42920
+- Code: 42920
+- Name: Vertu Quantum Flip Amber Brown Alli
+- Slug: vertu-quantum-amber-brown-alli
+- Price: 205900000
+- Url: https://didongviet.vn/dien-thoai/vertu-quantum-amber-brown-alli.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 42922
+- Code: 42922
+- Name: Vertu Quantum Flip Phoenix Flame Agate
+- Slug: vertu-quantumoriginal-color-agate-1tb-b46ba7
+- Price: 164900000
+- Url: https://didongviet.vn/dien-thoai/vertu-quantumoriginal-color-agate-1tb-b46ba7.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 42925
+- Code: 42925
+- Name: Vertu Quantum Flip Cyber Silver
+- Slug: vertu-quantumgray-titanium-alloy-1tb-72cf2f
+- Price: 164900000
+- Url: https://didongviet.vn/dien-thoai/vertu-quantumgray-titanium-alloy-1tb-72cf2f.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 42926
+- Code: 42926
+- Name: Vertu Quantum Full Gold Basalt Black Alli
+- Slug: vertu-quantumfull-gold-basalt-black-alli-1tb-1e6686
+- Price: 607900000
+- Url: https://didongviet.vn/dien-thoai/vertu-quantumfull-gold-basalt-black-alli-1tb-1e6686.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 43395
+- Code: 43395
+- Name: TECNO Camon 40 128GB Chính Hãng
+- Slug: tecno-camon-40-8gb-128gb-cty-a6d3ea
+- Price: 4790000
+- Url: https://didongviet.vn/dien-thoai/tecno-camon-40-8gb-128gb-cty-a6d3ea.html
+- Category: Điện thoại
+- Specifications:
+  - Pin: 5200mAh, sạc nhanh 45W
+  - Màn hình: 6.78 inch AMOLED, 120Hz, độ phân giải FHD+
+  - Bộ xử lý: Mediatek Helio G100 Ultimate
+  - RAM/ROM: 8GB/256GB
+  - Camera sau: 108MP (chính) + 13MP (góc rộng) + 5MP (macro)
+  - Camera trước: 50MP
+  - Hệ điều hành: HiOS 15 (Android 15)
+  - Trọng lượng: 195g
+  - Thiết kế: Mặt lưng kính, khung nhôm, chống nước IP54
+  - Dung lượng pin: 5200mAh, sạc nhanh 45W
+  - Sản phẩm: Giá bán tại Di Động Việt
+  - TECNO Camon 40 128GB: 4.990.000 đ
+  - TECNO Camon 40 256GB: 5.690.000 đ
+  - TECNO Camon 40 Pro 256GB: 5.990.000 đ
+---
+# Product 43409
+- Code: 43409
+- Name: METAVERTU 2 MAX Light Gold WLC SLS Dawning Orange Calf BES Fee HW
+- Slug: metavertu-2-max-light-gold-wlc-sls-dawning-orange-calf-bes-fee-1tb-hw
+- Price: 173900000
+- Url: https://didongviet.vn/dien-thoai/metavertu-2-max-light-gold-wlc-sls-dawning-orange-calf-bes-fee-1tb-hw.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 43410
+- Code: 43410
+- Name: METAVERTU 2 MAX Light Gold WLC SLS Milkshake Pink Calf BES Fee HW
+- Slug: metavertu2-light-gold-wlc-sls-milkshake-pink-calf-bes-fee-1tb-hw-0ad4d5
+- Price: 179900000
+- Url: https://didongviet.vn/dien-thoai/metavertu2-light-gold-wlc-sls-milkshake-pink-calf-bes-fee-1tb-hw-0ad4d5.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 43411
+- Code: 43411
+- Name: METAVERTU 2 MAX Light Gold WLC SLS Moon White Calf BES Fee HW
+- Slug: metavertu2-light-gold-wlc-sls-moon-white-calf-bes-fee-1tb-hw-9e3a1d
+- Price: 173900000
+- Url: https://didongviet.vn/dien-thoai/metavertu2-light-gold-wlc-sls-moon-white-calf-bes-fee-1tb-hw-9e3a1d.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 43412
+- Code: 43412
+- Name: METAVERTU 2 MAX Light Gold WLC SLS Navy Blue Alli HW
+- Slug: metavertu2-light-gold-wlc-sls-navy-blue-alli-hw-1tb-a657f1
+- Price: 292900000
+- Url: https://didongviet.vn/dien-thoai/metavertu2-light-gold-wlc-sls-navy-blue-alli-hw-1tb-a657f1.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 43413
+- Code: 43413
+- Name: METAVERTU 2 MAX Light Gold WLC SLS Iron Black Alli HW
+- Slug: metavertu2-light-gold-wlc-sls-iron-black-alli-hw-1tb-80b9cf
+- Price: 255900000
+- Url: https://didongviet.vn/dien-thoai/metavertu2-light-gold-wlc-sls-iron-black-alli-hw-1tb-80b9cf.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 43414
+- Code: 43414
+- Name: METAVERTU 2 MAX Light Gold WLC SLS Amber Brown Alli HW
+- Slug: metavertu2-light-gold-wlc-sls-amber-brown-alli-hw-1tb-69b7c9
+- Price: 301900000
+- Url: https://didongviet.vn/dien-thoai/metavertu2-light-gold-wlc-sls-amber-brown-alli-hw-1tb-69b7c9.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 43415
+- Code: 43415
+- Name: METAVERTU 2 MAX Light Gold WLC SLS Bamboo Green Alli HW
+- Slug: metavertu2-light-gold-wlc-sls-bamboo-green-alli-hw-1tb-5374b7
+- Price: 301900000
+- Url: https://didongviet.vn/dien-thoai/metavertu2-light-gold-wlc-sls-bamboo-green-alli-hw-1tb-5374b7.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 43416
+- Code: 43416
+- Name: METAVERTU 2 MAX Light Gold WLC SLS Radiant Phoenix Alli HW
+- Slug: metavertu2-light-gold-wlc-sls-radiant-phoenix-alli-hw-1tb-e2cc85
+- Price: 301900000
+- Url: https://didongviet.vn/dien-thoai/metavertu2-light-gold-wlc-sls-radiant-phoenix-alli-hw-1tb-e2cc85.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 43417
+- Code: 43417
+- Name: METAVERTU 2 MAX Light Gold WLC SLS Dark Purple Alli HW
+- Slug: metavertu2-light-gold-wlc-sls-dark-purple-alli-hw-1tb-f7a008
+- Price: 301900000
+- Url: https://didongviet.vn/dien-thoai/metavertu2-light-gold-wlc-sls-dark-purple-alli-hw-1tb-f7a008.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 43418
+- Code: 43418
+- Name: METAVERTU 2 MAX Light Gold WLC SLS Sakura Pink Alli HW
+- Slug: metavertu2-light-gold-wlc-sls-sakura-pink-alli-hw-1tb-a8f9f8
+- Price: 301900000
+- Url: https://didongviet.vn/dien-thoai/metavertu2-light-gold-wlc-sls-sakura-pink-alli-hw-1tb-a8f9f8.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 43419
+- Code: 43419
+- Name: METAVERTU 2 MAX Screen The Fortune Serpent Edition Jade Black
+- Slug: metavertu-2-max-screen-the-fortune-serpent-edition-jade-black-b7e98d
+- Price: 176900000
+- Url: https://didongviet.vn/dien-thoai/metavertu-2-max-screen-the-fortune-serpent-edition-jade-black-b7e98d.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 43420
+- Code: 43420
+- Name: METAVERTU 2 MAX Screen The Fortune Serpent Edition Golden
+- Slug: metavertu-2-max-screen-the-fortune-serpent-edition-golden-ce227e
+- Price: 176900000
+- Url: https://didongviet.vn/dien-thoai/metavertu-2-max-screen-the-fortune-serpent-edition-golden-ce227e.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 43421
+- Code: 43421
+- Name: METAVERTU 2 MAX Screen The Fortune Serpent Edition Creamy White
+- Slug: metavertu-2-max-screen-the-fortune-serpent-edition-creamy-white-95e0db
+- Price: 176900000
+- Url: https://didongviet.vn/dien-thoai/metavertu-2-max-screen-the-fortune-serpent-edition-creamy-white-95e0db.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 43422
+- Code: 43422
+- Name: METAVERTU 2 MAX Light Gold WLC SLS Rococo Himalaya Crocodile Alli HW
+- Slug: metavertu2-light-gold-wlc-sls-rococo-himalaya-crocodile-alli-hw-1tb-ce174a
+- Price: 580900000
+- Url: https://didongviet.vn/dien-thoai/metavertu2-light-gold-wlc-sls-rococo-himalaya-crocodile-alli-hw-1tb-ce174a.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 43423
+- Code: 43423
+- Name: METAVERTU 2 MAX Light Gold WLC SLS Creamy White Alli HW
+- Slug: metavertu2-light-gold-wlc-sls-creamy-white-alli-hw-1tb-62f740
+- Price: 292900000
+- Url: https://didongviet.vn/dien-thoai/metavertu2-light-gold-wlc-sls-creamy-white-alli-hw-1tb-62f740.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 43424
+- Code: 43424
+- Name: METAVERTU 2 MAX Light Gold WLC SLS Flame Red Alli HW
+- Slug: metavertu2-light-gold-wlc-sls-flame-red-alli-hw-1tb-3ae5fb
+- Price: 301900000
+- Url: https://didongviet.vn/dien-thoai/metavertu2-light-gold-wlc-sls-flame-red-alli-hw-1tb-3ae5fb.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 43891
+- Code: 43891
+- Name: Samsung Galaxy Z Fold7 5G 1TB Chính Hãng
+- Slug: samsung-galaxy-z-fold-7-5g-1tb
+- Price: 59990000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-z-fold-7-5g-1tb.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản: Giá bán chính thức
+  - Samsung Galaxy Z Fold7 5G 1TB/12GB: Đang cập nhật
+  - Tiêu chí: Galaxy Z Fold7 5G 1TB
+  - Màn hình chính: 8.0" (2184 x 1968)
+  - Màn hình phụ: 6.5" FHD+
+  - Camera chính: 200MP F1.7
+  - Camera under-display: Không có
+  - CPU: 8 nhân (4.47GHz, 3.5GHz)
+  - Chipset: Snapdragon 8 Elite for Galaxy
+  - Trọng lượng: 215g
+  - Kết nối: Wi-Fi 7, Bluetooth 5.4
+  - Bộ nhớ: 1TB/12GB RAM
+  - Pin: 4400mAh (24h video)
+---
+# Product 43994
+- Code: 43994
+- Name: Xiaomi POCO X7 5G 512GB Chính Hãng
+- Slug: xiaomi-poco-x7-512gb
+- Price: 6990000
+- Url: https://didongviet.vn/dien-thoai/xiaomi-poco-x7-512gb.html
+- Category: Điện thoại
+- Specifications:
+  - Thông số: POCO X7 12GB/512GB
+  - Kích thước màn hình: 6.67 inch
+  - Công nghệ màn hình: CrystalRes 1.5K AMOLED cong 3D
+  - Camera sau: Camera chính 50MP với OIS (Sony IMX882), Camera góc siêu rộng 8MP, Camera macro 2MP
+  - Camera trước: 20MP
+  - Chipset: Dimensity 7300-Ultra (4nm)
+  - Công nghệ NFC: Có
+  - Bộ nhớ trong: 256GB/512GB
+  - Thẻ SIM: Dual SIM, hỗ trợ 5G
+  - Hệ điều hành: Xiaomi HyperOS
+  - Độ phân giải màn hình: 1.5K
+  - Tính năng màn hình: Tần số làm mới 120Hz, Tần số lấy mẫu cảm ứng 2560Hz, HDR10+, Độ sáng 3000 nits (peak), Corning Gorilla Glass Victus 2
+  - Loại CPU: 8 nhân với 2 lõi hiệu năng và 4 lõi tiết kiệm điện, tốc độ lên đến 2.5GHz
+  - Phiên bản: Giá bán hiện tại
+  - POCO X7 8GB/256GB: Đang cập nhật
+  - POCO X7 12GB/512GB: 8.690.000 đ
+  - Màn hình: 6.67" CrystalRes 1.5K AMOLED cong
+  - Độ sáng: 3000 nits (đỉnh)
+  - Kính cường lực: Corning Gorilla Glass Victus 2
+  - Camera chính: 50MP Sony IMX882 với OIS, f/1.5
+  - Chống nước bụi: IP68
+  - Pin: 5110mAh
+  - Sạc nhanh: 45W
+  - Bluetooth: 5.4
+  - Màu sắc: Đen, Xanh lá, Bạc
+  - Trọng lượng: 185.5g (nhựa) / 190g (da)
+---
+# Product 44072
+- Code: 44072
+- Name: Vertu Quantum Flip Black Bamboo Green Alli
+- Slug: vertu-quantum-flip-black-bamboo-green-alli-1tb-3c2905
+- Price: 223900000
+- Url: https://didongviet.vn/dien-thoai/vertu-quantum-flip-black-bamboo-green-alli-1tb-3c2905.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 44073
+- Code: 44073
+- Name: Vertu Quantum Flip Black Elephant Skin Alli
+- Slug: vertu-quantum-flip-black-elephant-skin-alli-1tb-c731ed
+- Price: 223900000
+- Url: https://didongviet.vn/dien-thoai/vertu-quantum-flip-black-elephant-skin-alli-1tb-c731ed.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 44074
+- Code: 44074
+- Name: Vertu Quantum Flip Black Radiant Phoenix Alli
+- Slug: vertu-quantum-flip-black-radiant-phoenix-alli-1tb-4dd6a1
+- Price: 223900000
+- Url: https://didongviet.vn/dien-thoai/vertu-quantum-flip-black-radiant-phoenix-alli-1tb-4dd6a1.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 44075
+- Code: 44075
+- Name: Vertu Quantum Flip Black Dark Purple Alli
+- Slug: vertu-quantum-flip-black-dark-purple-alli-1tb-43c385
+- Price: 223900000
+- Url: https://didongviet.vn/dien-thoai/vertu-quantum-flip-black-dark-purple-alli-1tb-43c385.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 44076
+- Code: 44076
+- Name: Vertu Quantum Flip Black Sakura Pink Alli
+- Slug: vertu-quantum-flip-black-sakura-pink-alli-1tb-fcbc33
+- Price: 223900000
+- Url: https://didongviet.vn/dien-thoai/vertu-quantum-flip-black-sakura-pink-alli-1tb-fcbc33.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 44077
+- Code: 44077
+- Name: Vertu Quantum Flip Black Flame Red Alli
+- Slug: vertu-quantum-flip-black-flame-red-alli-1tb-7bfe92
+- Price: 223900000
+- Url: https://didongviet.vn/dien-thoai/vertu-quantum-flip-black-flame-red-alli-1tb-7bfe92.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 44078
+- Code: 44078
+- Name: Vertu Quantum Flip Black Rococo Himalaya Crocodile Alli
+- Slug: vertu-quantum-flip-black-rococo-himalaya-crocodile-alli-1tb-dce85f
+- Price: 513900000
+- Url: https://didongviet.vn/dien-thoai/vertu-quantum-flip-black-rococo-himalaya-crocodile-alli-1tb-dce85f.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 44079
+- Code: 44079
+- Name: Vertu Quantum Flip Black Glacier White Alli
+- Slug: vertu-quantum-flip-black-glacier-white-alli-1tb-29d8b8
+- Price: 223900000
+- Url: https://didongviet.vn/dien-thoai/vertu-quantum-flip-black-glacier-white-alli-1tb-29d8b8.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 44080
+- Code: 44080
+- Name: Vertu Quantum Flip Black Creamy White Alli
+- Slug: vertu-quantum-flip-black-creamy-white-alli-1tb-7d2ffb
+- Price: 223900000
+- Url: https://didongviet.vn/dien-thoai/vertu-quantum-flip-black-creamy-white-alli-1tb-7d2ffb.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 44231
+- Code: 44231
+- Name: OPPO A3x 128GB Chính Hãng
+- Slug: oppo-a3x-128gb
+- Price: 4190000
+- Url: https://didongviet.vn/dien-thoai/oppo-a3x-128gb.html
+- Category: Điện thoại
+- Specifications:
+  - Thông số: OPPO A3x
+  - Kích thước màn hình: 6.67 inch
+  - Công nghệ màn hình: LCD, 90Hz
+  - Camera sau: 8MP, f/2.0
+  - Camera trước: 5MP, f/2.2
+  - Chipset: Qualcomm Snapdragon 6s 4G Gen1
+  - Công nghệ NFC: Không hỗ trợ
+  - Bộ nhớ trong: 128GB
+  - Thẻ SIM: 2 nano SIM
+  - Hệ điều hành: ColorOS 14.0
+  - Độ phân giải màn hình: HD+ (1604 x 720)
+  - Tính năng màn hình: 90Hz, 1000 nits
+  - Loại CPU: 8 nhân
+  - Phiên bản: Giá bán hiện tại
+  - OPPO A3x 128GB: 4.290.000đ
+  - Màn hình: 6.67 inch, 90Hz
+  - Chip: Snapdragon 6s 4G Gen1
+  - Pin: 5100mAh, sạc 45W
+  - Camera: 8MP với AI
+  - Thiết kế: 7.68mm, 186g
+---
+# Product 44324
+- Code: 44324
+- Name: TECNO Pova 7 128GB Chính Hãng
+- Slug: tecno-pova-7-8gb-128gb-cty-f44610
+- Price: 4090000
+- Url: https://didongviet.vn/dien-thoai/tecno-pova-7-8gb-128gb-cty-f44610.html
+- Category: Điện thoại
+- Specifications:
+  - Thông số: TECNO POVA 7
+  - Chip xử lý: MediaTek Helio G100 Ultimate
+  - GPU: Mali-G57 MC2 Plus
+  - RAM: 8GB+8GB mở rộng LPDDR5
+  - Pin: 7000mAh
+  - Sạc nhanh: 70W SuperVOOC
+  - Độ sáng tối đa: 900 nits
+  - Loại màn hình: LTPS LCD
+  - Camera chính: 108MP f/1.75 AI
+  - Camera macro: 2MP f/2.4 PDAF
+  - Camera selfie: 32MP f/2.0
+  - Quay video: 4K@30fps, 1080p@60fps
+  - Hệ điều hành: Android 15,HiOS 15
+  - NFC: Có
+  - Trọng lượng: 208g
+  - Độ dày: 8.9mm
+  - Chống nước: IP54 + coating nano
+  - Điện thoại: Giá tại Di Động Việt
+  - TECNO POVA 7 128GB: 4.090.000
+  - TECNO POVA 7 256GB: 4.590.000
+---
+# Product 44823
+- Code: 44823
+- Name: OPPO Reno14 5G 12GB/256GB Chính Hãng
+- Slug: oppo-reno-14-5g-12gb-256gb
+- Price: 14990000
+- Url: https://didongviet.vn/dien-thoai/oppo-reno-14-5g-12gb-256gb.html
+- Category: Điện thoại
+- Specifications:
+  - Thông số: Chi tiết
+  - Kích thước màn hình: 6.59 inch
+  - Công nghệ màn hình: AMOLED 120Hz
+  - Camera sau: 50MP chính + 8MP siêu rộng + 50MP tele
+  - Camera trước: 50MP, f/2.0
+  - Chipset: Dimensity 8350
+  - Công nghệ NFC: Có
+  - Bộ nhớ trong: 256GB UFS 3.1
+  - Thẻ SIM: Nano-SIM + eSIM
+  - Hệ điều hành: ColorOS 15.0 (Android 15)
+  - Độ phân giải màn hình: 1256 x 2760 pixels
+  - Tính năng màn hình: HDR10+, Always-on Display, 120Hz
+  - Loại CPU: 8 lõi ARM G615 MC6
+  - Phiên bản: Giá bán hiện tại
+  - OPPO Reno14 5G 12GB / 256GB: 14.490.000đ
+  - Tiêu chí: OPPO Reno14 5G
+  - Màn hình: 6.59" AMOLED 1200 nits
+  - Màu sắc: Xanh Lưới Ly, Trắng Ngọc Trai
+  - Cổng kết nối: USB-C, Wi-Fi 6E, Bluetooth 5.4
+  - Dung lượng pin: 6000mAh
+  - Thời gian sử dụng: 15 giờ sử dụng thông thường
+  - RAM: 12GB LPDDR5X
+  - Camera siêu rộng: 8MP f/2.2
+  - Trọng lượng: 187g
+  - Giá thành: Thấp hơn 20-25%
+  - Camera tele: 50MP f/2.8 zoom 3.5x
+  - Pin: 6000mAh
+  - Sạc nhanh: 80W SUPERVOOC
+  - Kháng nước: IP68/IP69
+  - Độ dày: 7.42mm
+  - AI Photography: Phiên bản 2.0
+---
+# Product 44826
+- Code: 44826
+- Name: OPPO Reno14 F 5G 256GB Chính hãng
+- Slug: oppo-reno14-f-5g-256gb
+- Price: 10300000
+- Url: https://didongviet.vn/dien-thoai/oppo-reno14-f-5g-256gb.html
+- Category: Điện thoại
+- Specifications:
+  - Thông số: OPPO Reno14 F 5G
+  - Kích thước màn hình: 6.57 inches
+  - Công nghệ màn hình: AMOLED 1400 nits
+  - Camera sau: 50MP + 8MP + 2MP
+  - Camera trước: 32MP
+  - Chipset: Snapdragon 6 Gen 1
+  - Công nghệ NFC: Có
+  - Bộ nhớ trong: 256GB UFS 3.1
+  - Thẻ SIM: Nano-SIM
+  - Hệ điều hành: ColorOS 15.0
+  - Độ phân giải màn hình: 2372 x 1080 pixels
+  - Tần số quét: 120Hz
+  - Loại CPU: 8 nhân
+  - Phiên bản: Giá bán hiện tại
+  - OPPO Reno14 F 5G 8GB/256GB: Đang cập nhật
+  - OPPO Reno14 F 5G 12GB/256GB: Đang cập nhật
+  - OPPO Reno14 F 5G 12GB/512GB: Đang cập nhật
+  - Tiêu chí: OPPO RENO14 F 5G 8GB/256GB
+  - Màn hình: 6.57 inch AMOLED 120Hz
+  - Màu sắc: Glossy Pink, Luminous Green, Opal Blue
+  - Cổng kết nối: USB-C 45W SUPERVOOC
+  - Dung lượng pin: 6000mAh
+  - Thời gian sử dụng: 15 giờ video
+  - Camera chính: 50MP + OIS
+  - Camera selfie: 32MP AF
+  - Trọng lượng: 180g
+  - Độ dày: 7.69-7.78mm
+  - RAM: 8GB LPDDR4X
+---
+# Product 45066
+- Code: 45066
+- Name: OPPO A5i Pro 128GB Chính Hãng
+- Slug: oppo-cph2755-a5i-pro-cty-d7f5d3
+- Price: 4890000
+- Url: https://didongviet.vn/dien-thoai/oppo-cph2755-a5i-pro-cty-d7f5d3.html
+- Category: Điện thoại
+- Specifications:
+  - Tên sản phẩm: Giá bán tại Di Động Việt
+  - OPPO A5i Pro: 5.390.000đ
+---
+# Product 45181
+- Code: 45181
+- Name: OPPO A5i 128GB Chính Hãng
+- Slug: oppo-cph2755-a5i-cty-c829dc
+- Price: 3250000
+- Url: https://didongviet.vn/dien-thoai/oppo-cph2755-a5i-cty-c829dc.html
+- Category: Điện thoại
+- Specifications:
+  - Tên sản phẩm: Giá ưu đãi tại Di Động Việt
+  - OPPO A5i 4GB/128GB Màu Tím: 3.490.000đ
+  - OPPO A5i 4GB/128GB Màu Đỏ: 3.490.000đ
+---
+# Product 45222
+- Code: 45222
+- Name: Vertu Quantum Flip Carbon Texture Auspicious Phoenix
+- Slug: vertu-quantum-carbon-texture-auspicious-phoenix
+- Price: 164900000
+- Url: https://didongviet.vn/dien-thoai/vertu-quantum-carbon-texture-auspicious-phoenix.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 45273
+- Code: 45273
+- Name: Vertu Quantum Flip Big Lacquer Kam Nine Palace Eight Diagrams
+- Slug: vertu-quantum-big-lacquer-kam-nine-palace-eight-diagrams-1tb-d756d9
+- Price: 234900000
+- Url: https://didongviet.vn/dien-thoai/vertu-quantum-big-lacquer-kam-nine-palace-eight-diagrams-1tb-d756d9.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 45274
+- Code: 45274
+- Name: Vertu Quantum Flip Gold V Big Lacquer Kam Nine Palace Eight Diagrams
+- Slug: vertu-quantum-gold-v-big-lacquer-kam-nine-palace-eight-diagrams-1tb-4567ba
+- Price: 324900000
+- Url: https://didongviet.vn/dien-thoai/vertu-quantum-gold-v-big-lacquer-kam-nine-palace-eight-diagrams-1tb-4567ba.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 45275
+- Code: 45275
+- Name: Vertu Quantum Flip Gentleman Blue
+- Slug: vertu-quantum-gentleman-blue-1tb-c3e377
+- Price: 134900000
+- Url: https://didongviet.vn/dien-thoai/vertu-quantum-gentleman-blue-1tb-c3e377.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 45277
+- Code: 45277
+- Name: Vertu Quantum Flip Caramel Brown
+- Slug: vertu-quantum-caramel-brown-1tb-a50f1c
+- Price: 134900000
+- Url: https://didongviet.vn/dien-thoai/vertu-quantum-caramel-brown-1tb-a50f1c.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 45278
+- Code: 45278
+- Name: Vertu Quantum Flip Dawning Orange
+- Slug: vertu-quantum-dawning-orange-1tb-b7db02
+- Price: 134900000
+- Url: https://didongviet.vn/dien-thoai/vertu-quantum-dawning-orange-1tb-b7db02.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 45279
+- Code: 45279
+- Name: Vertu Quantum Flip Milkshake Pink
+- Slug: vertu-quantum-milkshake-pink-1tb-051112
+- Price: 134900000
+- Url: https://didongviet.vn/dien-thoai/vertu-quantum-milkshake-pink-1tb-051112.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 45281
+- Code: 45281
+- Name: Vertu Quantum Flip Black Twill Carbon Fiber
+- Slug: vertu-quantum-black-twill-carbon-fiber
+- Price: 154900000
+- Url: https://didongviet.vn/dien-thoai/vertu-quantum-black-twill-carbon-fiber.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 45283
+- Code: 45283
+- Name: Samsung Galaxy S25 Edge 5G 256GB Chính Hãng
+- Slug: samsung-galaxy-s25-edge-sm-s937b-ds-12gb-256gb-cty-31392d
+- Price: 18790000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-s25-edge-sm-s937b-ds-12gb-256gb-cty-31392d.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản: Giá bán
+  - Samsung Galaxy S25 Edge: 18.2790.000 đ
+  - Tiêu chí: Samsung Galaxy S25 Edge 5G
+  - Kích thước màn hình: 6.7 inch
+  - Độ phân giải: 1440 x 3120 pixels (QHD+)
+  - Camera chính: 200MP
+  - Camera góc rộng: 12MP
+  - Camera tele: Không có
+  - Dung lượng pin: 3900mAh
+  - Thời lượng video: 31 giờ
+  - Độ mỏng: 5.8mm
+  - Trọng lượng: 163g
+  - Kích thước: 158.2 x 75.6 x 5.8mm
+  - Tổng số camera: 2 camera
+  - S Pen: Không có
+---
+# Product 46172
+- Code: 46172
+- Name: TECNO Spark 40 6GB 128GB Chính Hãng
+- Slug: tecno-spark-40-6gb-128gb-1baae6
+- Price: 0
+- Url: https://didongviet.vn/dien-thoai/tecno-spark-40-6gb-128gb-1baae6.html
+- Category: Điện thoại
+- Specifications:
+  - Thông số: TECNO SPARK 40
+  - Chip xử lý: Helio G91
+  - RAM: 6GB (+6GB ảo)
+  - Bộ nhớ: 128GB
+  - Màn hình: 6.67" HD+ 120Hz
+  - Camera chính: 50MP FlashSnap
+  - Camera selfie: 8MP AI Beauty
+  - Pin: 5200mAh
+  - Sạc nhanh: 45W SuperCharge
+  - Chống nước: IP64
+  - Tính năng đặc biệt: Chế độ di chuyển 2.0, TECNO AI
+  - Tên sản phẩm: Giá bán tại DDV
+  - TECNO Spark 40 6GB 128GB: (đang cập nhật)
+  - TECNO Spark 40 8GB 256GB: (đang cập nhật)
+---
+# Product 46173
+- Code: 46173
+- Name: TECNO Spark 40 256GB Chính Hãng
+- Slug: tecno-spark-40-256gb
+- Price: 0
+- Url: https://didongviet.vn/dien-thoai/tecno-spark-40-256gb.html
+- Category: Điện thoại
+- Specifications:
+  - Tên sản phẩm: Giá tại DDV
+  - TECNO SPARK 40: (đang cập nhật)
+  - TECNO SPARK 40 256GB Chính Hãng: (đang cập nhật)
+---
+# Product 46174
+- Code: 46174
+- Name: Samsung Galaxy Z Flip7 5G 256GB Chính Hãng (BHĐT)
+- Slug: samsung-galaxy-z-flip-7-5g-sm-f766f-ds-12gb-256gb-cty-da-kich-hoat-478730
+- Price: 21690000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-z-flip-7-5g-sm-f766f-ds-12gb-256gb-cty-da-kich-hoat-478730.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 46182
+- Code: 46182
+- Name: Samsung Galaxy Z Fold7 5G 256GB Chính Hãng (BHĐT)
+- Slug: samsung-galaxy-z-fold-7-5g-sm-f966f-ds-12gb-256gb-cty-da-kich-hoat-d3e727
+- Price: 37190000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-z-fold-7-5g-sm-f966f-ds-12gb-256gb-cty-da-kich-hoat-d3e727.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 46186
+- Code: 46186
+- Name: Samsung Galaxy Z Fold7 5G 512GB Chính Hãng (BHĐT)
+- Slug: samsung-galaxy-z-fold-7-5g-sm-f966f-ds-12gb-512gb-cty-da-kich-hoat-2b63ec
+- Price: 40590000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-z-fold-7-5g-sm-f966f-ds-12gb-512gb-cty-da-kich-hoat-2b63ec.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 46204
+- Code: 46204
+- Name: Samsung Galaxy S25 FE 128GB Chính Hãng
+- Slug: samsung-galaxy-s25-fe-sm-s731b-ds-8gb-128gb-cty-4192ec
+- Price: 13390000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-s25-fe-sm-s731b-ds-8gb-128gb-cty-4192ec.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 46218
+- Code: 46218
+- Name: Samsung Galaxy A17 5G 128GB Chính Hãng
+- Slug: samsung-galaxy-a17-5g-sm-a176b-ds-8gb-128gb-dcf5af
+- Price: 5490000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-a17-5g-sm-a176b-ds-8gb-128gb-dcf5af.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản: Giá bán
+  - Samsung Galaxy A17 5G: 4.590.000 đ
+  - Thông số: Samsung Galaxy A17 5G
+  - Kích thước & Trọng lượng: 164.4 x 77.9 x 7.5 mm, 192g
+  - Màn hình: 6.7 inch, FHD+ Super AMOLED, 90Hz
+  - CPU: Exynos 1330
+  - RAM: 8GB
+  - ROM: 128GB
+  - Camera sau: 50MP + 5MP + 2MP, OIS
+  - Camera trước: 13MP
+  - Quay video: FHD 1080p @30fps, Slow motion 120fps HD
+  - Pin: 5000mAh
+  - Kết nối: USB-C 2.0, Wi-Fi ac, Bluetooth 5.3, NFC
+  - Kháng nước, bụi: IP54
+---
+# Product 46223
+- Code: 46223
+- Name: Samsung Galaxy A17 LTE 128GB Chính Hãng
+- Slug: samsung-galaxy-a17-lte-sm-a175f-ds-8gb-128gb-33ba02
+- Price: 4490000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-a17-lte-sm-a175f-ds-8gb-128gb-33ba02.html
+- Category: Điện thoại
+- Specifications:
+  - Tiêu chí: Samsung Galaxy A17 LTE
+  - Kết nối mạng: 4G LTE (tối đa 150Mbps)
+  - Chip xử lý: Exynos 1330
+  - Giá bán: Thấp hơn
+  - Thời lượng pin: Sử dụng lâu hơn
+  - Màn hình: 6.7 inch Super AMOLED
+  - Camera: 50MP
+  - RAM/Bộ nhớ: 6GB/128GB
+  - Pin: 5000mAh, sạc nhanh 25W
+---
+# Product 46228
+- Code: 46228
+- Name: Samsung Galaxy A07 128GB Chính Hãng
+- Slug: samsung-galaxy-a07-sm-a075f-ds-4gb-128gb-2a47b6
+- Price: 2890000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-a07-sm-a075f-ds-4gb-128gb-2a47b6.html
+- Category: Điện thoại
+- Specifications:
+  - Tiêu chí: Samsung Galaxy A07
+  - Thiết kế: Cạnh bo cong, mặt lưng nhám sang trọng
+  - Màn hình: 6.7 inch, HD+ PLS LCD
+  - Bộ xử lý: MediaTek Helio G85
+  - RAM / ROM: 4GB / 128GB
+  - Camera chính: 50MP + 2MP (AI)
+  - Camera trước: 8MP
+  - Pin: 5000mAh, sạc nhanh 25W
+  - Sản phẩm: Giá tại DDV
+  - Samsung Galaxy A07 128GB: (đang cập nhật)
+---
+# Product 46233
+- Code: 46233
+- Name: Samsung Galaxy A17 5G 128GB Chính Hãng (BHĐT)
+- Slug: samsung-galaxy-a17-5g-sm-a176b-ds-8gb-128gb-da-kich-hoat-b2e095
+- Price: 4790000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-a17-5g-sm-a176b-ds-8gb-128gb-da-kich-hoat-b2e095.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 46237
+- Code: 46237
+- Name: Samsung Galaxy A17 LTE 128GB Chính Hãng (BHĐT)
+- Slug: samsung-galaxy-a17-lte-sm-a175f-ds-8gb-128gb-da-kich-hoat-6f6900
+- Price: 4090000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-a17-lte-sm-a175f-ds-8gb-128gb-da-kich-hoat-6f6900.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 46241
+- Code: 46241
+- Name: Samsung Galaxy A07 128GB Chính Hãng (BHĐT)
+- Slug: samsung-galaxy-a07-sm-a075f-ds-4gb-128gb-da-kich-hoat-14e3ed
+- Price: 2490000
+- Url: https://didongviet.vn/dien-thoai/samsung-galaxy-a07-sm-a075f-ds-4gb-128gb-da-kich-hoat-14e3ed.html
+- Category: Điện thoại
+- Specifications:
+---
+# Product 46249
+- Code: 46249
+- Name: Xiaomi 15T 5G Chính Hãng
+- Slug: xiaomi-15t-5g-137cb9
+- Price: 12690000
+- Url: https://didongviet.vn/dien-thoai/xiaomi-15t-5g-137cb9.html
+- Category: Điện thoại
+- Specifications:
+  - Tiêu chí: Xiaomi 15T
+  - Hệ điều hành: Android 15, HyperOS 2
+  - Chipset: Dimensity 8400 Ultra
+  - Màn hình: AMOLED,6.83 inch, 1.5K, 120Hz, Shatterproof Glass
+  - Pin: 5500 mAh, sạc nhanh 67W
+  - Kết nối không dây: Wi-Fi 7, Bluetooth 5.4 (aptX HD, LHDC 5), NFC, OTG
+  - Thiết kế: Khung kim loại nguyên khối
+---
+# Product 46254
+- Code: 46254
+- Name: Xiaomi 15T Pro 5G 512GB Chính Hãng
+- Slug: xiaomi-15t-pro-5g-new-b54ce9
+- Price: 16790000
+- Url: https://didongviet.vn/dien-thoai/xiaomi-15t-pro-5g-new-b54ce9.html
+- Category: Điện thoại
+- Specifications:
+  - Tiêu chí: Xiaomi 15T Pro
+  - Màn hình: 6.83" AMOLED, 1.5K, 144Hz, Shatterproof glass
+  - Chip xử lý: Dimensity 9400+
+  - Hệ điều hành: Android 15, HyperOS 2
+  - Pin: 5500 mAh, sạc nhanh 90W
+  - Thiết kế & Chất liệu: Kim loại nguyên khối
+---
+# Product 46805
+- Code: 46805
+- Name: TECNO Spark GO 2 64GB Chính Hãng
+- Slug: tecno-spark-go-2-4gb-64gb-df2ef0
+- Price: 2290000
+- Url: https://didongviet.vn/dien-thoai/tecno-spark-go-2-4gb-64gb-df2ef0.html
+- Category: Điện thoại
+- Specifications:
+  - Sản phẩm: Giá tại DDV
+  - TECNO SPARK GO 2: 2.290.000 đ
+  - TECNO SPARK GO 1: 1.840.000 đ
+  - Tiêu chí: TECNO SPARK GO 2
+  - Thiết kế: DECO hiện đại, mỏng 8.25mm, nhẹ 185g
+  - Màu sắc: Ink Black, Titanium Grey, Veil White, Turquoise Green
+  - Màn hình: 6.67” IPS LCD, HD+ (720 × 1600), 120Hz, Wet Touch, sáng 720 nits
+  - Chip xử lý (SoC): Unisoc T7250 (12nm, hiệu năng cao hơn)
+  - RAM & ROM: 3GB/4GB (RAM ảo 6–8GB), 64GB/128GB/256GB
+  - Hệ điều hành: Android 15, HiOS 15
+  - Camera trước: 8MP, dual flash, AI Beauty, Video kép
+  - Pin & sạc: 5000mAh, sạc nhanh 15W, AI quản lý pin
+  - Âm thanh: Dual Speakers, DTS Sound, Âm lượng lớn toàn cảnh
+  - Độ bền: Chuẩn IP64 (chống bụi, nước tốt, chịu rơi 1.5m)
+  - Tiện ích thông minh: Vân tay cạnh bên, IR Remote, Radio FM, AI Translate, AI Writing, FreeLink, cam kết mượt 4 năm
+---
+# Product 47356
+- Code: 47356
+- Name: iPhone 17 512GB Chính Hãng
+- Slug: apple-iphone-17-512gb-cty-f98850
+- Price: 31490000
+- Url: https://didongviet.vn/dien-thoai/apple-iphone-17-512gb-cty-f98850.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản: Giá bán
+  - iPhone 17 256GB: 24.990.000đ
+  - iPhone 17 512GB: 31.490.000đ
+  - Phiên bản màu sắc: Cảm nhận & đánh giá thực tế
+  - iPhone 17 Xanh Lam Khói (Smoky Blue): Sự kết hợp hài hòa giữa nét cổ điển và phong cách hiện đại, màu sắc này khi nhìn thực tế mang đến vẻ đẹp đậm chất sang trọng hơn hẳn so với trên hình ảnh. Đây là lựa chọn yêu thích của nhiều khách hàng nam, toát lên sự mạnh mẽ và chuyên nghiệp.
+  - iPhone 17 Xanh Lá Xô Thơm (Sage Green): Màu xanh năm nay mang sắc trầm hơn so với phiên bản Xanh Mòng Két của năm trước, tạo nên vẻ đẹp nhẹ nhàng, tự nhiên và đầy tinh tế. Với lớp kính mờ, gam màu này không chỉ hạn chế bám dấu vân tay mà còn là lựa chọn lý tưởng cho những ai yêu thích sự tối giản và thanh lịch.
+  - iPhone 17 Tím Oải Hương (Lavender Purple): Khi ngắm dưới ánh sáng mặt trời, sắc tím trên bề mặt chuyển đổi tinh tế, tạo nên hiệu ứng lung linh đầy sang trọng mà hình ảnh quảng cáo khó có thể lột tả hết. Gam màu này đặc biệt phù hợp với những ai yêu thích sự nhẹ nhàng, thanh lịch, và thường được phái nữ ưu ái lựa chọn nhờ vẻ đẹp cuốn hút đầy tinh tế.
+  - iPhone 17 Đen (Black): Màu đen mờ của phiên bản này mang đến sự khác biệt hoàn toàn so với các thế hệ trước, không còn bóng bẩy mà thay vào đó là nét bí ẩn và đầy đẳng cấp. Khi cầm trên tay, bề mặt mang lại cảm giác chắc chắn, dễ chịu, đồng thời hạn chế tối đa trầy xước, giúp thiết bị luôn toát lên vẻ sang trọng vượt thời gian.
+  - iPhone 17 Trắng (White): Phiên bản màu trắng của iPhone 17 sở hữu sắc ngà nhẹ nhàng, mang đến vẻ ngoài đầy đẳng cấp khi nhìn thực tế. Đây là lựa chọn hoàn hảo cho những ai ưa chuộng phong cách thanh lịch, tinh tế, đồng thời dễ dàng kết hợp với bất kỳ loại ốp lưng nào.
+  - Thông số: iPhone 17
+  - Màn hình: Super Retina XDR 6,3″ OLED, ProMotion 120Hz, Always-On
+  - Độ sáng tối đa: 3000 nits ngoài trời, 1600 nits HDR
+  - Thiết kế: Viền mỏng, cạnh uốn cong, mặt trước Ceramic Shield 2, mặt sau Ceramic Shield chống nứt gấp 3 lần
+  - Chip xử lý: Apple A19 (GPU 5 lõi, Neural Engine mạnh hơn)
+  - RAM: 8GB
+  - Camera sau: Camera kép 48MP Dual Fusion, Telephoto 2x, quay 4K, Smart HDR 6
+  - Camera trước: 18MP Center Stage, selfie nhóm thông minh, quay 4K HDR
+  - Pin & sạc: Dùng cả ngày, sạc nhanh 50% trong ~20 phút, USB-C Power Delivery
+  - Bộ nhớ trong: 256GB, 512GB
+  - Kết nối: 5G, Wi-Fi 7, Bluetooth 6, eSIM (đa SIM linh hoạt)
+  - Apple Intelligence (AI): Đầy đủ
+  - Bảo mật: Face ID thế hệ mới, bảo mật nâng cao dữ liệu AI
+  - Chống nước/bụi: Chuẩn IP68 (tối đa 6m trong 30 phút)
+  - Màu sắc: Tím Oải Hương, Xanh Lá Xô Thơm, Xanh Lam Khói, Trắng, Đen
+---
+# Product 47359
+- Code: 47359
+- Name: iPhone Air 512GB Chính Hãng
+- Slug: iphone-17-air-512gb
+- Price: 35790000
+- Url: https://didongviet.vn/dien-thoai/iphone-17-air-512gb.html
+- Category: Điện thoại
+- Specifications:
+  - Dung lượng: Giá bán
+  - iPhone Air 512GB: 36.990.000đ
+  - Màu sắc: Đặc điểm & cảm nhận thực tế
+  - Xanh Da Trời (Sky Blue): Gam màu mới mẻ, tươi sáng, tạo cảm giác nhẹ nhàng và trẻ trung. Khi nghiêng dưới ánh sáng, sắc xanh phản chiếu nhẹ mang lại hiệu ứng thanh thoát, cực kỳ hợp với người dùng yêu thích phong cách năng động.
+  - Vàng Nhạt (Light Gold): Màu vàng nhạt được Apple tinh chỉnh tinh tế, không quá chói nhưng vẫn toát lên sự sang trọng. Kết hợp cùng khung titan, máy trở nên nổi bật và thu hút trong mọi góc nhìn.
+  - Trắng Mây (Cloud White): Tông trắng có ánh ngà nhẹ, mang đến vẻ thanh lịch, tinh tế và dễ phối cùng nhiều loại phụ kiện. Đây là lựa chọn hoàn hảo cho người dùng yêu thích phong cách tối giản.
+  - Đen Không Gian (Space Black): Tông đen sâu và bóng, tạo cảm giác huyền bí, mạnh mẽ. Tuy dễ bám vân tay hơn do lớp titan bóng, nhưng đây vẫn là màu được yêu thích nhờ vẻ lịch lãm, phù hợp cả công việc lẫn giải trí.
+---
+# Product 47360
+- Code: 47360
+- Name: iPhone Air 1TB Chính Hãng
+- Slug: iphone-17-air-1tb
+- Price: 40990000
+- Url: https://didongviet.vn/dien-thoai/iphone-17-air-1tb.html
+- Category: Điện thoại
+- Specifications:
+  - Phiên bản: Giá bán
+  - iPhone Air 1TB: 42.790.000đ
+---
+# Product 47893
+- Code: 47893
+- Name: OPPO A6 Pro 256GB Chính Hãng
+- Slug: oppo-a6-pro-8gb-256gb-cty-a3fe5b
+- Price: 7390000
+- Url: https://didongviet.vn/dien-thoai/oppo-a6-pro-8gb-256gb-cty-a3fe5b.html
+- Category: Điện thoại
+- Specifications:
+  - Thông số: OPPO A5 Pro
+  - Pin: 6000mAh
+  - Sạc: 45W
+  - Màn hình: 6.7" LCD 90Hz
+  - Độ sáng: 700 nits
+  - Chip: Snapdragon 6s Gen1 (~240K)
+  - Kháng nước: IP65
+  - Viền màn hình: 3.5mm

@@ -1,0 +1,30 @@
+[project]
+name = "ChatBot"
+version = "0.1.0"
+description = "Chatbot AI with RAG"
+readme = "README.md"
+requires-python = ">=3.10"
+
+dependencies = [
+    "fastapi[standard]>=0.115.11",
+    "pydantic-settings>=2.8.1",
+    "dependency-injector>=4.41.0",
+
+    # Embedding
+    "sentence-transformers>=4.1.0",
+    "llama-index-embeddings-huggingface>=0.5.3",
+
+    # Core LlamaIndex
+    "llama-index>=0.12.31",
+
+    # LlamaIndex LLM Wrappers
+    "llama-index-llms-openai>=0.3.37",
+    "llama-index-llms-deepseek>=0.1.1",
+
+    # Fix OpenMP & Torch
+    "torch>=2.6.0",
+    "optree>=0.13.0"
+]
+
+[tool.setuptools]
+packages = ["app"]

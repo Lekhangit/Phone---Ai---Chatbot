@@ -1,0 +1,62 @@
+@startuml UC11_Stream_Phan_Hoi
+!theme plain
+skinparam sequenceMessageAlign center
+
+title UC-11: Stream phản hồi (Stream Response)\nSequence Diagram
+
+participant "ChatUseCase" as UseCase
+participant "FastAPI\nStreamingResponse" as Stream
+participant "Client\n(Frontend)" as Client
+
+UseCase -> UseCase: 1. Receive response generator\nfrom LLM
+
+UseCase -> UseCase: 2. Create async generator
+
+loop For each chunk from LLM
+    UseCase -> UseCase: 3. Read chunk from\nLLM stream
+    UseCase -> UseCase: 4. Create ConversationResponse:
+     - id: UUID
+     - content: chunk
+     - model, created, etc.
+    UseCase -> UseCase: 5. Serialize to JSON
+    UseCase -> UseCase: 6. Format SSE:\n"data: {json}\n\n"
+    UseCase -> Stream: 7. Yield SSE chunk
+    activate Stream
+    
+    Stream -> Stream: 8. Add to HTTP response
+    Stream -> Client: 9. Send chunk via SSE
+    activate Client
+    
+    Client -> Client: 10. Parse "data: ..."
+    Client -> Client: 11. Extract JSON
+    Client -> Client: 12. Update UI with chunk
+    Client --> Stream: 13. Continue receiving
+    deactivate Client
+    deactivate Stream
+end
+
+UseCase -> UseCase: 14. Generator exhausted
+UseCase -> Stream: 15. Close stream
+activate Stream
+
+Stream -> Client: 16. SSE stream closed
+activate Client
+Client -> Client: 17. Set loading = false
+deactivate Client
+deactivate Stream
+
+note right of UseCase
+  Format: Server-Sent Events
+  Content-Type: text/event-stream
+  Format: "data: {json}\n\n"
+end note
+
+note right of Client
+  Processing:
+  - ReadableStream API
+  - TextDecoder
+  - Real-time UI updates
+  - Auto-scroll
+end note
+
+@enduml

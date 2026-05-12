@@ -1,0 +1,51 @@
+@startuml UC08_Luu_Tru_Vector
+!theme plain
+skinparam actorStyle awesome
+skinparam useCaseStyle uml2
+
+title UC-08: Lưu trữ Vector Index\n(Store Vector Index)
+
+left to right direction
+
+actor "StorageService" as Service
+rectangle "Lưu trữ Vector" {
+  
+  usecase "Khởi tạo Embedding Model\n(Initialize Embedding Model)" as INIT
+  usecase "Tạo VectorStoreIndex\n(Create VectorStoreIndex)" as CREATE
+  usecase "Đặt Index ID\n(Set Index ID)" as SETID
+  usecase "Persist Storage\n(Persist Storage)" as PERSIST
+}
+
+Service --> INIT
+INIT --> CREATE : <<include>>
+CREATE --> SETID : <<include>>
+SETID --> PERSIST : <<include>>
+
+note right of INIT
+  Khởi tạo HuggingFaceEmbedding
+  Model: BAAI/bge-m3
+  Nodes đã được embedding
+end note
+
+note right of CREATE
+  Tạo VectorStoreIndex với:
+  - Nodes (đã có embedding)
+  - Embed model
+end note
+
+note right of SETID
+  Đặt index_id = 'products'
+end note
+
+note right of PERSIST
+  Persist index vào:
+  app/data/embedding/
+  
+  Các file JSON được tạo:
+  - default__vector_store.json
+  - docstore.json
+  - graph_store.json
+  - index_store.json
+end note
+
+@enduml

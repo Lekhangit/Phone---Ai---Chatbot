@@ -1,0 +1,62 @@
+@startuml UC08_Sequence
+!theme plain
+skinparam sequenceMessageAlign center
+
+title UC-08: Lưu trữ Vector Index\nSequence Diagram
+
+participant "StorageService" as Storage
+participant "HuggingFaceEmbedding" as EmbedModel
+participant "VectorStoreIndex" as Index
+participant "File System" as FS
+
+Storage -> EmbedModel: 1. Initialize HuggingFaceEmbedding(\nmodel_name="BAAI/bge-m3")
+activate EmbedModel
+EmbedModel --> Storage: 2. Embedding model ready
+deactivate EmbedModel
+
+Storage -> Index: 3. Create VectorStoreIndex(\nnodes, embed_model)
+activate Index
+
+Index -> Index: 4. Nodes đã có embeddings
+Index -> Index: 5. Build vector index structure
+Index --> Storage: 6. Index created
+deactivate Index
+
+Storage -> Index: 7. set_index_id('products')
+activate Index
+Index -> Index: 8. Set ID = 'products'
+Index --> Storage: 9. ID set
+deactivate Index
+
+Storage -> FS: 10. persist(\npersist_dir="app/data/embedding/")
+activate FS
+
+FS -> FS: 11. Create directory if not exists
+FS -> FS: 12. Write vector_store.json
+FS -> FS: 13. Write docstore.json
+FS -> FS: 14. Write graph_store.json
+FS -> FS: 15. Write index_store.json
+
+FS --> Storage: 16. Persist complete
+deactivate FS
+
+Storage --> Storage: 17. Return success
+
+note right of Index
+  VectorStoreIndex:
+  - Contains all node vectors
+  - Ready for similarity search
+  - Index ID: 'products'
+end note
+
+note right of FS
+  Files created:
+  - default__vector_store.json
+  - docstore.json
+  - graph_store.json
+  - index_store.json
+  
+  Location: app/data/embedding/
+end note
+
+@enduml
